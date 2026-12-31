@@ -1,0 +1,20 @@
+# growthatlas.in public edge, DATA-PUBLIC mode (docs/platform/DATA_PUBLIC_LAUNCH.md). Installed over
+# /opt/growthatlas-edge/Caddyfile at the flip; the pre-flip file is kept as Caddyfile.preview for rollback.
+# Data pages are indexable (each page's own robots meta decides); /account and /admin are never indexable; /admin is passed on to the stack Caddy, which lets in only a signed-in admin with a fresh authenticator code.
+{
+	admin off
+}
+www.growthatlas.in {
+	redir https://growthatlas.in{uri} permanent
+}
+growthatlas.in {
+	encode zstd gzip
+	@private path /account /account/* /admin /admin/*
+	header @private X-Robots-Tag "noindex, nofollow"
+	header Strict-Transport-Security "max-age=86400"
+	reverse_proxy 127.0.0.1:8088 {
+		# the stack Caddy restarts on config change: retry instead of 502 (interim, before blue/green)
+		lb_try_duration 30s
+		lb_try_interval 250ms
+	}
+}

@@ -1,0 +1,45 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Realty Atlas prototype</title>
+<meta name="description" content="Clickable UI prototype for Realty Atlas: India to Gujarat to Ahmedabad to Bopal, admin import review and Ads Manager.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=IBM+Plex+Sans:wght@400;500;600&family=Source+Serif+4:opsz,wght@8..60,500;8..60,600&display=swap">
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/maplibre-gl/4.7.1/maplibre-gl.css">
+<link rel="stylesheet" href="styles.css">
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+<header class="top">
+  <div class="wrap">
+    <a class="brand" href="#/">Realty <span>Atlas</span></a>
+    <div class="search" role="search">
+      <label for="areasearch" class="sr" style="position:absolute;left:-999px">Search an area</label>
+      <input id="areasearch" type="search" list="arealist" placeholder="Search an area, e.g. Bopal" autocomplete="off">
+      <datalist id="arealist"></datalist>
+    </div>
+    <button class="iconbtn" id="themebtn" type="button" aria-label="Switch colour theme" title="Switch colour theme">
+      <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M21 12.8A9 9 0 1 1 11.2 3a7 7 0 0 0 9.8 9.8z"/></svg>
+    </button>
+    <nav class="nav" id="nav" aria-label="Prototype screens"></nav>
+  </div>
+</header>
+<div class="protoband"><div class="wrap">
+  <span><strong>Prototype.</strong> Items tagged <span class="tag sample">Sample</span> are not real market data. <span class="tag real">Real</span> comes from the seed files.</span>
+  <label id="evwrap" hidden>Evidence state for Bopal (demo):
+    <select id="evsel"><option value="range">Range</option><option value="weak">Weak evidence</option><option value="tracking">Tracking this area</option></select>
+  </label>
+</div></div>
+<main id="main" tabindex="-1"><div class="wrap" id="view"></div></main>
+<div id="tray"></div>
+<div id="overlay"></div>
+<script src="https://cdnjs.cloudflare.com/ajax/libs/maplibre-gl/4.7.1/maplibre-gl.js"></script>
+<script src="data/data.js"></script>
+<script src="screens-geo.js"></script>
+<script src="screens-bopal.js"></script>
+<script src="screens-admin.js"></script>
+<script src="app.js"></script>
+</body>
+</html>

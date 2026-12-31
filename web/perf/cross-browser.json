@@ -1,0 +1,14 @@
+{
+  "git_sha": "unknown",
+  "complete": false,
+  "gate": "fail",
+  "generated_at": "2026-12-09T15:00:22.015Z",
+  "base_url": "https://growthatlas.in",
+  "cases": [
+    {
+      "name": "firefox_first_visit_cls_ok",
+      "status": "failed"
+    }
+  ],
+  "detail": {}
+}

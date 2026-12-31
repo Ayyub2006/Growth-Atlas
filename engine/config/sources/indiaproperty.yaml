@@ -1,0 +1,108 @@
+id: indiaproperty
+tier: B
+consent: approved
+network: direct  # US exit gets 403; Nash approved the Indian IP for this site (decision file)
+render: browser
+decision_file: docs/access_decisions/indiaproperty-2026-11-25.md
+ignore_robots: true
+hosts: [www.indiaproperty.com]
+rate_seconds: 5
+daily_budget: 500  # raised 2026-12-04 (Nash: 5 priority cities added; was 400)
+max_depth: 200
+contacts: drop
+adapter: html_listing
+seeds:
+  - "https://www.indiaproperty.com/ahmedabad-apartments-flats-sale"
+  - "https://www.indiaproperty.com/ahmedabad-independent-villas-sale"
+  - "https://www.indiaproperty.com/ahmedabad-plots-land-sale"
+  - "https://www.indiaproperty.com/surat-apartments-flats-sale"
+  - "https://www.indiaproperty.com/surat-independent-villas-sale"
+  - "https://www.indiaproperty.com/surat-plots-land-sale"
+  - "https://www.indiaproperty.com/vadodara-apartments-flats-sale"
+  - "https://www.indiaproperty.com/vadodara-independent-villas-sale"
+  - "https://www.indiaproperty.com/vadodara-plots-land-sale"
+  - "https://www.indiaproperty.com/rajkot-apartments-flats-sale"
+  - "https://www.indiaproperty.com/rajkot-independent-villas-sale"
+  - "https://www.indiaproperty.com/rajkot-plots-land-sale"
+  - "https://www.indiaproperty.com/gandhinagar-apartments-flats-sale"
+  - "https://www.indiaproperty.com/gandhinagar-independent-villas-sale"
+  - "https://www.indiaproperty.com/gandhinagar-plots-land-sale"
+  - "https://www.indiaproperty.com/bhavnagar-apartments-flats-sale"
+  - "https://www.indiaproperty.com/bhavnagar-independent-villas-sale"
+  - "https://www.indiaproperty.com/bhavnagar-plots-land-sale"
+  - "https://www.indiaproperty.com/jamnagar-apartments-flats-sale"
+  - "https://www.indiaproperty.com/jamnagar-independent-villas-sale"
+  - "https://www.indiaproperty.com/jamnagar-plots-land-sale"
+  - "https://www.indiaproperty.com/junagadh-apartments-flats-sale"
+  - "https://www.indiaproperty.com/junagadh-independent-villas-sale"
+  - "https://www.indiaproperty.com/junagadh-plots-land-sale"
+  - "https://www.indiaproperty.com/anand-apartments-flats-sale"
+  - "https://www.indiaproperty.com/anand-independent-villas-sale"
+  - "https://www.indiaproperty.com/anand-plots-land-sale"
+  - "https://www.indiaproperty.com/bharuch-apartments-flats-sale"
+  - "https://www.indiaproperty.com/bharuch-independent-villas-sale"
+  - "https://www.indiaproperty.com/bharuch-plots-land-sale"
+  - "https://www.indiaproperty.com/navsari-apartments-flats-sale"
+  - "https://www.indiaproperty.com/navsari-independent-villas-sale"
+  - "https://www.indiaproperty.com/navsari-plots-land-sale"
+  - "https://www.indiaproperty.com/mehsana-apartments-flats-sale"
+  - "https://www.indiaproperty.com/mehsana-independent-villas-sale"
+  - "https://www.indiaproperty.com/mehsana-plots-land-sale"
+  - "https://www.indiaproperty.com/morbi-apartments-flats-sale"
+  - "https://www.indiaproperty.com/morbi-independent-villas-sale"
+  - "https://www.indiaproperty.com/morbi-plots-land-sale"
+  - "https://www.indiaproperty.com/nadiad-apartments-flats-sale"
+  - "https://www.indiaproperty.com/nadiad-independent-villas-sale"
+  - "https://www.indiaproperty.com/nadiad-plots-land-sale"
+  - "https://www.indiaproperty.com/surendranagar-apartments-flats-sale"
+  - "https://www.indiaproperty.com/surendranagar-independent-villas-sale"
+  - "https://www.indiaproperty.com/surendranagar-plots-land-sale"
+  - "https://www.indiaproperty.com/vapi-apartments-flats-sale"
+  - "https://www.indiaproperty.com/vapi-independent-villas-sale"
+  - "https://www.indiaproperty.com/vapi-plots-land-sale"
+  - "https://www.indiaproperty.com/valsad-apartments-flats-sale"
+  - "https://www.indiaproperty.com/valsad-independent-villas-sale"
+  - "https://www.indiaproperty.com/valsad-plots-land-sale"
+  - "https://www.indiaproperty.com/bhuj-apartments-flats-sale"
+  - "https://www.indiaproperty.com/bhuj-independent-villas-sale"
+  - "https://www.indiaproperty.com/bhuj-plots-land-sale"
+  - "https://www.indiaproperty.com/gandhidham-apartments-flats-sale"
+  - "https://www.indiaproperty.com/gandhidham-independent-villas-sale"
+  - "https://www.indiaproperty.com/gandhidham-plots-land-sale"
+  - "https://www.indiaproperty.com/palanpur-apartments-flats-sale"
+  - "https://www.indiaproperty.com/palanpur-independent-villas-sale"
+  - "https://www.indiaproperty.com/palanpur-plots-land-sale"
+  # priority cities, Nash 2026-12-04
+  - "https://www.indiaproperty.com/chandigarh-apartments-flats-sale"
+  - "https://www.indiaproperty.com/chandigarh-independent-villas-sale"
+  - "https://www.indiaproperty.com/chandigarh-plots-land-sale"
+  - "https://www.indiaproperty.com/jaipur-apartments-flats-sale"
+  - "https://www.indiaproperty.com/jaipur-independent-villas-sale"
+  - "https://www.indiaproperty.com/jaipur-plots-land-sale"
+  - "https://www.indiaproperty.com/lucknow-apartments-flats-sale"
+  - "https://www.indiaproperty.com/lucknow-independent-villas-sale"
+  - "https://www.indiaproperty.com/lucknow-plots-land-sale"
+  - "https://www.indiaproperty.com/bhopal-apartments-flats-sale"
+  - "https://www.indiaproperty.com/bhopal-independent-villas-sale"
+  - "https://www.indiaproperty.com/bhopal-plots-land-sale"
+  - "https://www.indiaproperty.com/indore-apartments-flats-sale"
+  - "https://www.indiaproperty.com/indore-independent-villas-sale"
+  - "https://www.indiaproperty.com/indore-plots-land-sale"
+options:
+  revisit_hours: 24
+  stop_when_no_new: true
+  follow_cards: false
+  url_allow:  # Gujarat for-sale search pages and their next pages only
+    - '/(ahmedabad|surat|vadodara|rajkot|gandhinagar|bhavnagar|jamnagar|junagadh|anand|bharuch|navsari|mehsana|morbi|nadiad|surendranagar|vapi|valsad|bhuj|gandhidham|palanpur|chandigarh|jaipur|lucknow|bhopal|indore)-(apartments-flats|independent-villas|plots-land)-sale(-page-\d+)?$'
+  next: "link[rel=next]@href"
+  item: "div.col-xs-4:has(div.new-search-grid-box-gridtop)"
+  fields:
+    title: "h2.wrap-section-grid-titles"
+    price: ".new-search-grid-box-gridwebs"
+    area: ".cl"
+    locality: "meta[itemprop=addressLocality]@content"
+    link: "a.opc@href"
+  field_trim:
+    price: '^(₹\s*[\d.,]+\s*(?:L|Cr|Lac)?)'
+    link: '^(https://[^/]+/)[^?]*?(li\d+)'
+measure_type: asking_price

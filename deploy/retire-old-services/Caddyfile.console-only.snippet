@@ -1,0 +1,15 @@
+# PREPARED, NOT APPLIED (console single sign-in, step 5). Do not import this from deploy/Caddyfile until Nash says go and the
+# preconditions in docs/platform/CONSOLE_SINGLE_SIGNIN_DESIGN_20261204.md (section "Step 5: retirement runbook") hold.
+#
+# Replaces, inside (atlas_site), BOTH the `handle /admin/imports`, `handle /admin/*`, `handle /admin` blocks and the four
+# `handle /advertiser...` blocks. Old bookmarks land on the console; the console pages do their own sign-in and step-up.
+# The api service answers /api/*, the web service answers /account/*, so nothing here needs the `edge` network for admin or portal.
+
+	@old_admin path /admin /admin/*
+	handle @old_admin {
+		redir /account/admin 308
+	}
+	@old_portal path /advertiser /advertiser/*
+	handle @old_portal {
+		redir /account/ads 308
+	}

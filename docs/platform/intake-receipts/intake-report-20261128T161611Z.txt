@@ -1,0 +1,9 @@
+INTAKE REPORT 2026-11-28
+
+Drops (staging):
+  city_listings_v2_20261128: merged; 1/1 tables ok, 87,280 rows; 1 shape-validated, 0 family-routed only; 0 privacy flags
+      merged city_listing_summary: 829 summary rows; published drop city_listings_v2_20261128
+  v6_full_20261127: staged; 94/94 tables ok, 1,009,110 rows; 19 shape-validated, 75 family-routed only; 0 privacy flags
+
+Published datasets:
+  city_listing_summary: newest capture 2026-11-27 (1 days old); published 2026-11-28; 83,122 of 87,280 delivered listings usable (95.2%)

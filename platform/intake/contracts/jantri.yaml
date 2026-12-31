@@ -1,0 +1,7 @@
+id: jantri
+title: Jantri (statutory market-value) rates, survey level
+match: {table: '^jantri_rates', require: [node_id, landtype_text, j1, j2, village_name, taluka_name, district_name, status, observed_at]}
+key: []
+mode: replace
+link: {by: locality_text}
+publish: {view: jantri_village_rate, grain: village x land type, geo: [district, taluka, village], caveats: "Statutory rates, not market prices. Kept apart from asking prices."}

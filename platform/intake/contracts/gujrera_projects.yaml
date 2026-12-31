@@ -1,0 +1,7 @@
+id: gujrera_projects
+title: GujRERA registered projects (detail pages)
+match: {table: '^gujrera_projects', require: [prj_reg_id]}
+key: [prj_reg_id]
+mode: replace
+link: {by: district}
+publish: {view: gujrera_project_detail, grain: project, geo: [district], caveats: "Public register data. Counts are projects, not units. Joins to the stored register by district + name + address, never by promoter."}

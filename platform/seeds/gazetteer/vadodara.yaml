@@ -1,0 +1,358 @@
+version: 1
+district: Vadodara
+exclude_phrases:  # never place a project: multi-area road names (the road spans areas) and taluka labels
+- vasna bhayli road
+- gotri sevasi road
+- sama savli road
+- padra road  # the city road, never Padra town; "old padra road" (3 words) is its own area and wins
+- harni warasiya ring road
+- waghodia dabhoi ring road
+- new alkapuri
+# a road named after two areas runs between them: it never places a project; another named place in the address decides
+- harni sama
+- sama harni
+- vasna bhayli
+- bhayli vasna
+- atladra bill
+- atladara bill
+- bill atladra
+- bill atladara
+- kalali talsat
+- talsat kalali
+- sevasi bhayli
+- bhayli sevasi
+- gotri sevasi
+- sevasi gotri
+- sama chhani
+- chhani sama
+- chhani to sama
+- sama to chhani
+- bill kalali
+- kalali bill
+- bill chapad
+- chapad bill
+- chhani dumad
+- dumad chhani
+- dabhoi ring road
+- dabhoi road
+- sama savli
+- ajwa nimeta road
+- ta vadodara
+- ta waghodia
+- ta waghodiya
+- ta padra
+- ta karjan
+- ta savli
+- ta dabhoi
+- ta sinor
+- ta desar
+- tal vadodara
+- tal waghodia
+- tal waghodiya
+- tal padra
+- tal karjan
+- tal savli
+- tal dabhoi
+- tal sinor
+- tal desar
+- taluka vadodara
+- taluka waghodia
+- taluka waghodiya
+- taluka padra
+- taluka karjan
+- taluka savli
+- taluka dabhoi
+- taluka sinor
+- taluka desar
+- t vadodara
+- t waghodia
+- t waghodiya
+- t padra
+- t karjan
+- t savli
+- t dabhoi
+- t sinor
+- t desar
+note: Hand-curated from GujRERA Vadodara-district register addresses (word and MOJE frequencies, 2026-11-27). English aliases only;
+  spelling variants are those seen in the register. Add aliases here, never in code. Areas are the Vadodara DISTRICT market
+  (some, e.g. Padra, Karjan, Savli, Dabhoi, Waghodia towns, lie beyond Vadodara Municipal Corporation limits).
+localities:
+- key: bhayli
+  name: Bhayli
+  aliases:
+  - bhayli
+  - bhayali
+- key: gotri
+  name: Gotri
+  aliases:
+  - gotri
+- key: sevasi
+  name: Sevasi
+  aliases:
+  - sevasi
+- key: waghodia_road
+  name: Waghodia Road
+  aliases:
+  - waghodia road
+  - waghodiya road
+- key: waghodia
+  name: Waghodia
+  aliases:
+  - waghodia
+  - waghodiya
+- key: harni
+  name: Harni
+  aliases:
+  - harni
+- key: sama
+  name: Sama
+  aliases:
+  - sama
+- key: tarsali
+  name: Tarsali
+  aliases:
+  - tarsali
+- key: chhani
+  name: Chhani
+  aliases:
+  - chhani
+- key: bill
+  name: Bill
+  aliases:
+  - bill
+- key: vasna
+  name: Vasna
+  aliases:
+  - vasna
+- key: kalali
+  name: Kalali
+  aliases:
+  - kalali
+- key: old_padra_road
+  name: Old Padra Road
+  aliases:
+  - old padra road
+- key: padra
+  name: Padra
+  aliases:
+  - padra
+- key: kapurai
+  name: Kapurai
+  aliases:
+  - kapurai
+- key: savli
+  name: Savli
+  aliases:
+  - savli
+- key: manjalpur
+  name: Manjalpur
+  aliases:
+  - manjalpur
+- key: tandalja
+  name: Tandalja
+  aliases:
+  - tandalja
+- key: vadsar
+  name: Vadsar
+  aliases:
+  - vadsar
+- key: makarpura
+  name: Makarpura
+  aliases:
+  - makarpura
+- key: ajwa_road
+  name: Ajwa Road
+  aliases:
+  - ajwa road
+- key: gorwa
+  name: Gorwa
+  aliases:
+  - gorwa
+- key: alkapuri
+  name: Alkapuri
+  aliases:
+  - alkapuri
+- key: ankhol
+  name: Ankhol
+  aliases:
+  - ankhol
+- key: atladra
+  name: Atladra
+  aliases:
+  - atladra
+  - atladara
+- key: karjan
+  name: Karjan
+  aliases:
+  - karjan
+- key: sayajipura
+  name: Sayajipura
+  aliases:
+  - sayajipura
+- key: karelibaug
+  name: Karelibaug
+  aliases:
+  - karelibaug
+  - karelibag
+- key: vemali
+  name: Vemali
+  aliases:
+  - vemali
+- key: jambuva
+  name: Jambuva
+  aliases:
+  - jambuva
+- key: bapod
+  name: Bapod
+  aliases:
+  - bapod
+- key: chapad
+  name: Chapad
+  aliases:
+  - chapad
+- key: talsat
+  name: Talsat
+  aliases:
+  - talsat
+- key: dumad
+  name: Dumad
+  aliases:
+  - dumad
+- key: undera
+  name: Undera
+  aliases:
+  - undera
+- key: koyali
+  name: Koyali
+  aliases:
+  - koyali
+- key: akota
+  name: Akota
+  aliases:
+  - akota
+- key: danteshwar
+  name: Danteshwar
+  aliases:
+  - danteshwar
+- key: jesangpura
+  name: Jesangpura
+  aliases:
+  - jesangpura
+- key: nizampura
+  name: Nizampura
+  aliases:
+  - nizampura
+- key: fatehgunj
+  name: Fatehgunj
+  aliases:
+  - fatehgunj
+  - fatehganj
+- key: subhanpura
+  name: Subhanpura
+  aliases:
+  - subhanpura
+- key: diwalipura
+  name: Diwalipura
+  aliases:
+  - diwalipura
+- key: laxmipura
+  name: Laxmipura
+  aliases:
+  - laxmipura
+- key: karodiya
+  name: Karodiya
+  aliases:
+  - karodiya
+  - karodia
+- key: dabhoi
+  name: Dabhoi
+  aliases:
+  - dabhoi
+- key: ankodiya
+  name: Ankodiya
+  aliases:
+  - ankodiya
+  - ankodia
+- key: chansad
+  name: Chansad
+  aliases:
+  - chansad
+- key: bajwa
+  name: Bajwa
+  aliases:
+  - bajwa
+- key: sayaji_gunj
+  name: Sayaji Gunj
+  aliases:
+  - sayajigunj
+  - sayaji gunj
+- key: raopura
+  name: Raopura
+  aliases:
+  - raopura
+- key: pratapnagar
+  name: Pratapnagar
+  aliases:
+  - pratapnagar
+- key: soma_talav
+  name: Soma Talav
+  aliases:
+  - soma talav
+- key: khodiyar_nagar
+  name: Khodiyar Nagar
+  aliases:
+  - khodiyar nagar
+  - khodiyarnagar
+- key: mujmahuda
+  name: Mujmahuda
+  aliases:
+  - mujmahuda
+  - muj mahuda
+- key: vadiwadi
+  name: Vadiwadi
+  aliases:
+  - vadiwadi
+- key: ellora_park
+  name: Ellora Park
+  aliases:
+  - ellora park
+- key: ranoli
+  name: Ranoli
+  aliases:
+  - ranoli
+- key: dashrath
+  name: Dashrath
+  aliases:
+  - dashrath
+- key: varnama
+  name: Varnama
+  aliases:
+  - varnama
+- key: kelanpur
+  name: Kelanpur
+  aliases:
+  - kelanpur
+- key: asoj
+  name: Asoj
+  aliases:
+  - asoj
+- key: ampad
+  name: Ampad
+  aliases:
+  - ampad
+- key: sokhda
+  name: Sokhda
+  aliases:
+  - sokhda
+- key: nandesari
+  name: Nandesari
+  aliases:
+  - nandesari
+- key: por
+  name: Por
+  aliases:
+  - por
+- key: itola
+  name: Itola
+  aliases:
+  - itola

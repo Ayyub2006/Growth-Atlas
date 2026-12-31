@@ -1,0 +1,17 @@
+{% extends "base.html" %}
+{% block title %}Import ledger{% endblock %}
+{% block body %}
+<h1>Import ledger</h1>
+<form method="get"><input name="source" value="{{ source }}" placeholder="Source id" aria-label="Source id"><button>Filter</button></form>
+<div class="tablewrap"><table>
+  <tr><th>When</th><th>Source</th><th>Stage / outcome</th><th>File hash</th><th>As of</th><th>Date basis</th><th>Rows</th><th>Inserted</th><th>Quarantined</th><th>Held</th><th>By</th></tr>
+  {% for batch, src, outcome, reason, sha, as_of, basis, rows_in, inserted, quarantined, held, operator, created in rows %}
+  <tr>
+    <td>{{ created|ist }}</td><td>{{ src or '' }}</td>
+    <td><a href="/admin/imports/{{ batch }}">{{ outcome }}</a>{% if reason %}<br><span class="muted">{{ reason }}</span>{% endif %}</td>
+    <td>{{ (sha or '')[:12] }}</td><td>{{ as_of or '' }}</td><td>{{ basis }}</td>
+    <td>{{ rows_in }}</td><td>{{ inserted }}</td><td>{{ quarantined }}</td><td>{{ held }}</td><td>{{ operator }}</td>
+  </tr>
+  {% endfor %}
+</table></div>
+{% endblock %}

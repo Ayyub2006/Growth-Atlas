@@ -1,0 +1,12 @@
+{% extends "base.html" %}
+{% block title %}Mapping{% endblock %}
+{% block body %}
+<h1>Column mapping: {{ source_id }}</h1>
+<p class="muted">One line per field: <code>our_field=file column</code>. Saved per source and reused by every import. Contact-like fields (contact, phone, email, seller) are refused.</p>
+{% if error %}<p class="err" role="alert">{{ error }}</p>{% endif %}
+<form method="post" action="/admin/sources/{{ source_id }}/mapping">
+  <input type="hidden" name="csrf_token" value="{{ csrf_token }}">
+  <textarea name="mapping" rows="22" cols="60" aria-label="Mapping">{{ text }}</textarea><br>
+  <button type="submit">Save mapping</button>
+</form>
+{% endblock %}

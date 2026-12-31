@@ -1,0 +1,257 @@
+note: 'Hand-curated. Cities are the Gujarat cities the sources cover (config GUJARAT_CITIES). adjacent_cities lists cities that share border areas:
+  the same area name filed under two of them is ONE place. GIFT City is administratively in Gandhinagar and is commonly filed under Ahmedabad
+  too. Sanand and Dholera are in Ahmedabad district, Kalol in Gandhinagar district, Vapi in Valsad district: a page for such a town that says
+  only the district name resolves to the town. Sargasan, Koba, Zundal, Adalaj and Nasmed are Gandhinagar areas that sources (and the old Ahmedabad
+  gazetteer) often file under Ahmedabad.'
+adjacent_cities:
+- - ahmedabad
+  - gandhinagar
+- - ahmedabad
+  - sanand
+- - gandhinagar
+  - kalol
+places:
+- id: gj
+  name: Gujarat
+  kind: state
+  aliases:
+  - gujarat
+  - gj
+- id: gj/ahmedabad
+  name: Ahmedabad
+  kind: city
+  parent: gj
+  aliases:
+  - ahmedabad
+  - અમદાવાદ
+- id: gj/surat
+  name: Surat
+  kind: city
+  parent: gj
+  aliases:
+  - surat
+  - સુરત
+- id: gj/vadodara
+  name: Vadodara
+  kind: city
+  parent: gj
+  aliases:
+  - vadodara
+  - વડોદરા
+  - baroda
+- id: gj/rajkot
+  name: Rajkot
+  kind: city
+  parent: gj
+  aliases:
+  - rajkot
+  - રાજકોટ
+- id: gj/gandhinagar
+  name: Gandhinagar
+  kind: city
+  parent: gj
+  aliases:
+  - gandhinagar
+  - ગાંધીનગર
+- id: gj/bhavnagar
+  name: Bhavnagar
+  kind: city
+  parent: gj
+  aliases:
+  - bhavnagar
+  - ભાવનગર
+- id: gj/jamnagar
+  name: Jamnagar
+  kind: city
+  parent: gj
+  aliases:
+  - jamnagar
+  - જામનગર
+- id: gj/junagadh
+  name: Junagadh
+  kind: city
+  parent: gj
+  aliases:
+  - junagadh
+  - જૂનાગઢ
+- id: gj/anand
+  name: Anand
+  kind: city
+  parent: gj
+  aliases:
+  - anand
+- id: gj/bharuch
+  name: Bharuch
+  kind: city
+  parent: gj
+  aliases:
+  - bharuch
+- id: gj/navsari
+  name: Navsari
+  kind: city
+  parent: gj
+  aliases:
+  - navsari
+- id: gj/mehsana
+  name: Mehsana
+  kind: city
+  parent: gj
+  aliases:
+  - mehsana
+- id: gj/morbi
+  name: Morbi
+  kind: city
+  parent: gj
+  aliases:
+  - morbi
+- id: gj/nadiad
+  name: Nadiad
+  kind: city
+  parent: gj
+  aliases:
+  - nadiad
+- id: gj/surendranagar
+  name: Surendranagar
+  kind: city
+  parent: gj
+  aliases:
+  - surendranagar
+- id: gj/porbandar
+  name: Porbandar
+  kind: city
+  parent: gj
+  aliases:
+  - porbandar
+- id: gj/valsad
+  name: Valsad
+  kind: city
+  parent: gj
+  aliases:
+  - valsad
+- id: gj/vapi
+  name: Vapi
+  kind: city
+  parent: gj/valsad
+  aliases:
+  - vapi
+- id: gj/bhuj
+  name: Bhuj
+  kind: city
+  parent: gj
+  aliases:
+  - bhuj
+- id: gj/gandhidham
+  name: Gandhidham
+  kind: city
+  parent: gj
+  aliases:
+  - gandhidham
+- id: gj/palanpur
+  name: Palanpur
+  kind: city
+  parent: gj
+  aliases:
+  - palanpur
+- id: gj/amreli
+  name: Amreli
+  kind: city
+  parent: gj
+  aliases:
+  - amreli
+- id: gj/godhra
+  name: Godhra
+  kind: city
+  parent: gj
+  aliases:
+  - godhra
+- id: gj/patan
+  name: Patan
+  kind: city
+  parent: gj
+  aliases:
+  - patan
+- id: gj/dahod
+  name: Dahod
+  kind: city
+  parent: gj
+  aliases:
+  - dahod
+- id: gj/kalol
+  name: Kalol
+  kind: city
+  parent: gj/gandhinagar
+  aliases:
+  - kalol
+- id: gj/sanand
+  name: Sanand
+  kind: city
+  parent: gj/ahmedabad
+  aliases:
+  - sanand
+- id: gj/dholera
+  name: Dholera
+  kind: city
+  parent: gj/ahmedabad
+  aliases:
+  - dholera
+- id: gj/gandhinagar/gift-city
+  name: GIFT City
+  kind: area
+  parent: gj/gandhinagar
+  aliases:
+  - gift city
+  - gift-city
+  - gift sez
+  - gift city gandhinagar
+  - gift city ahmedabad
+  - gujarat international finance tec city
+  - gujarat international finance tec-city
+  - gujarat international finance tech city
+  - ગિફ્ટ સિટી
+  - गिफ्ट सिटी
+  listed_under:
+  - gj/ahmedabad
+- id: gj/gandhinagar/sargasan
+  name: Sargasan
+  kind: area
+  parent: gj/gandhinagar
+  aliases:
+  - sargasan
+  - સરગાસણ
+  listed_under:
+  - gj/ahmedabad
+- id: gj/gandhinagar/koba
+  name: Koba
+  kind: area
+  parent: gj/gandhinagar
+  aliases:
+  - koba
+  - કોબા
+  listed_under:
+  - gj/ahmedabad
+- id: gj/gandhinagar/zundal
+  name: Zundal
+  kind: area
+  parent: gj/gandhinagar
+  aliases:
+  - zundal
+  - ઝુંડાલ
+  listed_under:
+  - gj/ahmedabad
+- id: gj/gandhinagar/adalaj
+  name: Adalaj
+  kind: area
+  parent: gj/gandhinagar
+  aliases:
+  - adalaj
+  - અડાલજ
+  listed_under:
+  - gj/ahmedabad
+- id: gj/gandhinagar/nasmed
+  name: Nasmed
+  kind: area
+  parent: gj/gandhinagar
+  aliases:
+  - nasmed
+  listed_under:
+  - gj/ahmedabad

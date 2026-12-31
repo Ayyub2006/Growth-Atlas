@@ -1,0 +1,14 @@
+# Producer profile: what each table of a gujarat_real_estate_atlas_complete export is. Add a producer by adding a file.
+producer: atlas_complete
+tables:
+  - {names: [main, properties, Master Properties], role: listing}
+  - {names: [Primary Developers, primary_developer_inventory], role: duplicate_of_listing}
+  - {names: [Benchmark Rates, micro_market_benchmarks], role: published_rate}
+  - {names: [City Summaries, city_summaries, Locality Comparisons, locality_comparisons], role: derived_ignore}
+  - {names: [HexaHome Tools, hexahome_index], role: links_ignore}
+  - {names: [executive_market_summary, metadata], role: context_ignore}
+gates:
+  required_columns: [property_id, source_platform, city, locality, price_inr, area_sqft, title]
+  min_usable_rate: 0.4
+  max_row_swing: 0.6
+  max_fill_drop: 0.2

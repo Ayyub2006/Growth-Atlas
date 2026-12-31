@@ -1,0 +1,109 @@
+# Background jobs the supervisor keeps alive. Each job: what to run, how to tell work remains, how to tell it is progressing.
+# Add a job here, not a shell script. Exit code 5 means "challenge page: a person must decide" (never auto-restarted).
+jobs:
+  - name: gujrera_crawl
+    argv: [.venv/bin/python, -m, atlas_engine.cli, run, gujrera]
+    remaining_sql: "select count(*) from queue where source_id = 'gujrera' and state in ('pending', 'leased')"
+    progress_sql: "select count(*) from snapshot where source_id = 'gujrera'"
+    # The gate stops the run when today's budget is used. This number must equal daily_budget in config/sources/gujrera.yaml
+    # (a test enforces it), so the supervisor waits for tomorrow instead of restarting a run that cannot fetch.
+    stop_sql: "select case when coalesce(max(fetch_count), 0) >= 3000 then 'budget' else '' end from gate_usage where source_id = 'gujrera' and day = (now() at time zone 'utc')::date"
+    stall_seconds: 900
+  - name: jantri_rates
+    argv: [.venv/bin/python, -m, atlas_engine.cli, jantri-rates, --district, auto, --max-requests, "2700"]
+    remaining_sql: "select count(*) from jantri_node where level = 'village' and rates_status = 'pending'"
+    progress_sql: "select (select count(*) from jantri_rate) + (select count(*) from jantri_node where level = 'village' and rates_status <> 'pending')"
+    stall_seconds: 1200
+    window_utc: "17:30-00:30"   # 23:00 to 06:00 IST: off-peak only (decision file garvi-jantri, amended 2026-11-30)
+  - name: gujrera_release
+    daily: true
+    argv: [scripts/daily_gujrera_release.sh, --once]
+    remaining_sql: "select count(*) from queue where source_id = 'gujrera' and state in ('pending', 'leased')"
+    progress_sql: "select count(*) from snapshot where source_id = 'gujrera'"
+    stall_seconds: 3600
+  - name: jantri_release
+    daily: true
+    argv: [scripts/daily_jantri_release.sh, --once]
+    remaining_sql: "select count(*) from jantri_node where level = 'village' and rates_status = 'pending'"
+    progress_sql: "select count(*) from jantri_rate"
+    stall_seconds: 3600
+  - name: gujrera_project_refresh
+    daily: true
+    argv: [.venv/bin/python, -m, atlas_engine.cli, project-gujrera, --search-csv, ~/Downloads/gujrera_gujarat_projects_2026-11-24.csv]
+    remaining_sql: "select count(*) from queue where source_id = 'gujrera' and state in ('pending', 'leased')"
+    progress_sql: "select count(*) from project"
+    stall_seconds: 3600
+  - name: intake_inbox
+    interval_seconds: 300
+    argv: [.venv/bin/python, -m, atlas_engine.cli, intake-inbox, --inbox, inbox]
+    remaining_sql: "select 1"
+    progress_sql: "select count(*) from intake_file"
+    stall_seconds: 0   # progress only happens when a file arrives, so no stall detection
+  - name: source_adanirealty
+    interval_seconds: 86400
+    argv: [.venv/bin/python, -m, atlas_engine.cli, run, adanirealty]
+    remaining_sql: "select 1"
+    progress_sql: "select count(*) from record where source_id = 'adanirealty'"
+    stall_seconds: 0
+  - name: source_auda
+    interval_seconds: 86400
+    argv: [.venv/bin/python, -m, atlas_engine.cli, run, auda]
+    remaining_sql: "select 1"
+    progress_sql: "select count(*) from record where source_id = 'auda'"
+    stall_seconds: 0
+  - name: source_deshgujarat_rss
+    interval_seconds: 21600
+    argv: [.venv/bin/python, -m, atlas_engine.cli, run, deshgujarat_rss]
+    remaining_sql: "select 1"
+    progress_sql: "select count(*) from record where source_id = 'deshgujarat_rss'"
+    stall_seconds: 0
+  # portal_sweep narrowed 2026-12-08: it used to run magicbricks/magicbricks_rent/
+  # magicbricks_commercial/proptiger/indiaproperty sequentially once a day with no stall
+  # detection, so a stuck process (SOCKS5 hang, deadlock) sat dead until the next day's sweep -
+  # that's why they needed manual relaunching all session. Those 5 moved to the dedicated jobs
+  # below (continuous, stall-detected, auto-restarting, same pattern as gujrera_crawl).
+  # squareyards stays here as a once-daily backup net: its real driver is a VPN-exit-rotation
+  # scratch script (/private/tmp/privado_rotate.sh, not in this repo, not supervised at all) -
+  # if that script's own process ever dies, this keeps squareyards from going fully dark.
+  - name: portal_sweep
+    interval_seconds: 86400
+    argv: [scripts/portal_sweep.sh]
+    remaining_sql: "select 1"
+    progress_sql: "select count(*) from record where source_id = 'squareyards'"
+    stall_seconds: 0
+  - name: source_magicbricks
+    argv: [.venv/bin/python, -m, atlas_engine.cli, run, magicbricks]
+    remaining_sql: "select count(*) from queue where source_id = 'magicbricks' and state in ('pending', 'leased')"
+    progress_sql: "select count(*) from record where source_id = 'magicbricks'"
+    stop_sql: "select case when coalesce(max(fetch_count), 0) >= 7000 then 'budget' else '' end from gate_usage where source_id = 'magicbricks' and day = (now() at time zone 'utc')::date"
+    stall_seconds: 900
+  - name: source_magicbricks_rent
+    argv: [.venv/bin/python, -m, atlas_engine.cli, run, magicbricks_rent]
+    remaining_sql: "select count(*) from queue where source_id = 'magicbricks_rent' and state in ('pending', 'leased')"
+    progress_sql: "select count(*) from record where source_id = 'magicbricks_rent'"
+    stop_sql: "select case when coalesce(max(fetch_count), 0) >= 7000 then 'budget' else '' end from gate_usage where source_id = 'magicbricks_rent' and day = (now() at time zone 'utc')::date"
+    stall_seconds: 900
+  - name: source_magicbricks_commercial
+    argv: [.venv/bin/python, -m, atlas_engine.cli, run, magicbricks_commercial]
+    remaining_sql: "select count(*) from queue where source_id = 'magicbricks_commercial' and state in ('pending', 'leased')"
+    progress_sql: "select count(*) from record where source_id = 'magicbricks_commercial'"
+    stop_sql: "select case when coalesce(max(fetch_count), 0) >= 7000 then 'budget' else '' end from gate_usage where source_id = 'magicbricks_commercial' and day = (now() at time zone 'utc')::date"
+    stall_seconds: 900
+  - name: source_indiaproperty
+    argv: [.venv/bin/python, -m, atlas_engine.cli, run, indiaproperty]
+    remaining_sql: "select count(*) from queue where source_id = 'indiaproperty' and state in ('pending', 'leased')"
+    progress_sql: "select count(*) from record where source_id = 'indiaproperty'"
+    stop_sql: "select case when coalesce(max(fetch_count), 0) >= 500 then 'budget' else '' end from gate_usage where source_id = 'indiaproperty' and day = (now() at time zone 'utc')::date"
+    stall_seconds: 900
+  - name: source_proptiger
+    argv: [.venv/bin/python, -m, atlas_engine.cli, run, proptiger]
+    remaining_sql: "select count(*) from queue where source_id = 'proptiger' and state in ('pending', 'leased')"
+    progress_sql: "select count(*) from record where source_id = 'proptiger'"
+    stop_sql: "select case when coalesce(max(fetch_count), 0) >= 140 then 'budget' else '' end from gate_usage where source_id = 'proptiger' and day = (now() at time zone 'utc')::date"
+    stall_seconds: 900
+  - name: source_housing
+    argv: [.venv/bin/python, -m, atlas_engine.cli, run, housing]
+    remaining_sql: "select count(*) from queue where source_id = 'housing' and state in ('pending', 'leased')"
+    progress_sql: "select count(*) from record where source_id = 'housing'"
+    stop_sql: "select case when coalesce(max(fetch_count), 0) >= 30 then 'budget' else '' end from gate_usage where source_id = 'housing' and day = (now() at time zone 'utc')::date"
+    stall_seconds: 900

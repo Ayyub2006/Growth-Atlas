@@ -1,0 +1,9 @@
+id: listings_latest
+title: Portal listings, latest row per listing (one table per source)
+match: {table: '^listings_.*_latest$', require: [id, record_id]}
+pii_reviewed: [price_inr]   # reviewed 2026-11-28: a rupee price (some commercial prices are 10 digits), not a mobile number
+key: [id]
+mode: replace
+drop: []                  # the exporter already removed seller / contact data; the profiler blocks the merge if any reappears
+link: {by: locality_text}
+publish: {view: listing_latest, grain: listing, geo: [city, locality], caveats: "Asking prices from private portals, one source per table: never blended into one series."}

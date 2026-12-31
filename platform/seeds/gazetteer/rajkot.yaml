@@ -1,0 +1,237 @@
+version: 1
+district: Rajkot
+exclude_phrases:  # never place a project: taluka labels and the multi-area city ring/bypass names
+- bypass road
+- 150 feet ring road
+- 150 ft ring road
+- 150 feet road
+- ring road
+- kalawad road bypass
+- ta rajkot
+- ta lodhika
+- ta upleta
+- ta dhoraji
+- ta gondal
+- ta jetpur
+- ta kotda sangani
+- ta paddhari
+- ta jasdan
+- ta wankaner
+- tal rajkot
+- tal lodhika
+- tal upleta
+- tal dhoraji
+- tal gondal
+- tal jetpur
+- tal kotda sangani
+- tal paddhari
+- tal jasdan
+- tal wankaner
+- taluka rajkot
+- taluka lodhika
+- taluka upleta
+- taluka dhoraji
+- taluka gondal
+- taluka jetpur
+- taluka kotda sangani
+- taluka paddhari
+- taluka jasdan
+- taluka wankaner
+- t rajkot
+- t lodhika
+- t upleta
+- t dhoraji
+- t gondal
+- t jetpur
+- t kotda sangani
+- t paddhari
+- t jasdan
+- t wankaner
+note: Hand-curated from GujRERA Rajkot-district register addresses (word frequencies, 2026-11-27). English aliases only; spellings are
+  those seen in the register. Rajkot areas are often named after roads (University Road, Kalawad Road); those are kept as areas.
+  Add aliases here, never in code. Areas are the Rajkot DISTRICT market (some, e.g. Lodhika, lie beyond Rajkot Municipal Corporation).
+localities:
+- key: mavdi
+  name: Mavdi
+  aliases:
+  - mavdi
+  - mavadi
+- key: raiya
+  name: Raiya
+  aliases:
+  - raiya
+  - raiya road
+  - raiya circle
+- key: kothariya
+  name: Kothariya
+  aliases:
+  - kothariya
+  - kotharia
+  - kothariya road
+  - kotharia road
+- key: mota_mava
+  name: Mota Mava
+  aliases:
+  - mota mava
+  - motamava
+  - mota mava road
+- key: nana_mava
+  name: Nana Mava
+  aliases:
+  - nana mava
+  - nanamava
+  - nana mava road
+  - nana mawa
+- key: madhapar
+  name: Madhapar
+  aliases:
+  - madhapar
+- key: ghanteshwar
+  name: Ghanteshwar
+  aliases:
+  - ghanteshwar
+- key: vavdi
+  name: Vavdi
+  aliases:
+  - vavdi
+- key: kalawad_road
+  name: Kalawad Road
+  aliases:
+  - kalawad road
+  - kalavad road
+  - kalawad
+- key: university_road
+  name: University Road
+  aliases:
+  - university road
+  - university rd
+- key: gondal_road
+  name: Gondal Road
+  aliases:
+  - gondal road
+- key: jamnagar_road
+  name: Jamnagar Road
+  aliases:
+  - jamnagar road
+- key: morbi_road
+  name: Morbi Road
+  aliases:
+  - morbi road
+- key: kankot
+  name: Kankot
+  aliases:
+  - kankot
+- key: kuvadva_road
+  name: Kuvadva Road
+  aliases:
+  - kuvadva road
+  - kuvadva
+  - kuvadwa
+- key: lodhika
+  name: Lodhika
+  aliases:
+  - lodhika
+- key: railnagar
+  name: Railnagar
+  aliases:
+  - railnagar
+  - rail nagar
+- key: kangashiyali
+  name: Kangashiyali
+  aliases:
+  - kangashiyali
+- key: race_course
+  name: Race Course
+  aliases:
+  - race course
+  - racecourse
+- key: sadhu_vasvani_road
+  name: Sadhu Vasvani Road
+  aliases:
+  - sadhu vasvani road
+  - sadhuvasvani road
+  - sadhu vaswani road
+- key: amin_marg
+  name: Amin Marg
+  aliases:
+  - amin marg
+- key: bhakti_nagar
+  name: Bhakti Nagar
+  aliases:
+  - bhakti nagar
+  - bhaktinagar
+- key: gavridad
+  name: Gavridad
+  aliases:
+  - gavridad
+- key: aji_dam
+  name: Aji Dam
+  aliases:
+  - aji dam
+- key: pedak_road
+  name: Pedak Road
+  aliases:
+  - pedak road
+- key: mavdi_main_road
+  name: Mavdi Main Road
+  aliases:
+  - mavdi main road
+- key: yagnik_road
+  name: Yagnik Road
+  aliases:
+  - yagnik road
+  - yagnik
+- key: dhebar_road
+  name: Dhebar Road
+  aliases:
+  - dhebar road
+  - dhebar
+- key: panchayat_chowk
+  name: Panchayat Chowk
+  aliases:
+  - panchayat chowk
+- key: trikon_baug
+  name: Trikon Baug
+  aliases:
+  - trikon baug
+- key: astron_chowk
+  name: Astron Chowk
+  aliases:
+  - astron chowk
+- key: kisanpara
+  name: Kisanpara
+  aliases:
+  - kisanpara
+- key: sorathiyawadi
+  name: Sorathiyawadi
+  aliases:
+  - sorathiyawadi
+  - sorathiya wadi
+- key: bapunagar
+  name: Bapunagar
+  aliases:
+  - bapunagar
+- key: gandhigram
+  name: Gandhigram
+  aliases:
+  - gandhigram
+- key: jakat_naka
+  name: Jakat Naka
+  aliases:
+  - jakat naka
+- key: jivraj_park
+  name: Jivraj Park
+  aliases:
+  - jivraj park
+- key: munjka
+  name: Munjka
+  aliases:
+  - munjka
+- key: parevadi
+  name: Parevadi
+  aliases:
+  - parevadi
+- key: hospital_chowk
+  name: Hospital Chowk
+  aliases:
+  - hospital chowk

@@ -1,0 +1,136 @@
+{
+"source": "Lok Sabha Unstarred Question 3299 (20 Mar 2025), MoHUA annexure 'RERA Implementation Progress Report', as on 17 Mar 2025",
+"url": "https://sansad.in/getFile/loksabhaquestions/annex/184/AU3299_42iMWF.pdf?source=pqals",
+"pdf_sha256": "963a66a2a52de97a29e3f8d48769d1dc3bd26bd72088b5751330c6a64139359a",
+"as_of": "2025-03-17",
+"totals": {
+"projects": 142420,
+"agents": 97885
+},
+"notes": "'--' in the source = not reported (null here), distinct from a reported 0. Haryana combines its two authorities (Gurugram, Panchkula).",
+"states": {
+"Andhra Pradesh": {
+"projects": 6075,
+"agents": 238
+},
+"Arunachal Pradesh": null,
+"Assam": {
+"projects": 991,
+"agents": 80
+},
+"Bihar": {
+"projects": 1804,
+"agents": 623
+},
+"Chhattisgarh": {
+"projects": 1930,
+"agents": 853
+},
+"Goa": {
+"projects": 1366,
+"agents": 580
+},
+"Gujarat": {
+"projects": 15112,
+"agents": 2897
+},
+"Haryana": {
+"projects": 1701,
+"agents": 6737
+},
+"Himachal Pradesh": {
+"projects": 223,
+"agents": 138
+},
+"Jharkhand": {
+"projects": 1571,
+"agents": 18
+},
+"Karnataka": {
+"projects": 7460,
+"agents": 5516
+},
+"Kerala": {
+"projects": 1613,
+"agents": 748
+},
+"Madhya Pradesh": {
+"projects": 5460,
+"agents": 1508
+},
+"Maharashtra": {
+"projects": 49061,
+"agents": 49451
+},
+"Manipur": null,
+"Meghalaya": null,
+"Mizoram": null,
+"Nagaland": null,
+"Odisha": {
+"projects": 1327,
+"agents": 267
+},
+"Punjab": {
+"projects": 1582,
+"agents": 3425
+},
+"Rajasthan": {
+"projects": 3448,
+"agents": 10408
+},
+"Sikkim": null,
+"Tamil Nadu": {
+"projects": 27216,
+"agents": 2271
+},
+"Telangana": {
+"projects": 9178,
+"agents": 3941
+},
+"Tripura": {
+"projects": 178,
+"agents": 6
+},
+"Uttar Pradesh": {
+"projects": 3828,
+"agents": 6715
+},
+"Uttarakhand": {
+"projects": 566,
+"agents": 449
+},
+"West Bengal": {
+"projects": 167,
+"agents": 118
+},
+"Andaman and Nicobar Islands": {
+"projects": 3,
+"agents": 28
+},
+"Chandigarh": {
+"projects": 4,
+"agents": 18
+},
+"Dadra and Nagar Haveli and Daman and Diu": {
+"projects": 226,
+"agents": 4
+},
+"Delhi": {
+"projects": 108,
+"agents": 844
+},
+"Jammu and Kashmir": {
+"projects": 0,
+"agents": 0
+},
+"Ladakh": null,
+"Lakshadweep": {
+"projects": 0,
+"agents": 0
+},
+"Puducherry": {
+"projects": 222,
+"agents": 4
+}
+}
+}

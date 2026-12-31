@@ -1,0 +1,7 @@
+id: city_listings
+title: "City listing snapshots (batch 1: Chandigarh, Jaipur, Kanpur, Lucknow, Thiruvananthapuram; batch 2: Delhi, Hyderabad, Kolkata, Ghaziabad; batch 3: 20 India-wide cities; batch 4: 22-city refresh incl. Pune, Nagpur; batch 5: 23 more cities incl. Bengaluru, Mumbai, Delhi)"
+match: {table: '^listings_(other|second|third|fourth|fifth|sixth)_cities', require: [property_id]}
+key: [property_id]
+mode: replace             # a re-delivery replaces ONLY the same city x source x transaction x capture date; everything else accumulates (migration 0060)
+link: {by: locality_text}
+publish: {view: city_listing, grain: listing, geo: [city, locality], caveats: "One-day asking levels from private portals: aggregate medians only, never a blended series, no seller or contact data."}

@@ -1,0 +1,150 @@
+{
+  "files": {
+    "states.json": {
+      "sha256": "77d18b5370669cb399482adc543e192671b6165fc3f5dc4121db169734c1125b",
+      "feature_count": 36,
+      "source_repo": "https://nwdp.nwic.gov.in/dataset/state-boundary",
+      "source_commit": null,
+      "source_url": "https://nwdp.nwic.gov.in/dataset/dd960900-34cc-4486-a95c-83200d2f2c7b/resource/5b3daac8-0789-4138-a42f-6fee91482e86/download/state_nwic_shp.zip",
+      "source_artifact": "state_NWIC_shp.zip",
+      "source_artifact_sha256": "908a41f84a1561b03819b04f553e22321ae2f7609b0982668300f1ba7cf40481",
+      "licence": "Other (Open) per NWDP dataset record; Survey of India data; national geospatial guidelines (no licence required for publication within India)",
+      "attribution": "Boundaries: Survey of India, via National Water Data Portal (NWIC), 2025",
+      "simplification_command": "mapshaper state_NWIC.shp -proj wgs84 -simplify 1.5% keep-shapes -clean -filter-fields state_name,state,stcode -o format=geojson precision=0.0001; join stcode->lib/state-codes.ts",
+      "topology_validated": true,
+      "evidence_note": "states-evidence.md"
+    },
+    "gujarat-districts.json": {
+      "sha256": "2feb50121051764ce3f23d669deca506444c0ef6dac925d025e739a90cea2278",
+      "feature_count": 33,
+      "source_repo": "https://nwdp.nwic.gov.in/dataset/district-boundary",
+      "source_commit": null,
+      "source_url": "https://nwdp.nwic.gov.in/dataset/6c1af675-1dec-4927-882c-c1ba9d73f76b/resource/afc566a0-b3ff-4562-af8d-4f0a908670f7/download/district_nwic_shp.zip",
+      "source_artifact": "gujarat_district_nwic.zip",
+      "source_artifact_sha256": "c333f581108a0b7cd2580de48b665ec3e90618d6319e36d5f0073e11f2744e7a",
+      "subset_of": {
+        "artifact": "district_nwic_shp.zip",
+        "sha256": "0c8253fed246a2823c6b08cef25bb40a1cd388334a425f18826f0d598879c526",
+        "filter": "stcode == 24"
+      },
+      "licence": "Other (Open) per NWDP dataset record; Survey of India data; national geospatial guidelines (no licence required for publication within India)",
+      "attribution": "District boundaries: Survey of India, via National Water Data Portal (NWIC), 2025",
+      "vav_tharad_disclosure": "33 districts; Vav-Tharad (created 2 Oct 2025) not separate, inside Banaskantha",
+      "simplification_command": "mapshaper district_nwic.shp -filter 'stcode==\"24\"' -proj wgs84 -simplify 4% keep-shapes -clean -filter-fields district,dtcode,stcode -o precision=0.0001; join dtcode->lib/district-codes.ts",
+      "topology_validated": true,
+      "evidence_note": "gujarat-districts-evidence.md"
+    },
+    "ahmedabad-wards-2016.json": {
+      "sha256": "55e9937745b6835ef33841653c4581bfcb07527ef0eca9de2ce652b7371438b3",
+      "feature_count": 48,
+      "source_repo": "https://github.com/datameet/Municipal_Spatial_Data",
+      "source_commit": "9b4d1c2ece54cdeb6f5e8bad9ccad7844f783b17",
+      "source_url": "https://raw.githubusercontent.com/datameet/Municipal_Spatial_Data/9b4d1c2ece54cdeb6f5e8bad9ccad7844f783b17/Ahmedabad/Wards.geojson",
+      "source_artifact": "Wards.geojson",
+      "source_artifact_sha256": "6df8e70d38c0a961912fd9cc6a86e438522f172b836ff9f9da56068ad44fdac1",
+      "licence": "CC BY-SA 2.5 India (DataMeet README)",
+      "attribution": "Ward outlines: AMC wards as of 2016, DataMeet (CC BY-SA 2.5 India)",
+      "simplification_command": "mapshaper Wards.geojson -simplify 25% keep-shapes -clean -o precision=0.00001; names title-cased (src_name kept)",
+      "topology_validated": true,
+      "evidence_note": "ahmedabad-wards-2016-evidence.md"
+    },
+    "maharashtra-districts.json": {
+      "sha256": "c2a27dee50fa22ea5bb5a0b916a08903f208ffee09b370de617eacd9ca1cc94e",
+      "feature_count": 36,
+      "source_repo": "https://nwdp.nwic.gov.in/dataset/district-boundary",
+      "source_commit": null,
+      "source_url": "https://nwdp.nwic.gov.in/dataset/6c1af675-1dec-4927-882c-c1ba9d73f76b/resource/afc566a0-b3ff-4562-af8d-4f0a908670f7/download/district_nwic_shp.zip",
+      "source_artifact": "maharashtra_district_nwic.zip",
+      "source_artifact_sha256": "1d91833721dc13d74db64c45ec2410551731a0dabc319ba4fd2a6bf6b3892687",
+      "subset_of": {
+        "artifact": "district_nwic_shp.zip",
+        "sha256": "0c8253fed246a2823c6b08cef25bb40a1cd388334a425f18826f0d598879c526",
+        "filter": "stcode == 27",
+        "geometry": "36/36 records byte-identical to the national file (records copied, headers/indexes rebuilt)"
+      },
+      "licence": "Other (Open) per NWDP dataset record; Survey of India data; national geospatial guidelines (no licence required for publication within India)",
+      "metadata_note": "CKAN package_show: license_id other-open ('Other (Open)', no licence URL), modified 2025-05-05, author field 'Geological Survey of India' while ds/src_agency say Survey of India (SOI); HEAD Last-Modified 2026-06-23. Ambiguity kept as found.",
+      "attribution": "District boundaries: Survey of India, via National Water Data Portal (NWIC), 2025",
+      "renames": "district = current official name; src_name = SoI file name: Ahmednagar->Ahilyanagar, Aurangabad->Chhatrapati Sambhajinagar, Osmanabad->Dharashiv",
+      "renames_source": "https://plan.maharashtra.gov.in/en/36-districts/ (Maharashtra Planning Department official 36-district list: Ahilyanagar, Chhatrapati Sambhajinagar, Dharashiv)",
+      "join": "36/36 districts named; 3 renamed to current official names (src_name keeps the SoI name)",
+      "simplification_command": "mapshaper maharashtra_district_nwic.shp -proj wgs84 -simplify 4% keep-shapes -clean -each '<rename + slug, see evidence note>' -filter-fields district,slug,lgd,src_name -o format=geojson precision=0.0001",
+      "topology_validated": true,
+      "evidence_note": "maharashtra-districts-evidence.md",
+      "use": "context outlines only (districts are not pages; city dots link)"
+    },
+    "karnataka-districts.json": {
+      "sha256": "aff3282af1a570c56cf1394b8468b6d3f7a448eeaa1827be4375ff5e1c7109ca",
+      "feature_count": 30,
+      "source_repo": "https://nwdp.nwic.gov.in/dataset/district-boundary",
+      "source_commit": null,
+      "source_url": "https://nwdp.nwic.gov.in/dataset/6c1af675-1dec-4927-882c-c1ba9d73f76b/resource/afc566a0-b3ff-4562-af8d-4f0a908670f7/download/district_nwic_shp.zip",
+      "source_artifact": "karnataka_district_nwic.zip",
+      "source_artifact_sha256": "7739fc3675306ec82bd1598ce7614d25f8d4c3231c55b62dd713794e0b123191",
+      "subset_of": {
+        "artifact": "district_nwic_shp.zip",
+        "sha256": "0c8253fed246a2823c6b08cef25bb40a1cd388334a425f18826f0d598879c526",
+        "filter": "stcode == 29",
+        "geometry": "30/30 records byte-identical to the national file (web/scripts/geo/state_district_subset.py)"
+      },
+      "licence": "Other (Open) per NWDP dataset record; Survey of India data; national geospatial guidelines (no licence required for publication within India)",
+      "metadata_note": "CKAN package_show: license_id other-open ('Other (Open)', no licence URL), modified 2025-05-05, author field 'Geological Survey of India' while ds/src_agency say Survey of India (SOI); HEAD Last-Modified 2026-06-23. Ambiguity kept as found.",
+      "attribution": "District boundaries: Survey of India, via National Water Data Portal (NWIC), 2025",
+      "join": "30/30 districts named; names kept as in the SoI file (no renames applied); lgd = dtcode",
+      "vijayanagara_disclosure": "Source has 30 outlines; Karnataka's current count is 31. Vijayanagara (carved out of Ballari; formation year differs across government documents, so none is shown) is absent from the file and lies inside Ballari. The short visible line and the details both say so.",
+      "simplification_command": "python3 -I web/scripts/geo/state_district_subset.py <national dir> 29 karnataka_district_nwic; mapshaper karnataka_district_nwic.shp -proj wgs84 -simplify 4% keep-shapes -clean -each '<slug, src_name=district, lgd=dtcode>' -filter-fields district,slug,lgd,src_name -o format=geojson precision=0.0001",
+      "topology_validated": true,
+      "evidence_note": "karnataka-districts-evidence.md",
+      "use": "context outlines only (districts are not pages; city dots link)",
+      "current_districts_source": "Karnataka Revenue Department / KSDMA reports listing 31 districts incl. Vijayanagara: https://revenue.karnataka.gov.in/uploads/media_to_upload1712739726.pdf (also https://revenue.karnataka.gov.in/uploads/media_to_upload1712395448.pdf)"
+    },
+    "uttar-pradesh-districts.json": {
+      "source_repo": "https://nwdp.nwic.gov.in/dataset/district-boundary",
+      "source_commit": null,
+      "source_url": "https://nwdp.nwic.gov.in/dataset/6c1af675-1dec-4927-882c-c1ba9d73f76b/resource/afc566a0-b3ff-4562-af8d-4f0a908670f7/download/district_nwic_shp.zip",
+      "licence": "Other (Open) per NWDP dataset record; Survey of India data; national geospatial guidelines (no licence required for publication within India)",
+      "metadata_note": "CKAN package_show: license_id other-open ('Other (Open)', no licence URL), modified 2025-05-05, author field 'Geological Survey of India' while ds/src_agency say Survey of India (SOI); HEAD Last-Modified 2026-06-23. Ambiguity kept as found.",
+      "attribution": "District boundaries: Survey of India, via National Water Data Portal (NWIC), 2025",
+      "use": "context outlines only (districts are not pages; city dots link)",
+      "sha256": "11a33c63701db31dc7fec0bcdebe91b7e71c1487f345565b28fb75355ea975f4",
+      "feature_count": 75,
+      "source_artifact": "uttar_pradesh_district_nwic.zip",
+      "source_artifact_sha256": "bfc3df51803fb8c33459679e8e8516e1011caeb0393cc3eaec8397eb2a2098ff",
+      "subset_of": {
+        "artifact": "district_nwic_shp.zip",
+        "sha256": "0c8253fed246a2823c6b08cef25bb40a1cd388334a425f18826f0d598879c526",
+        "filter": "stcode == 09",
+        "geometry": "75/75 records byte-identical to the national file (web/scripts/geo/state_district_subset.py)"
+      },
+      "join": "75/75 districts named; names as in the SoI file (already current: Ayodhya, Prayagraj); lgd = dtcode",
+      "count_note": "75 outlines = Uttar Pradesh's district count as commonly listed; not cross-checked against an official URL in this session",
+      "simplification_command": "python3 -I web/scripts/geo/state_district_subset.py <national dir> 09 uttar_pradesh_district_nwic; mapshaper uttar_pradesh_district_nwic.shp -proj wgs84 -simplify 4% keep-shapes -clean -each '<slug, src_name=district, lgd=dtcode>' -filter-fields district,slug,lgd,src_name -o format=geojson precision=0.0001",
+      "topology_validated": true,
+      "evidence_note": "uttar-pradesh-districts-evidence.md"
+    },
+    "west-bengal-districts.json": {
+      "source_repo": "https://nwdp.nwic.gov.in/dataset/district-boundary",
+      "source_commit": null,
+      "source_url": "https://nwdp.nwic.gov.in/dataset/6c1af675-1dec-4927-882c-c1ba9d73f76b/resource/afc566a0-b3ff-4562-af8d-4f0a908670f7/download/district_nwic_shp.zip",
+      "licence": "Other (Open) per NWDP dataset record; Survey of India data; national geospatial guidelines (no licence required for publication within India)",
+      "metadata_note": "CKAN package_show: license_id other-open ('Other (Open)', no licence URL), modified 2025-05-05, author field 'Geological Survey of India' while ds/src_agency say Survey of India (SOI); HEAD Last-Modified 2026-06-23. Ambiguity kept as found.",
+      "attribution": "District boundaries: Survey of India, via National Water Data Portal (NWIC), 2025",
+      "use": "context outlines only (districts are not pages; city dots link)",
+      "topology_validated": true,
+      "sha256": "b752821f8af99ac041cd012a269e1c87d9400417d33399b19d6715f2dadb6766",
+      "feature_count": 23,
+      "source_artifact": "west_bengal_district_nwic.zip",
+      "source_artifact_sha256": "1b9999cf174a0e60c619bd326a6e7d9dccc7f82d7f08d1cf9650f3793df16108",
+      "subset_of": {
+        "artifact": "district_nwic_shp.zip",
+        "sha256": "0c8253fed246a2823c6b08cef25bb40a1cd388334a425f18826f0d598879c526",
+        "filter": "stcode == 19",
+        "geometry": "23/23 records byte-identical to the national file (web/scripts/geo/state_district_subset.py)"
+      },
+      "join": "23/23 districts named. `district` = official form for 8 source spellings (exact alias map in the evidence note); `src_name` keeps the raw SoI spelling; lgd = dtcode",
+      "count_note": "23 outlines = 23 districts in the official lists: https://wb.gov.in/government-directories.aspx (Districts) and https://iwd.wb.gov.in/State_Features?language=en. Cross-check done 2026-11-27 by Third Eye (Codex) through web search, because a direct curl from this host returned empty pages. No count or vintage gap.",
+      "simplification_command": "python3 -I web/scripts/geo/state_district_subset.py <national dir> 19 west_bengal_district_nwic; mapshaper west_bengal_district_nwic.shp -proj wgs84 -simplify 4% keep-shapes -clean -each '<slug, src_name=district, lgd=dtcode>' -filter-fields district,slug,lgd,src_name -o format=geojson precision=0.0001; then the 8-name alias map (evidence note) applied to `district`, `src_name` unchanged",
+      "evidence_note": "west-bengal-districts-evidence.md"
+    }
+  }
+}

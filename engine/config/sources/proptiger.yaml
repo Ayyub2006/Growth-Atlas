@@ -1,0 +1,41 @@
+id: proptiger
+tier: B
+consent: approved
+network: vpn
+decision_file: docs/access_decisions/proptiger-2026-11-25.md
+ignore_robots: true
+hosts: [www.proptiger.com]
+rate_seconds: 5
+daily_budget: 140  # raised 2026-12-04 (Nash: 5 priority cities added; was 100)
+contacts: drop
+adapter: html_listing
+seeds:
+  - "https://www.proptiger.com/ahmedabad-real-estate"
+  - "https://www.proptiger.com/surat-real-estate"
+  - "https://www.proptiger.com/vadodara-real-estate"
+  - "https://www.proptiger.com/rajkot-real-estate"
+  - "https://www.proptiger.com/gandhinagar-real-estate"
+  - "https://www.proptiger.com/bhavnagar-real-estate"
+  - "https://www.proptiger.com/junagadh-real-estate"
+  - "https://www.proptiger.com/jamnagar-real-estate"
+  - "https://www.proptiger.com/mehsana-real-estate"
+  - "https://www.proptiger.com/bharuch-real-estate"
+  - "https://www.proptiger.com/anand-real-estate"
+  - "https://www.proptiger.com/navsari-real-estate"
+  - "https://www.proptiger.com/valsad-real-estate"
+  # priority cities, Nash 2026-12-04
+  - "https://www.proptiger.com/chandigarh-real-estate"
+  - "https://www.proptiger.com/jaipur-real-estate"
+  - "https://www.proptiger.com/lucknow-real-estate"
+  - "https://www.proptiger.com/bhopal-real-estate"
+  - "https://www.proptiger.com/indore-real-estate"
+options:
+  revisit_hours: 24
+  item: "div.popular-project-card"
+  follow_cards: false
+  fields:
+    title: ".popular-project-card__title"
+    locality: ".popular-project-card__location"
+    price: ".popular-project-card__price"
+    link: "a.popular-project-card__image-link@href"
+measure_type: asking_price

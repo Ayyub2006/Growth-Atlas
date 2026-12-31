@@ -1,0 +1,25 @@
+{% extends "base.html" %}
+{% block title %}Expansion{% endblock %}
+{% block body %}
+<h1>Expansion view</h1>
+<form method="get">
+  <label>State or city <input name="area" value="{{ area }}" list="areas"></label>
+  <datalist id="areas">{% for c in choices %}<option value="{{ c }}">{% endfor %}</datalist>
+  <button>Show</button>
+</form>
+{% if not found %}<p class="err">No state or city named "{{ area }}".</p>{% else %}
+<h2>{{ found[2] }} ({{ found[1] }})</h2>
+<div class="tablewrap"><table>
+  <tr><th>Source</th><th>Measure</th><th>Status</th><th>Records here</th><th>Last success</th><th>Route</th><th>Last failure</th></tr>
+  {% for s in sources %}
+  <tr>
+    <td>{{ s.id }}</td><td>{{ s.measure }}</td><td>{{ 'on' if s.enabled else 'off' }}</td><td>{{ s.records }}</td>
+    <td>{{ s.last_ok|ist }}</td><td>{{ s.route or '' }}</td>
+    <td>{{ s.last_fail|ist }}{% if s.fail_reason %}<br><span class="muted">{{ s.fail_reason }}</span>{% endif %}</td>
+  </tr>
+  {% endfor %}
+</table></div>
+<h3>Gaps against the checklist</h3>
+<ul>{% for g in gaps %}<li>{{ g }}</li>{% endfor %}</ul>
+{% endif %}
+{% endblock %}

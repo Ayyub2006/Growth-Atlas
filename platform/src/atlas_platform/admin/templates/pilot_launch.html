@@ -1,0 +1,10 @@
+{% extends "base.html" %}
+{% block title %}Launch gate{% endblock %}
+{% block body %}
+<h1>Launch gate</h1>
+{% include "pilot_nav.html" %}
+<p role="status"><strong>{{ 'READY' if ready else 'NOT READY' }}</strong> on the data checks below, read live from the database.</p>
+<table><thead><tr><th>Check</th><th>Now</th><th>Need</th><th>Result</th></tr></thead>
+<tbody>{% for c in gate %}<tr><td>{{ c.label }}</td><td>{{ c.value }}</td><td>{{ c.need }}</td><td>{{ 'OK' if c.ok else 'NOT OK' }}</td></tr>{% endfor %}</tbody></table>
+<p class="muted">These are checks 1 to 3 of <code>deploy/launch_check.sh</code> with the same queries. The script also checks boundary provenance, the performance gate and messaging at deploy time, and stays the authority: <code>PUBLIC_LAUNCH=true</code> needs all of them and Nash's approval of the domain.</p>
+{% endblock %}

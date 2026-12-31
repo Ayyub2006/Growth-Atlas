@@ -1,0 +1,10 @@
+id: baanknet
+tier: A
+consent: excluded  # terms (read 2026-11-25) forbid storing or reusing any information without written consent; ask BAANKNET first
+hosts: [baanknet.com]
+adapter: sitemap
+seeds:
+  - "https://baanknet.com/"
+  - "https://baanknet.com/property-auctions"
+
+measure_type: context  # bank-auction reserve prices: never enter the asking-price blend (Atlas decision 2026-11-24)

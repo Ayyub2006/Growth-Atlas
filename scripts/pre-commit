@@ -1,0 +1,8 @@
+#!/usr/bin/env bash
+# Blocks a commit when lint or formatting fails (the full test suite is `make check`; this is the fast gate).
+set -euo pipefail
+cd "$(git rev-parse --show-toplevel)/engine"
+if git diff --cached --name-only | grep -q '^engine/'; then
+  set -a; [ -f .env ] && . ./.env; set +a
+  make lint >/dev/null 2>&1 || { echo "pre-commit: lint or format check failed; run 'make lint' and fix before committing" >&2; exit 1; }
+fi

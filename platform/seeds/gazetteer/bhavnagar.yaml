@@ -1,0 +1,201 @@
+version: 1
+district: Bhavnagar
+exclude_phrases:  # never place a project: taluka labels and the multi-area city ring road
+- ring road
+- bhavnagar ring road
+- ta bhavnagar
+- ta ghogha
+- ta talaja
+- ta mahuva
+- ta sihor
+- ta palitana
+- ta umarala
+- ta vallabhipur
+- ta jesar
+- ta gariyadhar
+- tal bhavnagar
+- tal ghogha
+- tal talaja
+- tal mahuva
+- tal sihor
+- tal palitana
+- tal umarala
+- tal vallabhipur
+- tal jesar
+- tal gariyadhar
+- taluka bhavnagar
+- taluka ghogha
+- taluka talaja
+- taluka mahuva
+- taluka sihor
+- taluka palitana
+- taluka umarala
+- taluka vallabhipur
+- taluka jesar
+- taluka gariyadhar
+- t bhavnagar
+- t ghogha
+- t talaja
+- t mahuva
+- t sihor
+- t palitana
+- t umarala
+- t vallabhipur
+- t jesar
+- t gariyadhar
+note: >-
+  Hand-curated from GujRERA Bhavnagar-district register addresses (word frequencies, 2026-11-27). Areas are the Bhavnagar DISTRICT market.
+  The 11 talukas (Bhavnagar City, Bhavnagar Rural, Ghogha, Talaja, Mahuva, Jesar, Sihor, Umarala, Vallabhipur, Palitana, Gariyadhar;
+  bhavnagar.nic.in subdivision-blocks and village-panchayats) are administrative context,
+  never areas; a district town becomes an area only if explicit register addresses name it and a checked point supports it.
+localities:
+- key: tarsamiya
+  name: Tarsamiya
+  aliases:
+  - tarsamiya
+- key: sidsar
+  name: Sidsar
+  aliases:
+  - sidsar
+- key: krishnanagar
+  name: Krishnanagar
+  aliases:
+  - krishnanagar
+  - krushnanagar
+  - krishna nagar
+- key: fulsar
+  name: Fulsar
+  aliases:
+  - fulsar
+- key: vadva
+  name: Vadva
+  aliases:
+  - vadva
+  - vadava
+- key: kaliyabid
+  name: Kaliyabid
+  aliases:
+  - kaliyabid
+  - kalvibid
+  - kaliya bid
+- key: adhewada
+  name: Adhewada
+  aliases:
+  - adhewada
+- key: akwada
+  name: Akwada
+  aliases:
+  - akwada
+- key: sardarnagar
+  name: Sardarnagar
+  aliases:
+  - sardarnagar
+  - sardar nagar
+- key: vartej
+  name: Vartej
+  aliases:
+  - vartej
+- key: waghawadi_road
+  name: Waghawadi Road
+  aliases:
+  - waghawadi road
+  - waghawadi
+- key: iscon
+  name: Iscon
+  aliases:
+  - iscon
+  - iscon circle
+- key: manekwadi
+  name: Manekwadi
+  aliases:
+  - manekwadi
+- key: ambawadi
+  name: Ambawadi
+  aliases:
+  - ambawadi
+- key: ruva
+  name: Ruva
+  aliases:
+  - ruva
+  - ruvapari
+- key: chitra
+  name: Chitra
+  aliases:
+  - chitra
+- key: kalubha_road
+  name: Kalubha Road
+  aliases:
+  - kalubha road
+  - kalubha
+- key: subhashnagar
+  name: Subhashnagar
+  aliases:
+  - subhashnagar
+  - subhash nagar
+- key: takhteshwar
+  name: Takhteshwar
+  aliases:
+  - takhteshwar
+- key: bordi_gate
+  name: Bordi Gate
+  aliases:
+  - bordi gate
+  - bordigate
+- key: kumbharwada
+  name: Kumbharwada
+  aliases:
+  - kumbharwada
+- key: desainagar
+  name: Desainagar
+  aliases:
+  - desainagar
+  - desai nagar
+- key: hariyala
+  name: Hariyala
+  aliases:
+  - hariyala
+- key: gurukul
+  name: Gurukul
+  aliases:
+  - gurukul
+- key: vijayrajnagar
+  name: Vijayrajnagar
+  aliases:
+  - vijayrajnagar
+  - vijayraj nagar
+- key: vidyanagar
+  name: Vidyanagar
+  aliases:
+  - vidyanagar
+  - vidya nagar
+- key: balahanuman
+  name: Balahanuman
+  aliases:
+  - balahanuman
+  - bala hanuman
+- key: shivaji_circle
+  name: Shivaji Circle
+  aliases:
+  - shivaji circle
+- key: nilambaug
+  name: Nilambaug
+  aliases:
+  - nilambaug
+  - nilam baug
+- key: ghogha_circle
+  name: Ghogha Circle
+  aliases:
+  - ghogha circle
+- key: airport_road
+  name: Airport Road
+  aliases:
+  - airport road
+- key: gadhechi_wadlaa
+  name: Gadhechi Wadlaa
+  aliases:
+  - gadhechi wadla
+  - gadhechi vadala
+- key: kansara_road
+  name: Kansara Road
+  aliases:
+  - kansara

@@ -1,0 +1,252 @@
+name: realty-atlas
+services:
+  db:
+    image: postgis/postgis:16-3.4
+    restart: unless-stopped
+    mem_limit: 1g
+    environment:
+      POSTGRES_USER: atlas
+      POSTGRES_PASSWORD: ${ATLAS_PG_PASSWORD:?set ATLAS_PG_PASSWORD in platform/.env}
+      POSTGRES_DB: atlas
+    ports:
+      - "127.0.0.1:5440:5432"
+    volumes:
+      - realty_atlas_pg:/var/lib/postgresql/data
+    healthcheck:
+      test: ["CMD-SHELL", "pg_isready -U atlas -d atlas"]
+      interval: 5s
+      timeout: 3s
+      retries: 20
+  jobs:
+    build: .
+    mem_limit: 768m
+    env_file: .env
+    environment:
+      DATABASE_URL: postgresql://atlas:${ATLAS_PG_PASSWORD}@db:5432/atlas
+      TEST_ADMIN_URL: postgresql://atlas:${ATLAS_PG_PASSWORD}@db:5432/postgres
+    volumes:
+      - ./:/app
+    depends_on:
+      db:
+        condition: service_healthy
+    profiles: ["jobs"]
+  # Plan 3 A8: ad partitions + daily rollup + counter purge, hourly, inside the project (no host
+  # cron). Alert: `docker compose logs ads-maint | grep "ALERT ads_maint_failed"`; the healthcheck
+  # fails once the last successful run is older than 2 hours.
+  ads-maint:
+    build: .
+    restart: unless-stopped
+    mem_limit: 128m
+    env_file: .env
+    environment:
+      DATABASE_URL: postgresql://atlas:${ATLAS_PG_PASSWORD}@db:5432/atlas
+    command: ["python", "-m", "atlas_platform.ads.maint", "--loop"]
+    depends_on:
+      db:
+        condition: service_healthy
+    healthcheck:
+      test: ["CMD", "python", "-m", "atlas_platform.ads.maint", "--check"]
+      interval: 5m
+      timeout: 20s
+      start_period: 10m
+      retries: 1
+    networks: [default]
+  # Plan 3 Task 7c: analytics partitions, rollups, 13-month raw-event retention and daily-salt purge,
+  # hourly. DEFINED BUT NOT STARTED: `docker compose up` skips it; start with
+  # `docker compose --profile analytics up -d analytics-maint` once the collector is live.
+  # Alert: `docker compose logs analytics-maint | grep "ALERT analytics_maint_failed"`.
+  analytics-maint:
+    build: .
+    profiles: ["analytics"]
+    restart: unless-stopped
+    mem_limit: 128m
+    env_file: .env
+    environment:
+      DATABASE_URL: postgresql://atlas:${ATLAS_PG_PASSWORD}@db:5432/atlas
+    command: ["python", "-m", "atlas_platform.analytics.maint", "--loop"]
+    depends_on:
+      db:
+        condition: service_healthy
+    healthcheck:
+      test: ["CMD", "python", "-m", "atlas_platform.analytics.maint", "--check"]
+      interval: 5m
+      timeout: 20s
+      start_period: 10m
+      retries: 1
+    networks: [default]
+  api:
+    build: .
+    restart: unless-stopped
+    mem_limit: 256m
+    # keep-alive 130 s (all three servers): longer than every client (web 4 s, Caddy 2 min), so the client, never the server, closes an idle socket.
+    # --proxy-headers + the pinned Caddy address: the login rate limit sees the real client IP.
+    command: >
+      uvicorn atlas_platform.api.app:app_factory --factory --host 0.0.0.0 --port 8000
+      --proxy-headers --forwarded-allow-ips=172.29.77.2 --timeout-keep-alive 130
+    environment:
+      API_DATABASE_URL: ${API_DATABASE_URL:?set API_DATABASE_URL in platform/.env}
+      ATLAS_AD_TOKEN_KEY: ${ATLAS_AD_TOKEN_KEY:-}  # the API refuses to start without it
+      # ads, visitor accounts and their mail webhook: 403 unless true (data-public launch keeps it false)
+      COMMERCIAL_LIVE: ${COMMERCIAL_LIVE:-false}
+      # DB-IP City Lite (CC BY 4.0, credited on /data-credits): coarse city/state per visit (collector) and at sign-in.
+      # Unset = no place is stored. The file lives in platform/data/geoip (outside git), mounted read-only.
+      ATLAS_GEOIP_DB: ${ATLAS_GEOIP_DB:-}
+      # members (sign-up, sign-in, admin console): the address-encryption key, this site's own origin (a browser POST must come from it) and the
+      # sign-up switch. Without the key the member routes answer 503; the rest of the API is unaffected.
+      ATLAS_PII_KEY: ${ATLAS_PII_KEY:-}
+      ATLAS_PUBLIC_BASE_URL: ${ATLAS_PUBLIC_BASE_URL:-https://growthatlas.in}
+      MEMBERS_REGISTRATION: ${MEMBERS_REGISTRATION:-open}
+      # console writes that run the importer/publisher (imports, review, source on/off, refresh, pilot): a separate narrow DB role, never the public
+      # pool. Unset = those routes answer 503 and nothing else changes. The password is set once out of band (see migration 0073).
+      CONSOLE_OPS_DSN: ${CONSOLE_OPS_DSN:-}
+      ATLAS_AD_ASSET_DIR: /data/ad-assets # creative uploads and project-ad QR checks (same volume the ads service wrote before)
+      PERF_DIR: /run/atlas/perf
+    volumes:
+      - ./data/geoip:/geoip:ro
+      - ad_assets:/data/ad-assets
+      - ../web/perf:/run/atlas/perf:ro # Lighthouse results for the console Performance page (read-only)
+    depends_on:
+      db:
+        condition: service_healthy
+    networks: [default, edge]
+    healthcheck:
+      test: ["CMD", "python", "-c", "import urllib.request as u; u.urlopen('http://127.0.0.1:8000/healthz', timeout=3)"]
+      interval: 10s
+      timeout: 4s
+      retries: 6
+  admin:
+    build: .
+    restart: unless-stopped
+    mem_limit: 256m
+    command: >
+      uvicorn atlas_platform.admin.app:app_factory --factory --host 0.0.0.0 --port 8001
+      --proxy-headers --forwarded-allow-ips=172.29.77.2 --timeout-keep-alive 130
+    environment:
+      ADMIN_AUTH_DATABASE_URL: ${ADMIN_AUTH_DATABASE_URL:?set in platform/.env}
+      ADMIN_DB_BASE_URL: ${ADMIN_DB_BASE_URL:?set in platform/.env}
+      ADMIN_TOTP_KEY: ${ADMIN_TOTP_KEY:?set in platform/.env}
+      ATLAS_PII_KEY: ${ATLAS_PII_KEY:?set in platform/.env}
+      ATLAS_ENV_FILE: /run/atlas/admin.env
+      ATLAS_AD_ASSET_DIR: /data/ad-assets
+    volumes:
+      - ./.env:/run/atlas/admin.env:ro # per-admin DB passwords (ADMIN_DB_PW_<NAME>); never logged
+      - ../web/perf:/run/atlas/perf:ro # Lighthouse results for /admin/performance (read-only)
+      - ad_assets:/data/ad-assets # the only writer of sponsored images; Caddy mounts the same volume read-only
+    depends_on:
+      db:
+        condition: service_healthy
+    networks: [default, edge]
+    healthcheck:
+      test: ["CMD", "python", "-c", "import urllib.request as u; u.urlopen('http://127.0.0.1:8001/healthz', timeout=3)"]
+      interval: 10s
+      timeout: 4s
+      retries: 6
+  # Advertiser portal (Plan 3 Tasks 5-6): invite-link sign-in, placements, creative builder, funnel, leads. Reads and writes nothing but through
+  # portal.* functions (role atlas_portal). Same ad-assets volume as the admin: the creative builder saves images where the admin approves them.
+  portal:
+    build: .
+    restart: unless-stopped
+    mem_limit: 256m
+    command: >
+      uvicorn atlas_platform.portal.app:app_factory --factory --host 0.0.0.0 --port 8002
+      --proxy-headers --forwarded-allow-ips=172.29.77.2 --timeout-keep-alive 130
+    environment:
+      ADVERTISER_DATABASE_URL: ${ADVERTISER_DATABASE_URL:?set ADVERTISER_DATABASE_URL in platform/.env}
+      ATLAS_PORTAL_KEY: ${ATLAS_PORTAL_KEY:?set ATLAS_PORTAL_KEY in platform/.env}
+      ATLAS_AD_ASSET_DIR: /data/ad-assets
+    volumes:
+      - ad_assets:/data/ad-assets
+    depends_on:
+      db:
+        condition: service_healthy
+    networks: [default, edge]  # the stack Caddy sits on the edge network only, so the portal must be on it to be reached
+    healthcheck:
+      test: ["CMD", "python", "-c", "import urllib.request as u; u.urlopen('http://127.0.0.1:8002/healthz', timeout=3)"]
+      interval: 10s
+      timeout: 4s
+      retries: 6
+  web:
+    build: ../web
+    restart: unless-stopped
+    mem_limit: 512m
+    environment:
+      API_URL: http://api:8000
+      PUBLIC_LAUNCH: ${PUBLIC_LAUNCH:-false}
+      DATA_PUBLIC: ${DATA_PUBLIC:-false}  # data-public launch: measured pages indexable, commercial still off
+      REVISION: ${REVISION:-unknown}
+      SITE_URL: ${SITE_URL:-http://127.0.0.1:8088}
+    depends_on:
+      api:
+        condition: service_healthy
+    networks: [default, edge]
+    healthcheck:
+      test: ["CMD", "wget", "-q", "-O", "/dev/null", "http://127.0.0.1:3000/healthz"]
+      interval: 10s
+      timeout: 4s
+      retries: 6
+  pagecache:
+    image: nginx:1.27-alpine
+    restart: unless-stopped
+    mem_limit: 256m
+    volumes:
+      - ../deploy/pagecache.conf:/etc/nginx/nginx.conf:ro
+    tmpfs:
+      - /var/cache/nginx:size=256m # emptied on every restart; deploy.sh restarts it so a new build never meets old pages
+    depends_on:
+      web:
+        condition: service_healthy
+    networks: [default, edge] # Caddy sits on edge only and must resolve this name; web is on both
+    healthcheck:
+      test: ["CMD", "wget", "-q", "-O", "/dev/null", "http://127.0.0.1:80/pagecache-health"]
+      interval: 10s
+      timeout: 4s
+      retries: 6
+  caddy:
+    image: caddy:2.8-alpine
+    restart: unless-stopped
+    mem_limit: 64m
+    # 8088 stays loopback-only (SSH tunnel). 80/443 serve growthatlas.in with automatic HTTPS; publish them ONLY once
+    # deploy/launch_check.sh reports READY (Plan 2 gate) and the firewall allows 80/443 (docs/platform/DOMAIN_GROWTHATLAS.md).
+    ports:
+      - "127.0.0.1:8088:8088"
+      # Safe by default: loopback on spare ports. Go-live sets EDGE_BIND=0.0.0.0 EDGE_HTTP=80 EDGE_HTTPS=443 in platform/.env (only after
+      # launch_check READY and with the firewall open); a temporary edge container may hold 80/443 until then.
+      - "${EDGE_BIND:-127.0.0.1}:${EDGE_HTTP:-8081}:80"
+      - "${EDGE_BIND:-127.0.0.1}:${EDGE_HTTPS:-8444}:443"
+      - "${EDGE_BIND:-127.0.0.1}:${EDGE_HTTPS:-8444}:443/udp"
+    environment:
+      PUBLIC_LAUNCH: ${PUBLIC_LAUNCH:-false}
+      ADMIN_ALLOW_IPS: ${ADMIN_ALLOW_IPS:-127.0.0.1/32 172.29.77.0/24}
+    volumes:
+      - ../deploy/Caddyfile:/etc/caddy/Caddyfile:ro
+      - caddy_data:/data # the issued certificate: losing it re-requests one and can hit rate limits
+      - ../tiles:/srv/tiles:ro # basemap.pmtiles (symlink or file), served with range requests
+      - ../map-assets:/srv/map-assets:ro # glyphs and sprites
+      - ad_assets:/srv/ad-assets:ro # sponsored images, written by the ads service only
+    depends_on:
+      web:
+        condition: service_healthy
+      pagecache:
+        condition: service_healthy
+      api:
+        condition: service_healthy
+      admin:
+        condition: service_healthy
+    networks:
+      edge:
+        ipv4_address: 172.29.77.2
+    healthcheck:
+      test: ["CMD", "wget", "-q", "-O", "/dev/null", "http://127.0.0.1:8088/healthz"]
+      interval: 10s
+      timeout: 4s
+      retries: 6
+volumes:
+  realty_atlas_pg:
+  ad_assets:
+  caddy_data:
+networks:
+  edge:
+    ipam:
+      config:
+        - subnet: 172.29.77.0/24
+          ip_range: 172.29.77.128/25 # dynamic addresses stay clear of the pinned Caddy address .2

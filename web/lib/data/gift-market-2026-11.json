@@ -1,0 +1,99 @@
+{
+  "note": "Source asking-rate lenses for GIFT City (Gandhinagar) as each source publishes them. Two sources, never blended into one number. Not our listing evidence; not registered sale prices.",
+  "squareyards": {
+    "label": "Source B",
+    "url": "https://www.squareyards.com/property-rates/gift-city-gandhinagar",
+    "apartment": [
+      {
+        "period": "Dec 2025",
+        "psf": 9150
+      },
+      {
+        "period": "Mar 2026",
+        "psf": 10200
+      },
+      {
+        "period": "Jun 2026",
+        "psf": 12700
+      },
+      {
+        "period": "Sep 2026",
+        "psf": 12400
+      }
+    ],
+    "office": {
+      "period": "Sep 2026",
+      "psf": 8550
+    },
+    "rent2bhk": {
+      "period": "Sep 2026",
+      "perMonth": 37500
+    },
+    "nearby": [
+      {
+        "name": "Kudasan",
+        "psf": 4650
+      },
+      {
+        "name": "Sargasan",
+        "psf": 4600
+      },
+      {
+        "name": "Randesan",
+        "psf": 4850
+      },
+      {
+        "name": "Koba",
+        "psf": 4500
+      },
+      {
+        "name": "Raysan",
+        "psf": 4450
+      }
+    ],
+    "checked": "2026-11-27"
+  },
+  "magicbricks": {
+    "label": "Source A",
+    "url": "https://www.magicbricks.com/Property-Rates-Trends/Multistorey-Apartment-rates-GIFT-City-in-Gandhinagar",
+    "seriesUrl": "https://www.magicbricks.com/property-for-sale-in-gift-city-gandhinagar-pppfs",
+    "apartment": [
+      {
+        "period": "Q4 2025",
+        "psf": 9350
+      },
+      {
+        "period": "Q1 2026",
+        "psf": 10562
+      },
+      {
+        "period": "Q2 2026",
+        "psf": 10616
+      },
+      {
+        "period": "Q3 2026",
+        "psf": 10521
+      }
+    ],
+    "band": {
+      "period": "Q3 2026",
+      "low": 8248,
+      "high": 12795
+    },
+    "annual": [
+      {
+        "year": 2023,
+        "psf": 6944
+      },
+      {
+        "year": 2024,
+        "psf": 8783
+      },
+      {
+        "year": 2025,
+        "psf": 9865
+      }
+    ],
+    "checked": "2026-11-27"
+  }
+}

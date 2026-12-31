@@ -1,0 +1,20 @@
+id: adanirealty
+tier: A
+consent: approved
+network: vpn
+decision_file: docs/access_decisions/adanirealty-2026-11-25.md
+hosts: [www.adanirealty.com]
+rate_seconds: 5
+daily_budget: 300
+contacts: drop
+adapter: adani_project
+seeds:
+  - "https://www.adanirealty.com/sitemap.xml"
+measure_type: asking_price
+options:
+  revisit_hours: 24
+  url_allow:  # Gujarat project pages only (decision file adanirealty-2026-11-25)
+    - "/residential-projects/(ahmedabad|gandhinagar)/[^/]+$"
+    - "/commercial-projects/(ahmedabad|gandhinagar)/[^/]+$"
+    - "/township/shantigram-ahmedabad$"
+    - 'sitemap\.xml$'

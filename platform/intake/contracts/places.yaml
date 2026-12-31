@@ -1,0 +1,7 @@
+id: places
+title: Place layer (places, aliases, links, listing-to-place, unresolved)
+match: {table: '^places_'}
+key: []
+mode: replace
+link: {by: none}
+publish: {view: place, grain: place, geo: [], caveats: "Used to resolve free-text localities to Atlas areas; unresolved rows are a review queue."}

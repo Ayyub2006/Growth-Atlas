@@ -1,0 +1,50 @@
+/* Nash's reference templates (artifact XEPP8vxAxkPN1gf7chV5jW, Main.dc.html + Area.dc.html), ported 1:1. Values are the
+   mockup's own; only live data differs. Scoped to .tpl / the chrome so other pages keep their layout. */
+.wrap:has(> .tpl){max-width:none;padding:0}
+main:has(.tpl){padding:0;min-height:0}
+.tpl{color:#0E1B2C;font-family:var(--sans)}
+.tpl a{color:#0B6E70}.tpl a:hover{color:#084F51}
+.tpl .w{max-width:1200px;margin:0 auto;padding:0 24px;box-sizing:border-box}
+.chrome .w{max-width:1240px;margin:0 auto;padding:0 16px;box-sizing:border-box} /* same edges as .wrap, so the logo lines up with the page title (it sat 28px right of it) */
+.tpl .h,.chrome .h{font-family:var(--serif);margin:0;letter-spacing:-.02em}
+.tpl .c{background:#fff;border:1px solid #DCE3EA;border-radius:18px;padding:22px;box-sizing:border-box;display:flex;flex-direction:column;gap:14px;min-width:0;position:relative}
+.tpl .e{font-size:12px;font-weight:700;letter-spacing:.09em;text-transform:uppercase}
+.tpl .src{font-size:12px;color:#55606E;margin:0}
+.tpl .tb{font:600 12px var(--sans);min-height:44px;padding:0 14px;border-radius:10px;border:1px solid #C9D2DC;background:#fff;color:#0E1B2C;cursor:pointer;display:inline-flex;align-items:center;list-style:none}
+.tpl .tb::-webkit-details-marker{display:none}
+.tpl .t{aspect-ratio:1;border-radius:9px;display:flex;align-items:center;justify-content:center;font-size:11px;font-weight:700;text-decoration:none}
+.tpl .t:hover{outline:2px solid #FFC857;outline-offset:1px}
+.tpl .bd{position:relative;height:20px;flex:1;min-width:120px}
+.tpl .bd i{position:absolute;top:9px;height:2px;border-radius:2px}
+.tpl .bd b{position:absolute;top:3px;height:14px;border-radius:7px}
+.tpl .g2{display:grid;grid-template-columns:repeat(auto-fit,minmax(300px,1fr));gap:20px}
+.tpl .s2{grid-column:span 2}@media(max-width:720px){.tpl .s2{grid-column:auto}}
+.tpl .r{display:flex;align-items:center;gap:12px;flex-wrap:wrap;font-size:14px;font-weight:600}
+.tpl .sr{position:absolute;left:-9999px}
+/* Table toggle: the mockup's "Table" button, as a details/summary (the table is the chart's text alternative) */
+.tpl .tt{position:absolute;top:22px;right:22px}
+.tpl .tt[open]{position:static;order:99}
+.tpl .tt[open] summary{margin-bottom:10px}
+.tpl .tt table{width:100%;border-collapse:collapse;font-size:13px}
+.tpl .tt th,.tpl .tt td{text-align:left;padding:6px 8px;border-bottom:1px solid #DCE3EA}
+.tpl .hd{padding-right:90px}
+.tpl .dk .tb{background:#12314A;color:#fff;border-color:#2B4A63}
+.tpl .dk .tt table,.tpl .dk .tt th,.tpl .dk .tt td{color:#fff;border-color:#2B4A63}
+/* chrome */
+.chrome-h{background:#0E1B2C}
+.chrome-h .row{display:flex;flex-wrap:wrap;align-items:center;gap:16px 28px;padding-top:14px;padding-bottom:14px}
+.chrome-h .brand{display:flex;align-items:center;gap:10px;text-decoration:none;color:#fff;min-height:44px}
+.chrome-h nav{display:flex;flex-wrap:wrap;gap:4px 22px;margin-left:auto;font-size:14px;font-weight:500}
+.chrome-h nav a{color:#D5DEE8;text-decoration:none;padding:12px 0}.chrome-h nav a:hover{color:#fff}
+.chrome-h .pill{font-size:12px;font-weight:700;color:#0E1B2C;background:#FFC857;border-radius:99px;padding:6px 12px}
+.chrome-h .hs{flex:1 1 240px;max-width:420px;margin-left:auto}
+.chrome-h .hs .search{display:flex;background:#12314A;border:1px solid #2B4A63;border-radius:12px;margin:0;position:relative}
+.chrome-h .hs input{flex:1;min-width:0;border:0;outline:0;background:transparent;color:#fff;font:500 14px var(--sans);padding:0 14px;min-height:44px;width:100%}
+.chrome-h .hs input::placeholder{color:#C3CFDB}
+.chrome-h .hs .search-note{position:absolute;top:100%;left:0;margin:4px 0 0;color:#C9D4E0;font-size:12px}
+.chrome-f{background:#0E1B2C;color:#B5C2D0;padding:28px 0;font-size:13px}
+.chrome-f .row{display:flex;flex-wrap:wrap;justify-content:space-between;gap:12px}
+.chrome-f a,.chrome-f .btnlink{color:#C9D4E0}
+.chrome-f .legal{display:flex;flex-wrap:wrap;gap:6px 18px;margin-top:14px;font-size:12px}
+.chrome-f .legal p{margin:0;flex-basis:100%;color:#8FA1B4}
+body:has(.tpl){background:#F2F5F8;color:#0E1B2C;color-scheme:light}

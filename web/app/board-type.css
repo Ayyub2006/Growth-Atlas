@@ -1,0 +1,25 @@
+/* JobLens type (2026-11-26): Hanken Grotesk, self-hosted variable 400-800 (SIL OFL 1.1, notice: /notices/hanken-grotesk-OFL.txt,
+   OFL text from google/fonts commit 714891563e901b1a0d8ebcaaa003b01604793888; same files as JobLens/aionhunt),
+   used for both the body and the headings of the boards. */
+@font-face { font-family: "Hanken Grotesk"; font-style: normal; font-weight: 400 800; font-display: swap;
+  src: url("/fonts/hanken-grotesk-latin.woff2") format("woff2");
+  unicode-range: U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304, U+0308, U+0329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD; }
+@font-face { font-family: "Hanken Grotesk"; font-style: normal; font-weight: 400 800; font-display: swap;
+  src: url("/fonts/hanken-grotesk-latin-ext.woff2") format("woff2");
+  unicode-range: U+0100-02BA, U+02BD-02C5, U+02C7-02CC, U+02CE-02D7, U+02DD-02FF, U+0304, U+0308, U+0329, U+1D00-1DBF, U+1E00-1E9F, U+1EF2-1EFF, U+2020, U+20A0-20AB, U+20AD-20C4, U+2113, U+2C60-2C7F, U+A720-A7FF; }
+/* Metric-matched fallback (ERR-005 CLS 0.23 at the late font swap): Arial-class local fonts scaled to Hanken's measured
+   metrics (size-adjust from glyph widths of real page text; ascent/descent from Hanken's hhea), so the swap moves nothing. */
+@font-face { font-family: "Hanken Fallback"; src: local("Arial"), local("ArialMT"), local("Liberation Sans"), local("LiberationSans"), local("Helvetica Neue"), local("Helvetica");
+  size-adjust: 99.88%; ascent-override: 100.12%; descent-override: 30.34%; line-gap-override: 0%; }
+.tpl-board { --sans: "Hanken Grotesk", "Hanken Fallback", ui-sans-serif, system-ui, sans-serif; --serif: "Hanken Grotesk", "Hanken Fallback", ui-sans-serif, system-ui, sans-serif; font-feature-settings: "ss01"; }
+.tpl-board .b-h { letter-spacing: -0.02em; font-weight: 700; }
+.tpl-board .b-c { border-radius: 22px; }
+
+/* unslop polish pass (2026-11-26, polish mode on the approved brand): sentence-case eyebrows without wide tracking,
+   headings and figures at 600 (hierarchy from size and colour, not weight), tabular figures, quiet status badge. */
+.tpl-board .b-e { text-transform: none !important; letter-spacing: 0 !important; font-size: 13px !important; font-weight: 600 !important; }
+.tpl-board .b-h { font-weight: 600 !important; }
+.tpl-board :is(.b-h, td, th, b) { font-variant-numeric: tabular-nums; }
+.tpl-board header > .b-nv > span { background: transparent !important; color: var(--k-text-A9B8C8) !important; border: 1px solid var(--k-border-2E4663) !important; font-weight: 500 !important; }
+/* the status pill renders EMPTY in public mode: never show an empty yellow dot (live 360/390 QA, 2026-11-26) */
+.tpl-board header > .b-nv > span:empty { display: none !important; }

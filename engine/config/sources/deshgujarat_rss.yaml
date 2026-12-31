@@ -1,0 +1,16 @@
+id: deshgujarat_rss
+tier: A
+consent: approved
+network: vpn
+decision_file: docs/access_decisions/deshgujarat_rss-2026-11-25.md
+hosts: [deshgujarat.com]
+rate_seconds: 60
+daily_budget: 48
+contacts: drop
+adapter: rss
+seeds:
+  - "https://deshgujarat.com/feed/"
+measure_type: context
+options:
+  revisit_hours: 6
+  keywords: [plot, flat, scheme, auda, rera, jantri, builder, township, gift city, real estate, property, housing, metro, ring road, tp scheme, development plan, apartment, villa, land]

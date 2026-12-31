@@ -1,0 +1,25 @@
+{
+  "fold": [
+    ["Kubernagr", "Kubernagar", "folded"],
+    ["Wadaj", "Vadaj", "folded"],
+    ["New Wadaj", "Nava Vadaj", "none"],
+    ["Bhopal", "Bopal", "folded"],
+    ["Shilaj", "Silaj", "folded"],
+    ["AHMEDABAD", "Ahmedabad", "exact"],
+    ["Sabar Kantha", "Sabarkantha", "exact"],
+    ["Saraspur-Rakhiyal", "Saraspur Rakhial", "folded"],
+    ["Narol Gam", "Narol", "folded"],
+    ["Thaltej", "Thaltej Village", "folded"],
+    ["Ghatlodia", "Ghatlodiya", "folded"],
+    ["Ambawadi", "Ambavadi", "folded"],
+    ["Navrangpura", "Navrangpura (DRAFT)", "exact"],
+    ["Odhav", "Vatva", "none"],
+    ["Vastral", "Vastrapur", "none"],
+    ["Naroda", "Narol", "none"],
+    ["Bopal", "South Bopal", "none"],
+    ["Sola", "Sali", "review"],
+    ["Khokhara", "Khokhra", "folded"],
+    ["Ghantlodia", "Ghatlodia", "review"],
+    ["Ellis Bridge", "Ellisbridge", "exact"]
+  ]
+}

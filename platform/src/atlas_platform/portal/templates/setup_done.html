@@ -1,0 +1,13 @@
+{% extends "base.html" %}
+{% block title %}Password saved{% endblock %}
+{% block body %}
+<h1>Password saved</h1>
+{% if totp_key %}
+<p class="lede">Add this account to your authenticator app now. It is shown once.</p>
+<div class="card">
+  <p>Setup key: <code>{{ totp_key }}</code></p>
+  <p class="muted">Or open this link on the device with the app: <a href="{{ totp_uri }}">{{ totp_uri }}</a></p>
+</div>
+{% endif %}
+<p><a class="btn" href="/advertiser/login">Go to sign in</a></p>
+{% endblock %}

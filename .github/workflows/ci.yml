@@ -1,0 +1,122 @@
+# Fast CI (Atlas). Production deploys are NOT done here: they run from the release runner (/root/atlas-release/release.sh) after this passes.
+# Standard: docs/platform/CICD_STANDARD.md. Actions are pinned to commit SHAs; permissions are read-only; PR runs are cancelled when superseded.
+name: CI
+
+on:
+  push:
+    branches: [main, platform/redesign]  # the release branch runs CI on every push; main only after it is merged
+    paths-ignore: ["**/*.md", "docs/**"]
+  pull_request:
+    branches: [main]
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+concurrency:
+  group: ${{ github.workflow }}-${{ github.ref }}
+  cancel-in-progress: ${{ github.event_name == 'pull_request' }}
+
+jobs:
+  changes:
+    name: Detect changes
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    outputs:
+      web: ${{ steps.f.outputs.web }}
+      platform: ${{ steps.f.outputs.platform }}
+    steps:
+      - id: f
+        env:
+          GH_TOKEN: ${{ github.token }}
+          BASE: ${{ github.event.pull_request.base.sha || github.event.before }}
+          HEAD: ${{ github.sha }}
+          REPO: ${{ github.repository }}
+        run: |
+          set -euo pipefail
+          files=""
+          if [ -n "${BASE:-}" ] && [ "$BASE" != "0000000000000000000000000000000000000000" ]; then
+            files="$(gh api "repos/$REPO/compare/$BASE...$HEAD" --paginate --jq '.files[].filename' || true)"
+          fi
+          # No base to compare (first push, manual run) or the API failed: run everything. Fails safe.
+          if [ -z "$files" ]; then echo "web=true" >> "$GITHUB_OUTPUT"; echo "platform=true" >> "$GITHUB_OUTPUT"; exit 0; fi
+          grep -qE '^(web/|\.github/)' <<<"$files" && echo "web=true" >> "$GITHUB_OUTPUT" || echo "web=false" >> "$GITHUB_OUTPUT"
+          grep -qE '^(platform/|\.github/)' <<<"$files" && echo "platform=true" >> "$GITHUB_OUTPUT" || echo "platform=false" >> "$GITHUB_OUTPUT"
+
+  web:
+    name: Web (types, lint, unit)
+    needs: changes
+    if: needs.changes.outputs.web == 'true'
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    defaults:
+      run:
+        working-directory: web
+    steps:
+      - uses: actions/checkout@11bd71901bbe5b1630ceea73d27597364c9af683 # v4.2.2
+        with:
+          fetch-depth: 1
+          persist-credentials: false
+      - uses: actions/setup-node@39370e3970a6d050c480ffad4ff0ed4d3fdee5af # v4.1.0
+        with:
+          node-version: "22"
+          cache: npm
+          cache-dependency-path: web/package-lock.json
+      - run: npm ci --prefer-offline --no-audit --no-fund
+      - run: npm run typecheck
+      - run: npm run lint
+      - run: npm run test:unit
+
+  platform:
+    name: Platform (ruff, pytest)
+    needs: changes
+    if: needs.changes.outputs.platform == 'true'
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    services:
+      postgres:
+        image: postgis/postgis:16-3.4  # the tests CREATE EXTENSION postgis, as production does
+        env:
+          POSTGRES_PASSWORD: postgres
+        ports: ["5432:5432"]
+        options: >-
+          --health-cmd "pg_isready -U postgres" --health-interval 5s --health-timeout 5s --health-retries 10
+    env:
+      DATABASE_URL: postgresql://postgres:postgres@localhost:5432/postgres
+      TEST_ADMIN_URL: postgresql://postgres:postgres@localhost:5432/postgres
+      PYTHONPATH: src
+    defaults:
+      run:
+        working-directory: platform
+    steps:
+      - uses: actions/checkout@11bd71901bbe5b1630ceea73d27597364c9af683 # v4.2.2
+        with:
+          fetch-depth: 1
+          persist-credentials: false
+      - uses: astral-sh/setup-uv@887a942a15af3a7626099df99e897a18d9e5ab3a # v5.1.0
+        with:
+          enable-cache: true
+          cache-dependency-glob: platform/pyproject.toml
+      - run: uv sync --frozen
+      - run: uv run ruff check .
+      # 30 files predate the formatter; reformatting them is a separate mechanical change. Advisory until then (never a silent skip: it is reported).
+      - run: uv run ruff format --check .
+        continue-on-error: true
+      - run: uv run pytest -q
+
+  # The only required check: it always runs, so a skipped job (nothing changed there) never leaves branch protection pending,
+  # and a failed or cancelled job can never be overlooked.
+  ci-status:
+    name: CI quality gate
+    needs: [changes, web, platform]
+    if: always()
+    runs-on: ubuntu-latest
+    timeout-minutes: 2
+    steps:
+      - env:
+          RESULTS: ${{ needs.changes.result }} ${{ needs.web.result }} ${{ needs.platform.result }}
+        run: |
+          echo "results: $RESULTS"
+          for r in $RESULTS; do
+            case "$r" in success|skipped) ;; *) echo "CI failed ($r)"; exit 1 ;; esac
+          done

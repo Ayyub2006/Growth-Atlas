@@ -1,0 +1,501 @@
+version: 1
+note: Hand-curated. English aliases are standard spellings; Gujarati and Hindi aliases are transliterations and are UNVERIFIED
+  until reviewed by a local reader. Add aliases here, never in code.
+localities:
+- key: bopal
+  name: Bopal
+  aliases:
+  - bopal
+  - બોપલ
+  - बोपल
+- key: south_bopal
+  name: South Bopal
+  aliases:
+  - south bopal
+  - s bopal
+  - સાઉથ બોપલ
+  - साउथ बोपल
+- key: shela
+  name: Shela
+  aliases:
+  - shela
+  - શેલા
+  - शेला
+- key: bopal_shela
+  name: Bopal-Shela
+  aliases:
+  - bopal shela
+  - bopal-shela
+  - બોપલ શેલા
+  - बोपल शेला
+- key: ghuma
+  name: Ghuma
+  aliases:
+  - ghuma
+  - ઘુમા
+  - घुमा
+- key: satellite
+  name: Satellite
+  aliases:
+  - satellite
+  - satellite road
+  - સેટેલાઇટ
+  - सैटेलाइट
+- key: prahlad_nagar
+  name: Prahlad Nagar
+  aliases:
+  - prahlad nagar
+  - prahladnagar
+  - પ્રહલાદનગર
+  - प्रह्लाद नगर
+- key: sg_highway
+  name: SG Highway
+  aliases:
+  - sg highway
+  - s g highway
+  - sg road
+  - sarkhej gandhinagar highway
+  - sarkhej-gandhinagar highway
+  - એસ જી હાઈવે
+  - એસ.જી. હાઇવે
+  - एस जी हाईवे
+- key: thaltej
+  name: Thaltej
+  aliases:
+  - thaltej
+  - થલતેજ
+  - थलतेज
+- key: bodakdev
+  name: Bodakdev
+  aliases:
+  - bodakdev
+  - બોડકદેવ
+  - बोडकदेव
+- key: vastrapur
+  name: Vastrapur
+  aliases:
+  - vastrapur
+  - વસ્ત્રાપુર
+  - वस्त्रापुर
+- key: science_city
+  name: Science City
+  aliases:
+  - science city
+  - સાયન્સ સિટી
+  - साइंस सिटी
+- key: sola
+  name: Sola
+  aliases:
+  - sola
+  - sola road
+  - સોલા
+  - सोला
+- key: gota
+  name: Gota
+  aliases:
+  - gota
+  - ગોતા
+  - गोटा
+- key: chandkheda
+  name: Chandkheda
+  aliases:
+  - chandkheda
+  - ચાંદખેડા
+  - चांदखेड़ा
+- key: motera
+  name: Motera
+  aliases:
+  - motera
+  - મોટેરા
+  - मोटेरा
+- key: naranpura
+  name: Naranpura
+  aliases:
+  - naranpura
+  - નારણપુરા
+  - नारणपुरा
+- key: navrangpura
+  name: Navrangpura
+  aliases:
+  - navrangpura
+  - નવરંગપુરા
+  - नवरंगपुरा
+- key: paldi
+  name: Paldi
+  aliases:
+  - paldi
+  - પાલડી
+  - पालडी
+- key: vasna
+  name: Vasna
+  aliases:
+  - vasna
+  - વાસણા
+  - वासणा
+- key: maninagar
+  name: Maninagar
+  aliases:
+  - maninagar
+  - mani nagar
+  - મણિનગર
+  - मणिनगर
+- key: naroda
+  name: Naroda
+  aliases:
+  - naroda
+  - નરોડા
+  - नरोडा
+- key: nikol
+  name: Nikol
+  aliases:
+  - nikol
+  - નિકોલ
+  - निकोल
+- key: vastral
+  name: Vastral
+  aliases:
+  - vastral
+  - વસ્ત્રાલ
+  - वस्त्राल
+- key: odhav
+  name: Odhav
+  aliases:
+  - odhav
+  - ઓઢવ
+  - ओढव
+- key: bapunagar
+  name: Bapunagar
+  aliases:
+  - bapunagar
+  - bapu nagar
+  - બાપુનગર
+  - बापूनगर
+- key: ranip
+  name: Ranip
+  aliases:
+  - ranip
+  - રાણીપ
+  - रानिप
+- key: memnagar
+  name: Memnagar
+  aliases:
+  - memnagar
+  - મેમનગર
+  - मेमनगर
+- key: ghatlodia
+  name: Ghatlodia
+  aliases:
+  - ghatlodia
+  - ઘાટલોડિયા
+  - घाटलोडिया
+- key: jodhpur
+  name: Jodhpur
+  aliases:
+  - jodhpur
+  - jodhpur cross road
+  - જોધપુર
+  - जोधपुर
+- key: makarba
+  name: Makarba
+  aliases:
+  - makarba
+  - મકરબા
+  - मकरबा
+- key: sarkhej
+  name: Sarkhej
+  aliases:
+  - sarkhej
+  - સરખેજ
+  - सरखेज
+- key: vejalpur
+  name: Vejalpur
+  aliases:
+  - vejalpur
+  - વેજલપુર
+  - वेजलपुर
+- key: juhapura
+  name: Juhapura
+  aliases:
+  - juhapura
+  - જુહાપુરા
+  - जुहापुरा
+- key: ambli
+  name: Ambli
+  aliases:
+  - ambli
+  - ambali
+  - આંબલી
+  - आंबली
+- key: sanand
+  name: Sanand
+  aliases:
+  - sanand
+  - સાણંદ
+  - सानंद
+- key: gandhinagar
+  name: Gandhinagar
+  aliases:
+  - gandhinagar
+  - ગાંધીનગર
+  - गांधीनगर
+- key: koba
+  name: Koba
+  aliases:
+  - koba
+  - કોબા
+  - कोबा
+- key: sargasan
+  name: Sargasan
+  aliases:
+  - sargasan
+  - સરગાસણ
+  - सरगासन
+- key: adalaj
+  name: Adalaj
+  aliases:
+  - adalaj
+  - અડાલજ
+  - अडालज
+- key: kalol
+  name: Kalol
+  aliases:
+  - kalol
+  - કલોલ
+  - कलोल
+- key: shilaj
+  name: Shilaj
+  aliases:
+  - shilaj
+  - શીલજ
+  - शिलज
+- key: gurukul
+  name: Gurukul
+  aliases:
+  - gurukul
+  - gurukul road
+  - ગુરુકુળ
+  - गुरुकुल
+- key: ellisbridge
+  name: Ellisbridge
+  aliases:
+  - ellisbridge
+  - ellis bridge
+  - એલિસબ્રિજ
+  - एलिसब्रिज
+- key: ashram_road
+  name: Ashram Road
+  aliases:
+  - ashram road
+  - આશ્રમ રોડ
+  - आश्रम रोड
+- key: cg_road
+  name: CG Road
+  aliases:
+  - cg road
+  - c g road
+  - સી જી રોડ
+  - सी जी रोड
+- key: law_garden
+  name: Law Garden
+  aliases:
+  - law garden
+  - લૉ ગાર્ડન
+  - લો ગાર્ડન
+  - लॉ गार्डन
+- key: ambawadi
+  name: Ambawadi
+  aliases:
+  - ambawadi
+  - ambavadi
+  - આંબાવાડી
+  - आम्बावाडी
+- key: usmanpura
+  name: Usmanpura
+  aliases:
+  - usmanpura
+  - ઉસ્માનપુરા
+  - उस्मानपुरा
+- key: vadaj
+  name: Vadaj
+  aliases:
+  - vadaj
+  - વાડજ
+  - वाडज
+- key: sabarmati
+  name: Sabarmati
+  aliases:
+  - sabarmati
+  - સાબરમતી
+  - साबरमती
+- key: asarwa
+  name: Asarwa
+  aliases:
+  - asarwa
+  - અસારવા
+  - असारवा
+- key: shahibaug
+  name: Shahibaug
+  aliases:
+  - shahibaug
+  - શાહીબાગ
+  - शाहीबाग
+- key: gomtipur
+  name: Gomtipur
+  aliases:
+  - gomtipur
+  - ગોમતીપુર
+  - गोमतीपुर
+- key: rakhial
+  name: Rakhial
+  aliases:
+  - rakhial
+  - રખિયાલ
+  - रखियाल
+- key: khokhra
+  name: Khokhra
+  aliases:
+  - khokhra
+  - ખોખરા
+  - खोखरा
+- key: kankaria
+  name: Kankaria
+  aliases:
+  - kankaria
+  - કાંકરિયા
+  - कांकरिया
+- key: ghodasar
+  name: Ghodasar
+  aliases:
+  - ghodasar
+  - ઘોડાસર
+  - घोडासर
+- key: isanpur
+  name: Isanpur
+  aliases:
+  - isanpur
+  - ઈસનપુર
+  - इसनपुर
+- key: bavla
+  name: Bavla
+  aliases:
+  - bavla
+  - બાવળા
+  - बावला
+- key: dholka
+  name: Dholka
+  aliases:
+  - dholka
+  - ધોળકા
+  - धोलका
+- key: changodar
+  name: Changodar
+  aliases:
+  - changodar
+  - ચાંગોદર
+  - चांगोदर
+- key: narol
+  name: Narol
+  aliases:
+  - narol
+  - નરોલ
+  - नरोल
+- key: tragad
+  name: Tragad
+  aliases:
+  - tragad
+  - ત્રાગડ
+  - त्रागड
+- key: chenpur
+  name: Chenpur
+  aliases:
+  - chenpur
+  - ચેનપુર
+  - चेनपुर
+- key: zundal
+  name: Zundal
+  aliases:
+  - zundal
+  - ઝુંડાલ
+  - झुंडाल
+- key: lapkaman
+  name: Lapkaman
+  aliases:
+  - lapkaman
+  - લપકામણ
+  - लपकामन
+- key: sanathal
+  name: Sanathal
+  aliases:
+  - sanathal
+  - સનાથલ
+  - सनाथल
+- key: hebatpur
+  name: Hebatpur
+  aliases:
+  - hebatpur
+  - હેબતપુર
+  - हेबतपुर
+- key: nirnay_nagar
+  name: Nirnay Nagar
+  aliases:
+  - nirnay nagar
+  - નિર્ણયનગર
+  - निर्णयनगर
+- key: jivraj_park
+  name: Jivraj Park
+  aliases:
+  - jivraj park
+  - જીવરાજ પાર્ક
+  - जीवराज पार्क
+- key: sindhu_bhavan_road
+  name: Sindhu Bhavan Road
+  aliases:
+  - sindhu bhavan road
+  - sindhu bhavan
+  - સિંધુ ભવન રોડ
+  - सिंधु भवन रोड
+- key: kubernagar
+  name: Kubernagar
+  aliases:
+  - kubernagar
+  - kuber nagar
+  - કુબેરનગર
+  - कुबेरनगर
+- key: saijpur_bogha
+  name: Saijpur Bogha
+  aliases:
+  - saijpur bogha
+  - સૈજપુર બોઘા
+  - सैजपुर बोघा
+- key: bhat
+  name: Bhat
+  aliases:
+  - bhat
+  - ભાટ
+  - भाट
+- key: vaishnodevi
+  name: Vaishnodevi Circle
+  aliases:
+  - vaishno devi circle
+  - vaishnodevi
+  - વૈષ્ણોદેવી
+  - वैष्णोदेवी
+- key: drive_in_road
+  name: Drive-in Road
+  aliases:
+  - drive in road
+  - drive-in road
+  - ડ્રાઇવ ઇન રોડ
+  - ड्राइव इन रोड
+- key: mithakhali
+  name: Mithakhali
+  aliases:
+  - mithakhali
+  - મીઠાખળી
+  - मीठाखली
+- key: lal_darwaja
+  name: Lal Darwaja
+  aliases:
+  - lal darwaja
+  - લાલ દરવાજા
+  - लाल दरवाजा

@@ -1,0 +1,493 @@
+state_code: GJ
+state_name: Gujarat
+source_derived: true
+unverified: true
+note: Names and dist_codes derived from the GujRERA CSV of 2026-11-24; LGD codes not
+  yet added.
+pin_prefixes:
+- '36'
+- '37'
+- '38'
+- '39'
+districts:
+- id: GJ-AHMEDABAD
+  name: AHmedabad
+  aliases:
+  - AHME
+  - AHmedabad
+  talukas:
+  - id: GJ-AHMEDABAD-AHMEDABAD_CITY
+    name: Ahmedabad City
+- id: GJ-AHMEDABAD
+  name: Ahmedabad
+  aliases:
+  - AHME
+  - Ahmedabad
+  - GANDHI
+  talukas:
+  - id: GJ-AHMEDABAD-AHMEDABAD_CITY
+    name: Ahmedabad City
+  - id: GJ-AHMEDABAD-BAVLA
+    name: Bavla
+  - id: GJ-AHMEDABAD-DASKROI
+    name: Daskroi
+  - id: GJ-AHMEDABAD-DHANDHUKA
+    name: Dhandhuka
+  - id: GJ-AHMEDABAD-DHOLERA
+    name: Dholera
+  - id: GJ-AHMEDABAD-DHOLKA
+    name: Dholka
+  - id: GJ-AHMEDABAD-GANDHINAGAR
+    name: Gandhinagar
+  - id: GJ-AHMEDABAD-KALOL
+    name: Kalol
+  - id: GJ-AHMEDABAD-MANDAL
+    name: Mandal
+  - id: GJ-AHMEDABAD-SANAND
+    name: Sanand
+  - id: GJ-AHMEDABAD-VATVA
+    name: Vatva
+  - id: GJ-AHMEDABAD-VIRAMGAM
+    name: Viramgam
+- id: GJ-AMRELI
+  name: Amreli
+  aliases:
+  - AMRE
+  - Amreli
+  talukas:
+  - id: GJ-AMRELI-AMRELI
+    name: Amreli
+  - id: GJ-AMRELI-LATHI
+    name: Lathi
+- id: GJ-ANAND
+  name: Anand
+  aliases:
+  - ANAN
+  - Anand
+  talukas:
+  - id: GJ-ANAND-ANAND
+    name: Anand
+  - id: GJ-ANAND-ANKLAV
+    name: Anklav
+  - id: GJ-ANAND-BORSAD
+    name: Borsad
+  - id: GJ-ANAND-KHAMBHAT
+    name: Khambhat
+  - id: GJ-ANAND-PETLAD
+    name: Petlad
+  - id: GJ-ANAND-UMRETH
+    name: Umreth
+- id: GJ-ARAVALLI
+  name: Aravalli
+  aliases:
+  - ARAV
+  - Aravalli
+  talukas:
+  - id: GJ-ARAVALLI-MODASA
+    name: Modasa
+- id: GJ-BANASKANTHA
+  name: Banaskantha
+  aliases:
+  - BANA
+  - Banaskantha
+  talukas:
+  - id: GJ-BANASKANTHA-DANTA
+    name: Danta
+  - id: GJ-BANASKANTHA-DEESA
+    name: Deesa
+  - id: GJ-BANASKANTHA-PALANPUR
+    name: Palanpur
+- id: GJ-BHARUCH
+  name: Bharuch
+  aliases:
+  - BHAR
+  - Bharuch
+  - VADO
+  talukas:
+  - id: GJ-BHARUCH-AMOD
+    name: Amod
+  - id: GJ-BHARUCH-ANKLESHWAR
+    name: Ankleshwar
+  - id: GJ-BHARUCH-ANKLESVAR
+    name: Anklesvar
+  - id: GJ-BHARUCH-BHARUCH
+    name: Bharuch
+  - id: GJ-BHARUCH-HANSOT
+    name: Hansot
+  - id: GJ-BHARUCH-VADODARA
+    name: Vadodara
+  - id: GJ-BHARUCH-VAGRA
+    name: Vagra
+- id: GJ-BHAVNAGAR
+  name: Bhavnagar
+  aliases:
+  - BHAV
+  - Bhavnagar
+  talukas:
+  - id: GJ-BHAVNAGAR-BHAVNAGAR
+    name: Bhavnagar
+  - id: GJ-BHAVNAGAR-MAHUVA
+    name: Mahuva
+  - id: GJ-BHAVNAGAR-MAHUVA_B
+    name: Mahuva (B)
+  - id: GJ-BHAVNAGAR-SIHOR
+    name: Sihor
+  - id: GJ-BHAVNAGAR-TALAJA
+    name: Talaja
+  - id: GJ-BHAVNAGAR-VALLABHIPUR
+    name: Vallabhipur
+- id: GJ-CHHOTA_UDAIPUR
+  name: Chhota Udaipur
+  aliases:
+  - CHUD
+  - ChhotaUdaipur
+  talukas:
+  - id: GJ-CHHOTA_UDAIPUR-CHHOTA_UDAIPUR
+    name: Chhota Udaipur
+- id: GJ-CHHOTA_UDEPUR
+  name: Chhota udepur
+  aliases:
+  - CHHO
+  - Chhotaudepur
+  talukas:
+  - id: GJ-CHHOTA_UDEPUR-CHHOTA_UDAIPUR
+    name: Chhota Udaipur
+- id: GJ-DAHOD
+  name: Dahod
+  aliases:
+  - DAHO
+  - Dahod
+  talukas:
+  - id: GJ-DAHOD-DEVGADBARIA
+    name: Devgadbaria
+- id: GJ-GANDHINAGAR
+  name: Gandhinagar
+  aliases:
+  - AHME
+  - GANDHI
+  - Gandhinagar
+  talukas:
+  - id: GJ-GANDHINAGAR-AHMEDABAD_CITY
+    name: Ahmedabad City
+  - id: GJ-GANDHINAGAR-DAHEGAM
+    name: Dahegam
+  - id: GJ-GANDHINAGAR-DEHGAM
+    name: Dehgam
+  - id: GJ-GANDHINAGAR-GANDHINAGAR
+    name: Gandhinagar
+  - id: GJ-GANDHINAGAR-KALOL
+    name: Kalol
+  - id: GJ-GANDHINAGAR-KALOL_G
+    name: Kalol (G)
+  - id: GJ-GANDHINAGAR-MANSA
+    name: Mansa
+- id: GJ-GIR_SOMNATH
+  name: Gir Somnath
+  aliases:
+  - GIR
+  - GISO
+  - GirSomnath
+  talukas:
+  - id: GJ-GIR_SOMNATH-TALALA
+    name: Talala
+  - id: GJ-GIR_SOMNATH-UNA
+    name: Una
+  - id: GJ-GIR_SOMNATH-VERAVAL
+    name: Veraval
+- id: GJ-JAMNAGAR
+  name: Jamnagar
+  aliases:
+  - JAMN
+  - Jamnagar
+  talukas:
+  - id: GJ-JAMNAGAR-DHROL
+    name: Dhrol
+  - id: GJ-JAMNAGAR-JAMNAGAR
+    name: Jamnagar
+  - id: GJ-JAMNAGAR-KALAVAD
+    name: Kalavad
+- id: GJ-JUNAGADH
+  name: Junagadh
+  aliases:
+  - JUNA
+  - Junagadh
+  talukas:
+  - id: GJ-JUNAGADH-JUNAGADH
+    name: Junagadh
+  - id: GJ-JUNAGADH-JUNAGADH_CITY
+    name: Junagadh City
+  - id: GJ-JUNAGADH-KESHOD
+    name: Keshod
+  - id: GJ-JUNAGADH-VANTHALI
+    name: Vanthali
+- id: GJ-KHEDA
+  name: Kheda
+  aliases:
+  - KHED
+  - Kheda
+  talukas:
+  - id: GJ-KHEDA-KHEDA
+    name: Kheda
+  - id: GJ-KHEDA-MAHEMDAVAD
+    name: Mahemdavad
+  - id: GJ-KHEDA-MATAR
+    name: Matar
+  - id: GJ-KHEDA-MEHMEDABAD
+    name: Mehmedabad
+  - id: GJ-KHEDA-NADIAD
+    name: Nadiad
+- id: GJ-KUTCH
+  name: Kutch
+  aliases:
+  - KUTC
+  - Kutch
+  talukas:
+  - id: GJ-KUTCH-ANJAR
+    name: Anjar
+  - id: GJ-KUTCH-BHUJ
+    name: Bhuj
+  - id: GJ-KUTCH-GANDHIDHAM
+    name: Gandhidham
+- id: GJ-MAHISAGAR
+  name: Mahisagar
+  aliases:
+  - MAHI
+  - MISR
+  - Mahisagar
+  talukas:
+  - id: GJ-MAHISAGAR-LUNAVADA
+    name: Lunavada
+  - id: GJ-MAHISAGAR-LUNAWADA
+    name: Lunawada
+- id: GJ-MEHSANA
+  name: Mehsana
+  aliases:
+  - MEHS
+  - Mehsana
+  talukas:
+  - id: GJ-MEHSANA-KADI
+    name: Kadi
+  - id: GJ-MEHSANA-MAHESANA
+    name: Mahesana
+  - id: GJ-MEHSANA-MEHSANA
+    name: Mehsana
+  - id: GJ-MEHSANA-UNJHA
+    name: Unjha
+  - id: GJ-MEHSANA-VADNAGAR
+    name: Vadnagar
+  - id: GJ-MEHSANA-VIJAPUR
+    name: Vijapur
+  - id: GJ-MEHSANA-VISNAGAR
+    name: Visnagar
+- id: GJ-MORBI
+  name: Morbi
+  aliases:
+  - MORB
+  - MRBI
+  - Morbi
+  talukas:
+  - id: GJ-MORBI-MORBI
+    name: Morbi
+  - id: GJ-MORBI-WANKANER
+    name: Wankaner
+- id: GJ-NAVSARI
+  name: Navsari
+  aliases:
+  - NAVS
+  - Navsari
+  talukas:
+  - id: GJ-NAVSARI-GANDEVI
+    name: Gandevi
+  - id: GJ-NAVSARI-JALALPORE
+    name: Jalalpore
+  - id: GJ-NAVSARI-NAVSARI
+    name: Navsari
+- id: GJ-PANCHMAHALS
+  name: Panchmahals
+  aliases:
+  - PANCH
+  - Panchmahals
+  talukas:
+  - id: GJ-PANCHMAHALS-GODHRA
+    name: Godhra
+  - id: GJ-PANCHMAHALS-HALOL
+    name: Halol
+  - id: GJ-PANCHMAHALS-KALOL
+    name: Kalol
+- id: GJ-PATAN
+  name: Patan
+  aliases:
+  - PATA
+  - Patan
+  talukas:
+  - id: GJ-PATAN-PATAN
+    name: Patan
+  - id: GJ-PATAN-RADHANPUR
+    name: Radhanpur
+- id: GJ-PORBANDAR
+  name: Porbandar
+  aliases:
+  - PORB
+  - Porbandar
+  talukas:
+  - id: GJ-PORBANDAR-PORBANDAR
+    name: Porbandar
+- id: GJ-RAJKOT
+  name: RAJKOT
+  aliases:
+  - RAJK
+  - RAJKOT
+  talukas:
+  - id: GJ-RAJKOT-RAJKOT
+    name: Rajkot
+- id: GJ-RAJKOT
+  name: Rajkot
+  aliases:
+  - RAJK
+  - Rajkot
+  talukas:
+  - id: GJ-RAJKOT-DHORAJI
+    name: Dhoraji
+  - id: GJ-RAJKOT-GONDAL
+    name: Gondal
+  - id: GJ-RAJKOT-JETPUR
+    name: Jetpur
+  - id: GJ-RAJKOT-KOTDA_SANGANI
+    name: Kotda Sangani
+  - id: GJ-RAJKOT-LODHIKA
+    name: Lodhika
+  - id: GJ-RAJKOT-PADDHARI
+    name: Paddhari
+  - id: GJ-RAJKOT-RAJKOT
+    name: Rajkot
+  - id: GJ-RAJKOT-UPLETA
+    name: Upleta
+- id: GJ-SURAT
+  name: SURAT
+  aliases:
+  - SURAT
+  talukas:
+  - id: GJ-SURAT-CHORASI
+    name: Chorasi
+  - id: GJ-SURAT-SURAT_CITY
+    name: Surat City
+- id: GJ-SABARKANTHA
+  name: Sabarkantha
+  aliases:
+  - SABKA
+  - Sabarkantha
+  talukas:
+  - id: GJ-SABARKANTHA-HIMATNAGAR
+    name: Himatnagar
+  - id: GJ-SABARKANTHA-PRANTIJ
+    name: Prantij
+- id: GJ-SABAR_KANTHA
+  name: Sabar Kantha
+  aliases:
+  - SABKA
+  - Sabar Kantha
+  talukas:
+  - id: GJ-SABAR_KANTHA-HIMATNAGAR
+    name: Himatnagar
+  - id: GJ-SABAR_KANTHA-PRANTIJ
+    name: Prantij
+  - id: GJ-SABAR_KANTHA-TALOD
+    name: Talod
+- id: GJ-SURAT
+  name: Surat
+  aliases:
+  - SURAT
+  - Surat
+  talukas:
+  - id: GJ-SURAT-BARDOLI
+    name: Bardoli
+  - id: GJ-SURAT-CHORASI
+    name: Chorasi
+  - id: GJ-SURAT-CHORYASI
+    name: Choryasi
+  - id: GJ-SURAT-KAMREJ
+    name: Kamrej
+  - id: GJ-SURAT-MAHUVA_S
+    name: Mahuva (S)
+  - id: GJ-SURAT-MANDVI
+    name: Mandvi
+  - id: GJ-SURAT-MANGROL
+    name: Mangrol
+  - id: GJ-SURAT-OLPAD
+    name: Olpad
+  - id: GJ-SURAT-PALSANA
+    name: Palsana
+  - id: GJ-SURAT-PUNA
+    name: Puna
+  - id: GJ-SURAT-SURAT_CITY
+    name: Surat City
+  - id: GJ-SURAT-UMARPADA
+    name: Umarpada
+- id: GJ-SURENDRANAGAR
+  name: Surendranagar
+  aliases:
+  - SURNAG
+  - Surendranagar
+  talukas:
+  - id: GJ-SURENDRANAGAR-DASADA
+    name: Dasada
+  - id: GJ-SURENDRANAGAR-WADHWAN
+    name: Wadhwan
+- id: GJ-TAPI
+  name: Tapi
+  aliases:
+  - TAPI
+  - Tapi
+  talukas:
+  - id: GJ-TAPI-SONGADH
+    name: Songadh
+  - id: GJ-TAPI-VYARA
+    name: Vyara
+- id: GJ-VADODARA
+  name: VADODARA
+  aliases:
+  - VADO
+  - VADODARA
+  talukas:
+  - id: GJ-VADODARA-VADODARA
+    name: Vadodara
+- id: GJ-VADODARA
+  name: Vadodara
+  aliases:
+  - VADO
+  - Vadodara
+  talukas:
+  - id: GJ-VADODARA-CHHOTA_UDAIPUR
+    name: Chhota Udaipur
+  - id: GJ-VADODARA-DABHOI
+    name: Dabhoi
+  - id: GJ-VADODARA-KARJAN
+    name: Karjan
+  - id: GJ-VADODARA-PADRA
+    name: Padra
+  - id: GJ-VADODARA-SAVLI
+    name: Savli
+  - id: GJ-VADODARA-SINOR
+    name: Sinor
+  - id: GJ-VADODARA-VADODARA
+    name: Vadodara
+  - id: GJ-VADODARA-VAGHODIA
+    name: Vaghodia
+- id: GJ-VALSAD
+  name: Valsad
+  aliases:
+  - VALS
+  - Valsad
+  talukas:
+  - id: GJ-VALSAD-DHARAMPUR
+    name: Dharampur
+  - id: GJ-VALSAD-PARDI
+    name: Pardi
+  - id: GJ-VALSAD-UMARGAM
+    name: Umargam
+  - id: GJ-VALSAD-UMBERGAON
+    name: Umbergaon
+  - id: GJ-VALSAD-VALSAD
+    name: Valsad
+  - id: GJ-VALSAD-VAPI
+    name: Vapi

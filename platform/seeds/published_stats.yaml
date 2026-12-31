@@ -1,0 +1,11 @@
+# Figures a source PUBLISHES directly. They win over values derived from rounded indices
+# (Codex 2026-11-25: RBI publishes all-India YoY 3.6%; the rounded 117.49/113.35 give 3.65 -> 3.7).
+version: 1
+stats:
+  - source_id: rbi_hpi
+    area: {level: country, name: India}
+    period: Q1.2026-27
+    base: "2022-23"
+    metric: yoy_pct
+    value: "3.6"
+    evidence: https://www.rbi.org.in/scripts/bs_pressreleasedisplay.aspx?prid=63436

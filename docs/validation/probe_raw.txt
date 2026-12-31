@@ -1,0 +1,20 @@
+== baanknet
+{"source_id": "baanknet", "requests": 2, "counts": {"ok": 2}, "bytes": 401699, "p50_ms": 186.71077047474682, "p95_ms": 286.35492695029825, "stopped_reason": "probe_complete"}
+== squareyards
+{"source_id": "squareyards", "requests": 2, "counts": {"ok": 2}, "bytes": 1378340, "p50_ms": 213.30874995328486, "p95_ms": 321.22223749756813, "stopped_reason": "probe_complete"}
+== adanirealty
+{"source_id": "adanirealty", "requests": 2, "counts": {"ok": 2}, "bytes": 608943, "p50_ms": 347.8238545358181, "p95_ms": 488.82679832167923, "stopped_reason": "probe_complete"}
+== auda
+{"source_id": "auda", "requests": 1, "counts": {"ok": 1}, "bytes": 129407, "p50_ms": 451.3514591380954, "p95_ms": 451.3514591380954, "stopped_reason": "probe_complete"}
+== deshgujarat_rss
+{"source_id": "deshgujarat_rss", "requests": 1, "counts": {"ok": 1}, "bytes": 13590, "p50_ms": 768.5596661176533, "p95_ms": 768.5596661176533, "stopped_reason": "probe_complete"}
+== gujrera
+{"source_id": "gujrera", "requests": 1, "counts": {"ok": 1}, "bytes": 4031, "p50_ms": 471.82254190556705, "p95_ms": 471.82254190556705, "stopped_reason": "probe_complete"}
+== 99acres
+{"source_id": "99acres", "requests": 3, "counts": {"robots_denied": 3}, "bytes": 0, "p50_ms": 0.0, "p95_ms": 0.0, "stopped_reason": "probe_complete"}
+== magicbricks
+{"source_id": "magicbricks", "requests": 2, "counts": {"robots_denied": 2}, "bytes": 0, "p50_ms": 0.0, "p95_ms": 0.0, "stopped_reason": "probe_complete"}
+== housing
+{"source_id": "housing", "requests": 2, "counts": {"robots_denied": 2}, "bytes": 0, "p50_ms": 0.0, "p95_ms": 0.0, "stopped_reason": "probe_complete"}
+== makaan
+{"source_id": "makaan", "requests": 2, "counts": {"robots_denied": 2}, "bytes": 0, "p50_ms": 0.0, "p95_ms": 0.0, "stopped_reason": "probe_complete"}

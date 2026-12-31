@@ -1,0 +1,19 @@
+{
+  "batch": "2026-12-03-promoters-full-intake",
+  "rows": 17118,
+  "distinct_promoters": 17118,
+  "columns": [
+    "reg_no",
+    "promoter_id",
+    "promoter_name",
+    "promoter_type",
+    "name_withheld",
+    "source_url",
+    "fetched_at"
+  ],
+  "csv": {
+    "name": "promoters_all_districts_2026-12-03.csv",
+    "bytes": 3572792,
+    "sha256": "0dbc4f4796df31b817ee717d54811d5638b68a7c5ff73e7a82380caea5596547"
+  }
+}

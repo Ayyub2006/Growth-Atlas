@@ -1,0 +1,138 @@
+version: 1
+district: Valsad
+fallback_locality: Vapi  # the town: counted only when no more specific place (Chala, Dungra, Gitanagar...) is also named
+exclude_phrases:  # never place a project: taluka labels (Valsad, Pardi, Vapi, Umbergaon, Dharampur, Kaprada, Nanapondha)
+- ta valsad
+- ta pardi
+- ta vapi
+- ta umbergaon
+- ta dharampur
+- ta kaprada
+- ta nanapondha
+- tal valsad
+- tal pardi
+- tal vapi
+- tal umbergaon
+- tal dharampur
+- tal kaprada
+- tal nanapondha
+- taluka valsad
+- taluka pardi
+- taluka vapi
+- taluka umbergaon
+- taluka dharampur
+- taluka kaprada
+- taluka nanapondha
+- t valsad
+- t pardi
+- t vapi
+- t umbergaon
+- t dharampur
+- t kaprada
+- t nanapondha
+note: >-
+  Hand-curated from GujRERA Valsad-district register addresses (word frequencies, 2026-11-27). Areas are the Valsad DISTRICT market (Vapi,
+  Pardi, Umbergaon and Dharampur are district towns, not Valsad city). Taluka labels are administrative context, never areas.
+# Umbergaon vs Umargam (Third Eye 2026-11-27, checked against the 406 register addresses): 28 addresses name Umbergaon, 1 names Umargam
+# ("Near Sunder Van , Umargam"), none name both; 6 of the 28 Umbergaon addresses sit in the Umargam taluka. The official municipality list
+# gives one body at "Umbergaon Town, Umargam" and the tehsil page uses Umargam: Umargam is the tehsil context, Umbergaon the town.
+# Umargam is therefore NOT an area: migration 0054 retires the published page (its one project is unplaced, still in the district total,
+# and /gujarat/valsad/umargam redirects to /gujarat/valsad). It is not merged into Umbergaon because the evidence does not prove they are
+# one place. Do not re-add it without address evidence for a distinct place.
+localities:
+- key: vapi
+  name: Vapi
+  aliases:
+  - vapi
+  - vapi town
+- key: chala
+  name: Chala
+  aliases:
+  - chala
+  - vapi chala
+  - chala vapi
+- key: dungra
+  name: Dungra
+  aliases:
+  - dungra
+- key: gitanagar
+  name: Gitanagar
+  aliases:
+  - gitanagar
+  - gita nagar
+- key: pardi
+  name: Pardi
+  aliases:
+  - pardi
+  - pardi town
+- key: umbergaon
+  name: Umbergaon
+  aliases:
+  - umbergaon
+  - umargam road umbergaon
+- key: dharampur
+  name: Dharampur
+  aliases:
+  - dharampur
+- key: haria
+  name: Haria
+  aliases:
+  - haria
+- key: kasba
+  name: Kasba
+  aliases:
+  - kasba
+- key: mogarawadi
+  name: Mogarawadi
+  aliases:
+  - mogarawadi
+  - mograwadi
+- key: killa_pardi
+  name: Killa Pardi
+  aliases:
+  - killa pardi
+- key: zampa
+  name: Zampa
+  aliases:
+  - zampa
+- key: damni
+  name: Damni
+  aliases:
+  - damni
+- key: manibaug
+  name: Manibaug
+  aliases:
+  - manibaug
+- key: kachigam
+  name: Kachigam
+  aliases:
+  - kachigam
+- key: bhilad
+  name: Bhilad
+  aliases:
+  - bhilad
+- key: sarigam
+  name: Sarigam
+  aliases:
+  - sarigam
+- key: valsad_town
+  name: Valsad Town
+  aliases:
+  - valsad town
+  - valsad city
+- key: tithal
+  name: Tithal
+  aliases:
+  - tithal
+- key: dungri
+  name: Dungri
+  aliases:
+  - dungri
+- key: saroli
+  name: Saroli
+  aliases:
+  - saroli
+- key: atul
+  name: Atul
+  aliases:
+  - atul

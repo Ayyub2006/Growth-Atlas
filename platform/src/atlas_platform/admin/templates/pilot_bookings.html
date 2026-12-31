@@ -1,0 +1,26 @@
+{% extends "base.html" %}
+{% block title %}Bookings{% endblock %}
+{% block body %}
+<h1>Bookings</h1>
+{% include "pilot_nav.html" %}
+{% if error %}<div role="alert" class="err">{{ error }}</div>{% endif %}
+<p class="muted">Guaranteed weeks run Monday to Sunday. Booking takes a ten-minute hold on every week first, so two buyers can never get the same week.</p>
+<h2>Book guaranteed weeks</h2>
+<form method="post" action="/admin/pilot/bookings">
+  <input type="hidden" name="csrf_token" value="{{ csrf_token }}">
+  <label>Approved creative <select name="ad_id" required>{% for a in approved %}<option value="{{ a[0] }}">{{ a[1] }}: {{ a[2] }} ({{ a[3] }})</option>{% endfor %}</select></label>
+  <label>Page <input name="page" placeholder="gujarat/ahmedabad/bopal" required></label>
+  <label>Lane <input name="lane" type="number" min="0" max="4" value="0" style="width:6rem"></label>
+  <label>First Monday <input name="start" type="date" required></label>
+  <label>Weeks (1 to 26) <input name="weeks" type="number" min="1" max="26" value="1" style="width:6rem"></label>
+  <p><button type="submit">Book</button></p>
+</form>
+{% if holds %}<h2>Holds in progress</h2>
+<ul>{% for h in holds %}<li>{{ h[0] }} {{ h[1] }} lane {{ h[2] }} week of {{ h[3] }} held by {{ h[4] }} until {{ h[5]|ist }}</li>{% endfor %}</ul>{% endif %}
+<h2>Placements</h2>
+<div class="tablewrap"><table>
+  <thead><tr><th>Page</th><th>Slot</th><th>Lane</th><th>From</th><th>Until (exclusive)</th><th>Advertiser</th><th>Creative</th><th>Tier</th></tr></thead>
+  <tbody>{% for p in placements %}<tr><td>{{ p[1] }}</td><td>{{ p[2] }}</td><td>{{ p[3] }}</td><td>{{ p[4] }}</td><td>{{ p[5] }}</td><td>{{ p[6] }}</td><td>{{ p[7] }}</td><td>{{ p[8] or 'standard' }}</td></tr>
+  {% else %}<tr><td colspan="8" class="muted">No placements yet.</td></tr>{% endfor %}</tbody>
+</table></div>
+{% endblock %}

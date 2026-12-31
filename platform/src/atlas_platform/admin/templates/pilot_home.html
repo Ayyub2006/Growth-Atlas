@@ -1,0 +1,10 @@
+{% extends "base.html" %}
+{% block title %}Pilot ads{% endblock %}
+{% block body %}
+<h1>Pilot ads</h1>
+{% include "pilot_nav.html" %}
+<p>{{ counts[0] }} advertisers, {{ counts[1] }} creatives waiting for review, {{ counts[2] }} placements live today.</p>
+<h2>Launch gate</h2>
+<p role="status"><strong>{{ 'READY' if ready else 'NOT READY' }}</strong> on the data checks. <a href="/admin/pilot/launch">Details</a></p>
+<ul>{% for c in gate %}<li>{{ c.label }}: {{ c.value }} (need {{ c.need }}) {{ 'ok' if c.ok else 'not yet' }}</li>{% endfor %}</ul>
+{% endblock %}

@@ -1,0 +1,7 @@
+id: delhi_civic
+title: Delhi civic reference (SEC ward population, MCD colony to ward to AC mapping, DMRC stations)
+match: {table: '^(delhi_(wards|colonies)_2022_delimitation|dmrc_stations)$'}
+key: []
+mode: replace
+link: {by: none}
+publish: {view: delhi_civic, grain: place, geo: [], caveats: "Official delimitation and population counts (SEC Delhi 2022) and a public station list. Context for area pages, never evidence of price."}

@@ -1,0 +1,495 @@
+GUJARAT REALTY ATLAS · BLUEPRINT FOR REVIEW
+What it looks like, what it does, how it is built
+Public site: anonymous analytics only. Admin console: everything we collect, with switches that decide what the public sees. Review
+version, 2026-11-20.
+Draft. The stack and screens are proposals, marked as my calls. Everything inherits the project rules
+already agreed: asking prices are labelled ASKING, the four measures are never blended, forecasts
+need a passing backtest, each source needs an access decision before production crawling.
+1. Vision and principles
+An investor, buyer or seller picks a place in Gujarat and sees, on one page, how that area is growing and developing, with the evidence
+behind every number. Behind it sits a private data warehouse that collects as much as we are allowed to collect. A control room
+decides, metric by metric, what becomes public.
+Collect wide, publish narrow
+The warehouse can hold far more than we ever show.
+Nothing is public by default.
+Every number has a receipt
+Source, date, sample size, coverage and label (ASKING,
+REGISTRY, STATUTORY, INDEX) on every card.
+Structural privacy
+The public site cannot reach raw data at all. It only receives
+pre-built aggregates, so a wrong switch cannot leak a listing.
+Honest about gaps
+Where data is thin it says "insufficient data" or "coverage
+unknown" instead of guessing.
+2. Who uses it
+ROLE SEES CAN DO
+Public visitor (no
+account)
+Published aggregates only Explore map, compare areas, run the scenario
+calculator, download aggregate reports
+Viewer (staff) Admin dashboards, read-only Browse data and quality reports
+Analyst Listing-level warehouse (admin tier) Query, review matches, draw boundaries, run
+backtests, propose metric changes
+Publisher Everything an analyst sees, plus the preview of
+the public site
+Approve and publish switch changes, roll back
+Contact steward
+(separate role)
+Contact vault only; viewers, analysts and
+publishers do not get it automatically
+Reveal or export a contact after recording a purpose;
+every reveal and export is audited
+Owner (Nash) Everything, including costs and audit logs Approve sources and spend, manage users, hard-lock
+rules
+3. Public site: look and features
+Look: the Night Atlas direction you chose: a dark Gujarat map with glowing city bubbles, bold colour ramps, Bricolage Grotesque
+headings, a light theme for daytime. Mobile first, because most visitors will arrive on phones.
+Gujarat Realty Atlas blueprint, draft 2026-11-20 · page 1 of 10
+
+=====PAGE=====
+Screens
+┌─  Gujarat map ──────────────────────────────────────────┐
+│  [Buyer] [Seller] [Investor]  layer: Asking price ▾       │
+│    ● Mehsana                                              │
+│         ● Gandhinagar ● AHMEDABAD     city card:           │
+│    ● Rajkot  ● Anand ● Vadodara        Ahmedabad  Deep      │
+│  ● Jamnagar        ● Bharuch          Asking ▲  · Supply ▲   │
+│               ● Surat                [Open area report]   │
+└────────────────────────────────────────────────────────┘
+┌─  Area report: Bopal–Shela ─────────────────────────────┐
+│  Deep coverage · updated 2 days ago · n=312              │
+│  [Asking] [Statutory] [City index] [RERA supply] cards   │
+│  Price distribution · change (matched cohorts, ASKING)   │
+│  What is being built · Delays · Infrastructure timeline  │
+│  Compare ▸   Scenario calculator ▸   Methodology ▸          │
+└────────────────────────────────────────────────────────┘
+Features
+Explore
+State map, city view, micro-market drill-down
+Layers: asking price, supply, new projects, construction
+progress, statutory rate, infrastructure, rent
+Search by city, locality or project area
+Audience lenses: buyer, seller, investor change the
+default cards
+Area report
+Four separate measure cards, never blended
+Price distribution (range and quartiles), not just an
+average
+Matched-cohort change, labelled ASKING
+Supply: new versus relisted, property type and BHK mix
+RERA pipeline: registered, under construction, delays
+Infrastructure and development timeline
+Compare and decide
+Compare up to three areas side by side
+Scenario calculator with your own assumptions and
+sensitivity ranges, clearly separate from measured data,
+no return promises
+No single opaque investment score. Separate signals
+first; a score only later, with each component validated
+and its uncertainty shown
+Shareable evidence cards with a permanent metric
+version, boundary version and observation dates, so they
+stay readable after data changes
+Downloadable aggregate report (PDF, CSV), approved
+aggregates only
+Forecasts
+Panel stays locked until there is enough multi-year
+history and the model beats a plain baseline in rolling
+out-of-sample tests
+The scenario calculator is the visitor's own assumptions,
+never presented as a forecast
+When shown: range not a single number, with backtest
+error displayed
+Trust
+Coverage badges: Deep, Basic, Insufficient data
+Evidence cards: source, date, sample size, range
+Methodology, glossary, data freshness banner, change log
+Reach
+English, Gujarati, Hindi
+Accessible (keyboard, contrast, screen reader)
+No accounts, no tracking of individuals
+My call: the public site is a static site on Cloudflare Pages reading published JSON files (the same approach as Flat Finder). It is fast,
+cheap and has nothing to hack into.
+Gujarat Realty Atlas blueprint, draft 2026-11-20 · page 2 of 10
+
+=====PAGE=====
+4. Admin console: what the control room does
+Health dashboard
+Crawl success, block and error rates per source
+Coverage against reported totals
+Alerts, host pressure, disk, backups, cost meter
+Source registry
+Every source with its access-decision file, owner, expiry
+Schedules, rate limits, daily budgets
+Per-source kill switch
+Data explorer
+Search all retained non-contact listing-level and project-
+level data (admin only), with sanitized snapshot beside
+parsed fields, parser version and hash, and no raw-body
+endpoint
+Filters by city, area, type, price band, source, date
+Every export is audited
+Entity workbench
+Review queue for cross-portal matches
+Merge, unmerge, audit samples, false-merge rate
+Status view: active, UNKNOWN, removed
+Geography editor
+Draw and edit micro-market boundaries on a map
+Assign projects and listings to areas, fix mis-assignments
+Quality center
+Anomalies, price outliers, duplicate spikes
+PII scanner results (critical if anything is found)
+Coverage by area, type and price band
+Forecast lab
+Model registry, backtest reports, baselines
+Approve or lock a forecast per area
+Content
+Methodology and glossary text, translations
+Curated infrastructure events with their official sources
+Operations
+Users, roles, audit log
+Backups and restore tests
+Config versions and rollback
+5. Visibility switchboard: what the public sees
+This is the heart of the admin side. Every public metric is a row in a catalog with its own switch.
+passes guardrails
+fails
+Private warehouse
+raw + listing level
+Metric builder
+aggregates with n, coverage
+Draft metrics
+admin only
+Switchboard
+OFF / PREVIEW / ON
+Publisher job Published JSON
+aggregates only Public site
+Blocked, reason shown
+Switch states
+OFF  the metric is no longer served from the canonical public endpoints in the next release. It does not erase copies already
+downloaded, cached or shared (JSON, PDF, CSV, screenshots). PREVIEW  admin-only: renders in the public layout behind login so
+Gujarat Realty Atlas blueprint, draft 2026-11-20 · page 3 of 10
+
+=====PAGE=====
+you can check it. ON  serving an approved metric version. A switch can be set globally, per city, per micro-market, per property
+type or per audience lens. A switch enables an approved metric version; it never exposes a raw table or an arbitrary query.
+What a catalog entry holds
+FIELD EXAMPLE
+Metric and full definition Median asking price per sq ft, residential flats. The definition must state: area denominator
+(carpet, built-up or super built-up, never mixed in one comparison), currency and unit, property
+state (ready, under construction, resale), and inclusion and exclusion rules
+Reproducibility pins (on every
+value and every shared evidence
+card)
+The exact set of source snapshots used, the parser and method version, and the micro-market
+boundary version, so a past figure can be reproduced after a parser or map edit
+Source and label Portals · ASKING (label cannot be removed)
+Granularity State, city, micro-market
+Sample, coverage and
+suppression rules
+Metric-specific thresholds (provisional until tested), coverage known or marked UNKNOWN, unit,
+denominator, freshness limit, aggregation rule
+Access gate Linked source file must be approved and not expired
+Switch state per scope Ahmedabad ON, Surat PREVIEW, others OFF
+Version and approver v14, approved by Nash, with a reason
+Guardrails that no switch can override (hard locks)
+Listing-level fields and any contact detail are not in the published store at all. They cannot be switched on because the
+public layer has nowhere to read them from.
+Each metric has its own minimum-sample, coverage and suppression rule, enforced when the aggregate is built. Cells
+below the rule are suppressed, not rounded. The numbers are provisional until the differencing test below passes.
+Portal-derived prices always carry the ASKING label. "Sold" is reserved for registry evidence.
+The four measures cannot be merged into one figure.
+A forecast cannot go ON unless its backtest report passes.
+A metric whose source has no approved, unexpired access decision cannot go ON.
+Switch changes are versioned, need a reason, and are logged. Rollback is one click.
+Publishing flow
+Change switches in draft, preview the public render, a second person (or Nash) approves, the publisher builds a new versioned release
+and swaps it in atomically, with a staged rollout for sensitive metrics. A kill switch stops a metric, a source, a city or the whole feed
+being served from the next release, and rollback restores the previous release.
+What OFF can and cannot do
+It stops future serving from our endpoints, with a bounded cache lifetime and a cache purge on release.
+It cannot recall data someone already downloaded, cached or screenshotted. We do not promise instant global retraction.
+Every release has a version, a changelog and an audit record, so we can show exactly what was public and when.
+A test checks that a disabled metric disappears from all canonical endpoints and caches.
+Provisional thresholds and privacy testing
+The earlier example of n ≥  10 is not a validated privacy or statistical gate. Thresholds are set per metric, labelled provisional, and tested
+before any metric goes ON: we try to recover hidden cells by differencing across area, property-type and time filters and across
+exports (a cell that is suppressed must not be derivable from the cells around it), and we check that statistical reliability matches the
+claim being made.
+Gujarat Realty Atlas blueprint, draft 2026-11-20 · page 4 of 10
+
+=====PAGE=====
+6. Backend: how data gets in and becomes a number
+ucrscraper - isolated project India exit
+Contact splitter
+contacts to vault
+Crawlers per source
+Lightpanda, polite, rate limited
+Contact vault
+encrypted, admin only
+Raw snapshots
+immutable, hashed
+Normalizer
+areas, types, geo
+Parsers
+Entity resolution
+dedupe with confidence
+Postgres warehouse
+Metric builder + backtests
+Publisher
+Admin API + console
+Scheduler + alerts Crawler exit
+proven India route
+Cloudflare Pages
+public site + JSON
+Gujarat Realty Atlas blueprint, draft 2026-11-20 · page 5 of 10
+
+=====PAGE=====
+COMPONENT JOB
+Crawlers One adapter per source. Respect robots, rate limits, daily budgets, circuit breaker on 403/429. Lightpanda for
+data pages, a real browser only where needed.
+Contact splitter Separates emails and phones from URLs and page bodies. Contacts go to the vault only when that source's
+access decision allows it; otherwise they are dropped. Tested with the known email-bearing GujRERA call: nothing
+may appear outside the vault.
+Raw snapshots Compressed files plus a database row (source, time, status, hash). Never edited.
+Parsers and
+normalizer
+Turn pages into fields; keep carpet, built-up and super built-up areas separate; map text localities to micro-
+markets.
+Entity resolution Cluster the same property across portals and relists. Store match reason and confidence. Audited samples.
+Metric builder Computes distributions, matched-cohort change, supply, coverage against reported totals. Marks UNKNOWN
+where no denominator exists.
+Publisher Reads only switched-ON metrics that pass guardrails and writes the public JSON.
+Scheduler and
+alerts
+Runs crawls; pauses on host pressure; alerts on blocks, coverage drops, disk, backup failure, any PII hit.
+My call: Python (like JobLens), FastAPI for the admin API, PostgreSQL with PostGIS for geography, a Postgres-backed job queue (no
+extra services), React for the admin console, MapLibre for maps with OpenFreeMap tiles, as Flat Finder does.
+7. Data model (main tables)
+GROUP TABLES
+Sources source , source_access_decision , crawl_job , crawl_run , source_universe
+(reported totals)
+Raw raw_snapshot  (immutable)
+Listings listing_observation , listing , listing_identity , match_audit
+Projects
+(registry)
+project , project_block , project_progress , project_unit_summary ,
+project_complaint_count
+Geography city , micro_market  (PostGIS polygon), locality_alias , infrastructure_item
+Reference
+series
+jantri_rate , nhb_index
+Metrics metric_catalog , metric_value  (with n, coverage, label, snapshot set, method version, boundary
+version), forecast_model , backtest_report
+Control visibility_switch , config_version , publish_event
+Admin admin_user , role , audit_log
+Contacts are kept apart from all the tables above, in a separate encrypted contact_vault  with its own admin-only role, access
+log and backup. Rows link to a listing or project by id only; no public table, export or metric can read the vault. Contacts never appear in
+standard search results or analytics. Revealing or exporting one needs the contact-steward role, a recorded purpose, and an audit
+entry each time.
+Gujarat Realty Atlas blueprint, draft 2026-11-20 · page 6 of 10
+
+=====PAGE=====
+8. Analytics and forecasting
+Price
+Distribution per micro-market, type and BHK
+Change from matched listing cohorts or mix-adjusted
+strata
+Never a raw median change
+Supply and pipeline
+Listing counts, new versus relisted
+RERA registrations, units, share under construction, delay
+indicators
+Growth signals
+Statutory rate revisions, city-level index trend
+Infrastructure proximity and new-project density
+Presented as separate signals, plus a transparent
+optional scorecard
+Forecast lab
+Plain baselines first (seasonal naive, ETS, ARIMA)
+Fancier models only if they beat the baseline in a rolling
+backtest
+Needs years of point-in-time history (local markets have
+seasons and regime changes). Seven daily snapshots
+cannot validate anything, so snapshots start in slice 1 and
+the panel stays locked
+Unlock tests: rolling out-of-sample backtests, a naive
+baseline, checks for data revisions and crawl-cost
+changes, and calibrated intervals
+9. Security, privacy and compliance
+Admin access
+Not on the public internet: behind Cloudflare Access or
+an SSH tunnel
+Passkeys or one-time codes, roles with least privilege
+Every view of listing-level data and every export is logged
+Public side
+Static files only; no database credentials, no admin
+endpoints
+Aggregate-only JSON built by the publisher
+No accounts, no personal tracking
+Data protection
+Contacts split off at parse time into an encrypted
+admin-only vault; URLs and logs redacted; scanner
+checks that no contact appears outside the vault
+Encrypted backups off the server; restore tests
+Secrets in environment files, never in code
+Source rights
+Per-source access decision before production crawling
+Licence and terms review before public launch
+OpenStreetMap attribution and licence terms checked
+10. Infrastructure and operations
+Backend and admin: isolated Docker Compose project on ucrscraper, own Postgres, capped RAM and CPU, pauses itself under
+host pressure, no ports published.
+India exit: still to be proven (Mac test, Cloudflare Worker probe, or a month-to-month India server). Without it, GujRERA and
+Jantri stay out.
+Public site: Cloudflare Pages plus published JSON.
+Disk: soft limit, alert at 10 GB, pause at 12 GB, off-box archive; no deletion.
+Backups: nightly dump plus raw files off-box, restore tested monthly.
+Alerts: email digest and critical alerts if approved (Telegram stays for trading).
+Gujarat Realty Atlas blueprint, draft 2026-11-20 · page 7 of 10
+
+=====PAGE=====
+11. Roadmap (estimates provisional until access is proved)
+PHASE DELIVERS GATE
+0 Access India exit proven or GujRERA deferred; source access files Reachability test passed
+1 Bopal–Shela
+slice
+Isolated backend, redaction test, 7-day snapshots, first distribution, minimal
+admin (health, explorer, switches)
+7 tests pass, Nash accepts
+2 Ahmedabad
+deep
+More areas, RERA pipeline, Jantri, index, entity workbench, switchboard with
+preview and publish
+Coverage and dedupe
+thresholds met
+3 Statewide Remaining candidate cities, each shown as Candidate or Insufficient until its
+sources and coverage pass (see "The city universe")
+Capacity review; per-city
+coverage gate
+4 Analytics Scenario calculator and separate signals first; forecasts only once multi-year
+history exists and tests pass
+Backtest passes
+5 Public launch Night Atlas site, three languages, reports, methodology Terms review, privacy audit
+The city universe: 15 to start, open-ended
+Decided by Nash: 15 is only the starting number. Any city that is growing fast in real estate and is actually worth including is added
+once it passes the criteria below. GIFT City counts as its own place. Ahmedabad is covered together with its surrounding 50 km. The
+headline must not imply full coverage that does not exist.
+Selection criteria (to be scored with data, not guessed)
+Population
+Latest census or official estimate of the urban area.
+Housing-market activity
+RERA registered projects and units; active portal listing
+counts.
+User demand
+Where investors, buyers and sellers are likely to look; Nash's
+judgment plus search interest.
+Source coverage
+Whether our sources actually cover the city well enough to
+publish.
+Real-estate growth
+How fast registrations, listings and new projects are growing,
+measured from our own history and RERA data, so fast-
+growing places can enter the list.
+Candidate list (starting proposal from general knowledge;
+ranking and admission cut-off not yet computed)
+Working list of 20 (2026-11-20), all at status CANDIDATE. A web search found no per-city ranking of real-estate activity, so this is not
+a ranking. It combines your named cities, the largest cities by population (the search confirmed only the top four; the rest is my general
+knowledge) and the growth signals the search did find. A measured ranking needs several signals together (see "How cities will be
+ranked"); a GujRERA count alone is not enough.
+TIER CITIES BASIS
+Gujarat Realty Atlas blueprint, draft 2026-11-20 · page 8 of 10
+
+=====PAGE=====
+A. Named
+by Nash
+(7)
+GIFT City, Gandhinagar,
+Ahmedabad with its 50 km region
+(this region includes Sanand),
+Vadodara, Surat, Vapi, Rajkot
+Nash's decision. Search: Ahmedabad is the largest city (about 5.58 million in 2011,
+city proper) and Surat second (about 4.47 million); Vadodara and Rajkot are
+ranked third and fourth. A reported growth corridor runs west of Ahmedabad
+(Shela, Shilaj, SP Ring Road) toward the Sanand industrial hub.
+B. Large
+cities (10)
+Bhavnagar, Jamnagar, Junagadh,
+Anand, Nadiad, Morbi,
+Gandhidham, Bharuch, Navsari,
+Mehsana
+Population and regional importance, from my general knowledge. No search
+evidence of their real-estate activity yet; to be measured.
+C. Growth
+nodes (2)
+Dholera, Mundra Dholera is the most talked-about, with a reported semiconductor and
+investment push and developer commitments, but its price and demand claims
+come largely from promotional sources and stay unverified hypotheses until
+measured (Business Today, July 2026; DeshGujarat on the Sanand–Dholera
+industrial push). Mundra has only a thin signal.
+Open slot
+(1)
+To be filled by the data (for
+example Valsad, Bhuj,
+Surendranagar, Palanpur or a town
+near Ahmedabad or Vadodara)
+Decided from GujRERA counts and portal listing volumes.
+Caveats: several growth sources are developer or promotional material, and the search found no transaction, price-index or vacancy
+data to rank cities by real demand. The list is a living register: a city moves up only when it passes the criteria and its sources, and Nash
+approves each addition.
+Regions that overlap
+"Ahmedabad and its surrounding 50 km" is a region, not a city: a boundary type defined as a radius from a stated centre point, with its
+own version. It overlaps Gandhinagar and may overlap GIFT City, so overlapping areas need explicit rules. City-level and region-level
+figures are shown separately, each with its boundary version, and no listing or project is counted twice within one metric. Towns inside
+the 50 km ring are identified from the data, not assumed in advance.
+How cities will be ranked
+A GujRERA city search count is only a rough proxy for registered-project coverage. It is cumulative, depends on city size, may include
+completed or non-residential projects, and search text or geography can misassign or cap results. It is not a measure of fast real-
+estate growth. So it is recorded as one signal, together with its query, date and filters, and cities are ranked only after several signals are
+compared:
+Recent registration cohorts: projects and units registered in the last few years, not the all-time total.
+Units and status: units, residential versus other uses, completed versus under construction.
+Portal activity and coverage: listing volumes and how well our sources cover each city.
+Official city-level series where they exist (for example the NHB index, Jantri revisions).
+Denominators and uncertainty: each signal shown per city size, with its error range; a rank is not shown where the evidence
+cannot separate two cities.
+City status, shown on the map and every page
+STATUS MEANING
+CANDIDATE On the list; no data collected yet. Shown greyed, no numbers.
+INSUFFICIENT Collecting, but sources or coverage not yet good enough to publish metrics.
+BASIC City-level metrics pass their gates; no micro-market pages yet.
+DEEP Micro-market pages with passing sources, coverage and boundaries.
+A city moves up a status only when its sources and coverage pass; the public headline says how many cities are at each status, not
+just "15 cities".
+Gujarat Realty Atlas blueprint, draft 2026-11-20 · page 9 of 10
+
+=====PAGE=====
+Boundaries and names
+Versioned boundaries: every city, ward and micro-market polygon has a version. Metrics pin the boundary version they used,
+so a map edit never rewrites history. Questions to settle per city: municipal corporation limit versus urban agglomeration
+versus planning-authority area.
+Place-name aliases: each city, locality and micro-market has Gujarati, English and Hindi names plus common spellings (for
+example alternate transliterations). Searches resolve any alias to the same place; distinct localities are never merged just
+because the names look alike.
+12. Decisions for Nash
+1. Recorded from Nash: the admin can see everything; no one on the public pages sees listing-level detail. Confirmed by Nash:
+yes, the admin may see contact details (owner and promoter phones and emails). This is a product goal for admin visibility, not
+blanket permission to collect. A source publishing a contact does not by itself authorize storing or reusing it; each source needs
+its own privacy, terms and retention review first. They live in a separate encrypted contact vault, visible only to admin roles,
+never in the public store, public exports or ordinary backups. Before any contact is collected: per source, the access decision
+must allow it; a privacy and retention design is written, including a review against India's Digital Personal Data Protection Act,
+2023 and the phased 2025 Rules (not yet reviewed by us); and the vault, access log and restore procedure pass a test. Nash's
+no-deletion rule and any retention limit must be reconciled first, or that source is not ingested.
+1. Approve the switchboard design with hard locks (structural privacy, per-metric suppression rules, ASKING label, backtest gate)
+and the honest meaning of OFF.
+2. Early releases are internal: a pilot on Bopal–Shela, then admin alpha, then public alpha. No public trend claim from seven days
+of data, and no 15-city launch date until parsing, storage, restore time and reproducibility are measured.
+3. Do promoter company names appear in public aggregates?
+4. City universe: GIFT City as its own place and Ahmedabad plus 50 km are decided. Still to approve: the admission criteria and
+which other cities start in the first 15.
+5. Who approves publishing besides you: one other person, or you alone?
+6. Stack choices in section 6 (Python, FastAPI, PostGIS, React, MapLibre, Cloudflare Pages): accept or change?
+7. Alert channel: email digest and critical email?
+8. Languages at launch: English only first, or English, Gujarati and Hindi together?
+9. Still open from before: Mac test or Worker probe, workers.dev name, any server or proxy spend.
+Gujarat Realty Atlas blueprint, draft 2026-11-20 · page 10 of 10

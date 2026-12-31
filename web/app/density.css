@@ -1,0 +1,51 @@
+/* Density layer (Nash 2026-12-04, from the Design canvas "page template redesign"): every block stays, its colours and charts stay, but the
+   white space between and inside blocks is cut so the data sits closer and fills both sides of the screen. One layer for all four templates
+   (country, state, city, area) and every board page; scoped to .tpl-board. Loaded last. !important is deliberate: most spacing here is inline
+   style set by the templates, and this layer is the single place that owns the page rhythm (change the numbers here, nowhere else).
+   Desktop only: phones keep the roomier original spacing (touch targets, one column). */
+@media (min-width:721px){
+  /* wider frame, tighter edges: the design uses 1408 px with 16 px gutters */
+  .tpl-board .b-w{max-width:1408px !important;padding-left:16px !important;padding-right:16px !important}
+
+  /* section rhythm: 48/24/40 px bands become one 12 px band */
+  .tpl-board section:not(.b-c):not(.dp):not(.dash){padding-top:12px !important;padding-bottom:8px !important}
+  .dash{padding-top:10px !important;padding-bottom:4px !important}
+
+  /* headings: page title stays the biggest thing but no longer a 96 px poster; section titles come down with it */
+  .tpl-board h1.b-h,.tpl-board header h1{font-size:clamp(30px,3.6vw,48px) !important;line-height:1.05 !important}
+  .tpl-board section > .b-w > h2.b-h,.tpl-board section > .b-w > header h2.b-h{font-size:clamp(20px,2vw,26px) !important}
+  :is(.tpl-board,.dash) .dash-hd .b-h{font-size:clamp(20px,2vw,26px) !important}
+  .tpl-board .b-e{margin-bottom:2px !important}
+
+  /* cards: smaller chrome, same content */
+  .tpl-board .b-c{padding:12px 14px !important;gap:8px !important;border-radius:10px !important}
+  .tpl-board .b-c h2.b-h{font-size:16px !important}
+  :is(.tpl-board,.dash) .dp{padding:10px 12px 8px !important;gap:6px !important;border-radius:8px !important}
+  :is(.tpl-board,.dash) .dp-h{font-size:14px !important}
+  :is(.tpl-board,.dash) .dk{padding:10px 12px 8px !important;border-radius:8px !important}
+  :is(.tpl-board,.dash) .dk b{font-size:clamp(20px,1.8vw,26px) !important}
+  :is(.tpl-board,.dash) .dk-row{gap:8px !important;margin-bottom:8px !important;grid-template-columns:repeat(auto-fit,minmax(170px,1fr)) !important} /* 4 cards fill the row instead of leaving a third empty */
+  :is(.tpl-board,.dash) .dg{gap:10px !important}
+  :is(.tpl-board,.dash) .dg-h{margin:14px 0 8px !important}
+
+  /* gaps between sibling blocks and inside columns (templates set 14-24 px inline) */
+  .tpl-board .b-g{gap:10px !important}
+  .tpl-board [style*="gap: 14px"],.tpl-board [style*="gap:14px"],.tpl-board [style*="gap: 16px"],.tpl-board [style*="gap:16px"],
+  .tpl-board [style*="gap: 18px"],.tpl-board [style*="gap:18px"],.tpl-board [style*="gap: 20px"],.tpl-board [style*="gap:20px"],
+  .tpl-board [style*="gap: 24px"],.tpl-board [style*="gap:24px"]{gap:10px !important}
+
+  /* the sponsored placement stays (it is revenue) but as a slim strip */
+  .tpl-board [aria-label*="ponsored placement"]{padding:8px 12px !important;margin:0 !important}
+
+  /* intro lines under the title run the full width instead of a 640 px column */
+  .tpl-board [data-guj-dataset-link] *,.tpl-board p[style*="max-width"]{max-width:none !important}
+
+  /* running text and notes sit tight to what they explain */
+  .tpl-board p{margin-block:.35em !important}
+  .tpl-board .b-c > p,.tpl-board .dp-b > p{margin-block:0 !important}
+
+  /* tables and ranked lists: shorter rows */
+  .tpl-board table td,.tpl-board table th{padding-top:4px !important;padding-bottom:4px !important}
+  .tpl-board .hb li,.tpl-board .rb-r{min-height:22px !important}
+  .tpl-board .hb,.tpl-board .rb{gap:3px !important}
+}

@@ -1,0 +1,140 @@
+version: 1
+district: Gandhinagar
+exclude_phrases:  # never place a project: GIFT City (its own city and 21-project membership, gift_city.yaml), places that are already
+  # Ahmedabad-market areas pending the taxonomy review (backlog 20), and taluka labels (Gandhinagar, Kalol, Dehgam, Mansa)
+- gift city
+- gift city gandhinagar
+- adalaj
+- bhat
+- kalol
+- ta gandhinagar
+- ta kalol
+- ta dehgam
+- ta dahegam
+- ta mansa
+- tal gandhinagar
+- tal kalol
+- tal dehgam
+- tal dahegam
+- tal mansa
+- taluka gandhinagar
+- taluka kalol
+- taluka dehgam
+- taluka dahegam
+- taluka mansa
+- t gandhinagar
+- t kalol
+- t dehgam
+- t dahegam
+- t mansa
+note: >-
+  Hand-curated from GujRERA Gandhinagar-district register addresses (word frequencies, 2026-11-27). Areas are the Gandhinagar DISTRICT
+  market; Kalol, Dehgam and Mansa talukas lie beyond Gandhinagar city. Numbered sectors appear only where an address names that sector.
+  Adalaj, Bhat, Kalol and Gandhinagar stay under the Ahmedabad market until backlog 20 decides; GIFT City is its own city.
+# ponytail: only sectors 6 and 26 are areas (2+ named addresses each; 7 other sectors have 1 each: thin pages). Register text that joins a
+# digit to a letter ("1282SECTOR 6", "SECTOR 26GREEN") is not split by the tokenizer (the global split is staged, GIFT_TOKENIZER_AUDIT_20261127): ~2 addresses
+# undercounted. Upgrade: more sectors once they have 2+ addresses, and the staged tokenizer change.
+localities:
+- key: sargasan
+  name: Sargasan
+  aliases:
+  - sargasan
+- key: zundal
+  name: Zundal
+  aliases:
+  - zundal
+  - jundal
+- key: kudasan
+  name: Kudasan
+  aliases:
+  - kudasan
+- key: koba
+  name: Koba
+  aliases:
+  - koba
+- key: vavol
+  name: Vavol
+  aliases:
+  - vavol
+- key: chiloda
+  name: Chiloda
+  aliases:
+  - chiloda
+- key: raysan
+  name: Raysan
+  aliases:
+  - raysan
+  - raisan
+- key: pethapur
+  name: Pethapur
+  aliases:
+  - pethapur
+- key: randesan
+  name: Randesan
+  aliases:
+  - randesan
+- key: khoraj
+  name: Khoraj
+  aliases:
+  - khoraj
+- key: uvarsad
+  name: Uvarsad
+  aliases:
+  - uvarsad
+- key: randheja
+  name: Randheja
+  aliases:
+  - randheja
+- key: borisana
+  name: Borisana
+  aliases:
+  - borisana
+- key: lekawada
+  name: Lekawada
+  aliases:
+  - lekawada
+  - lekavada
+- key: palaj
+  name: Palaj
+  aliases:
+  - palaj
+- key: santej
+  name: Santej
+  aliases:
+  - santej
+- key: sector_26
+  name: Sector 26
+  aliases:
+  - sector 26
+  - sec 26
+  - sector-26
+- key: sector_6
+  name: Sector 6
+  aliases:
+  - sector 6
+  - sec 6
+  - sector-6
+- key: ranasan
+  name: Ranasan
+  aliases:
+  - ranasan
+- key: dhanap
+  name: Dhanap
+  aliases:
+  - dhanap
+- key: sonipur
+  name: Sonipur
+  aliases:
+  - sonipur
+- key: mahudi
+  name: Mahudi
+  aliases:
+  - mahudi
+- key: rancharda
+  name: Rancharda
+  aliases:
+  - rancharda
+- key: vasna_rathod
+  name: Vasna Rathod
+  aliases:
+  - vasna rathod

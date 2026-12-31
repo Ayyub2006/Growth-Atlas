@@ -1,0 +1,14 @@
+{
+ "source": "Reserve Bank of India, RBI Bulletin, Table 15: Deployment of Gross Bank Credit by Major Sectors (dated 25 Sep 2026), row 4.2 Housing (under Personal Loans)",
+ "url": "https://www.rbi.org.in/Scripts/BS_ViewBulletin.aspx?Id=24464",
+ "page_sha256": "04ac0d15c27fb46877135036c3d68f711238576b9b15275433297de52d8c9637",
+ "read": "2026-11-26",
+ "unit": "crore rupees",
+ "asOf": "2026-07-31",
+ "outstanding": 3428453,
+ "prevDate": "2025-07-25",
+ "prev": 3081152,
+ "yoyReported": 11.3,
+ "notes": "Provisional. Sectoral data come from the SIBC return of select banks covering about 95 per cent of non-food credit of all scheduled commercial banks. Since 31 Dec 2025 the last reporting fortnight is the month end, so this y-o-y compares 31 Jul 2026 with 25 Jul 2025.",
+ "published": "2026-09-25"
+}

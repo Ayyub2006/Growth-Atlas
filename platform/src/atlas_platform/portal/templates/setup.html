@@ -1,0 +1,14 @@
+{% extends "base.html" %}
+{% block title %}Set your password{% endblock %}
+{% block body %}
+<h1>Set your password</h1>
+<p class="lede">Account for {{ email }}. We never see or store the password itself, only a salted hash.</p>
+<form method="post" action="/advertiser/setup" autocomplete="off">
+  <input type="hidden" name="csrf_token" value="{{ csrf_token }}">
+  <input type="hidden" name="token" value="{{ invite }}">
+  <label for="password">New password <span class="hint">at least 12 characters</span></label>
+  <input id="password" name="password" type="password" required minlength="12" maxlength="72" autocomplete="new-password">
+  <label><input type="checkbox" name="enable_totp" value="yes"> Also require an authenticator app code when I sign in <span class="hint">(optional)</span></label>
+  <p><button type="submit">Save password</button></p>
+</form>
+{% endblock %}

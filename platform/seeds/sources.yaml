@@ -1,0 +1,316 @@
+# Realty Atlas source ledger seed: sources, geography and source-specific city aliases.
+# Mirrors docs/sources/SOURCE_LEDGER.md (Plan 1, Task 4). Load with atlas_platform.series.load_sources.
+# A city label in a series file with no alias below FAILS the import; nothing is auto-created.
+version: 1
+sources:
+  - id: square_yards
+    origin_family: square_yards
+    measure_type: asking_price
+    allowed_area_levels: [locality, city]
+    licence_note: Admin import of Nash-arranged files (spec 16e); never crawled.
+    routes:
+      mapping: &listing_mapping
+        source_key: property_id
+        title: title
+        project: project_name
+        price: price_inr
+        area: area_sqft
+        ptype: property_type
+        bhk: bedrooms
+        locality: locality
+        city: city
+        lat: latitude
+        lon: longitude
+        status: possession_status
+        area_unit_src: area_unit_original
+        address: address
+  - id: magicbricks
+    origin_family: magicbricks
+    measure_type: asking_price
+    allowed_area_levels: [locality, city]
+    licence_note: Admin import of Nash-arranged files (spec 16e); never crawled.
+    routes:
+      mapping: *listing_mapping
+  - id: nhb_residex
+    origin_family: nhb
+    measure_type: lender_valuation_index
+    allowed_area_levels: [country, city]
+    licence_note: "NHB Annual Report annexure (index points, four-quarter moving average). Reuse terms not yet reviewed. FY22-FY24 extraction is QUARANTINED (3 of 41 FY24 rows disagree with FY25): do not load it."
+    routes:
+      # Reports overlap in time; a period that disagrees with a stored value is held, not stored.
+      overlap_check: true
+      overlap_tolerance: 1.0
+  - id: rbi_hpi
+    origin_family: rbi
+    measure_type: registered_txn_index
+    allowed_area_levels: [country, city]
+    licence_note: RBI DBIE House Price Index (index points). Three published bases are kept apart.
+    routes:
+      # Different bases are different indices, so overlapping periods legitimately differ.
+      overlap_check: false
+  - id: gujrera
+    origin_family: gujrera
+    measure_type: supply
+    allowed_area_levels: [state, district, city, locality]
+    licence_note: GujRERA public project search. Promoter-declared bounds; never enters any price blend.
+    routes:
+      mapping:
+        source_key: entity_id
+        title: project_name
+        reg_no: reg_no
+        ptype: project_type
+        district: district
+        taluka: taluka
+        pin_code: pin_code
+        address: address
+        min_cost_raw: min_cost_raw
+        max_cost_raw: max_cost_raw
+        min_area_raw: min_area_raw
+        max_area_raw: max_area_raw
+        start_date: start_date
+        completion_date: completion_date
+  - id: gujrera_detail
+    origin_family: gujrera
+    measure_type: context
+    allowed_area_levels: [locality, city]
+    enabled: false
+    licence_note: Field catalogue only (20 Bopal/Shela projects); no quarterly progress available.
+  - id: garvi_eodb
+    origin_family: garvi
+    measure_type: context
+    allowed_area_levels: [state]
+    licence_note: Cumulative service statistics only.
+  - id: garvi_jantri
+    origin_family: garvi
+    measure_type: statutory_rate
+    allowed_area_levels: [locality]
+    enabled: false
+    licence_note: Per-property calculator only, no list or download; not importable.
+country: India
+country_aliases:
+  rbi_hpi: [All India]
+cities:
+  - city: "Vijayawada"
+    state: "Andhra Pradesh"
+    aliases:
+      nhb_residex: "Vijayawada"
+  - city: "Vizag"
+    state: "Andhra Pradesh"
+    aliases:
+      nhb_residex: "Vizag"
+  - city: "Guwahati"
+    state: "Assam"
+    aliases:
+      nhb_residex: "Guwahati"
+  - city: "Patna"
+    state: "Bihar"
+    aliases:
+      nhb_residex: "Patna"
+  - city: "Chandigarh"
+    state: "Chandigarh"
+    aliases:
+      rbi_hpi: "Chandigarh"
+  - city: "Chandigarh (Tricity)"
+    state: "Chandigarh"
+    aliases:
+      nhb_residex: "Chandigarh (Tricity)"
+  - city: "Raipur"
+    state: "Chhattisgarh"
+    aliases:
+      nhb_residex: "Raipur"
+  - city: "Delhi"
+    state: "Delhi"
+    aliases:
+      nhb_residex: "Delhi"
+      rbi_hpi: "Delhi"
+  - city: "Ahmedabad"
+    state: "Gujarat"
+    aliases:
+      nhb_residex: "Ahmedabad"
+      rbi_hpi: "Ahmedabad"
+  - city: "Gandhinagar"
+    state: "Gujarat"
+    aliases:
+      nhb_residex: "Gandhinagar"
+  - city: "Rajkot"
+    state: "Gujarat"
+    aliases:
+      nhb_residex: "Rajkot"
+  - city: "Surat"
+    state: "Gujarat"
+    aliases:
+      nhb_residex: "Surat"
+  - city: "Vadodara"
+    state: "Gujarat"
+    aliases:
+      nhb_residex: "Vadodara"
+  - city: "Faridabad"
+    state: "Haryana"
+    aliases:
+      nhb_residex: "Faridabad"
+  - city: "Gurugram"
+    state: "Haryana"
+    aliases:
+      nhb_residex: "Gurugram"
+  - city: "Ranchi"
+    state: "Jharkhand"
+    aliases:
+      nhb_residex: "Ranchi"
+  - city: "Bengaluru"
+    state: "Karnataka"
+    aliases:
+      nhb_residex: "Bengaluru"
+      rbi_hpi: "Bangalore"
+  - city: "Kochi"
+    state: "Kerala"
+    aliases:
+      nhb_residex: "Kochi"
+      rbi_hpi: "Kochi"
+  - city: "Thiruvananthapuram"
+    state: "Kerala"
+    aliases:
+      nhb_residex: "Thiruvananthapuram"
+      rbi_hpi: "Thiruvananthapuram"
+  - city: "Bhopal"
+    state: "Madhya Pradesh"
+    aliases:
+      nhb_residex: "Bhopal"
+  - city: "Indore"
+    state: "Madhya Pradesh"
+    aliases:
+      nhb_residex: "Indore"
+  - city: "Chakan"
+    state: "Maharashtra"
+    aliases:
+      nhb_residex: "Chakan"
+  - city: "Kalyan Dombivali"
+    state: "Maharashtra"
+    aliases:
+      nhb_residex: "Kalyan Dombivali"
+  - city: "Mira Bhayander"
+    state: "Maharashtra"
+    aliases:
+      nhb_residex: "Mira Bhayander"
+  - city: "Mumbai"
+    state: "Maharashtra"
+    aliases:
+      nhb_residex: "Mumbai"
+      rbi_hpi: "Mumbai"
+  - city: "Nagpur"
+    state: "Maharashtra"
+    aliases:
+      nhb_residex: "Nagpur"
+      rbi_hpi: "Nagpur"
+  - city: "Nashik"
+    state: "Maharashtra"
+    aliases:
+      nhb_residex: "Nashik"
+  - city: "Navi Mumbai"
+    state: "Maharashtra"
+    aliases:
+      nhb_residex: "Navi Mumbai"
+  - city: "Panvel"
+    state: "Maharashtra"
+    aliases:
+      nhb_residex: "Panvel"
+  - city: "Pimpri Chinchwad"
+    state: "Maharashtra"
+    aliases:
+      nhb_residex: "Pimpri Chinchwad"
+  - city: "Pune"
+    state: "Maharashtra"
+    aliases:
+      nhb_residex: "Pune"
+      rbi_hpi: "Pune"
+  - city: "Thane"
+    state: "Maharashtra"
+    aliases:
+      nhb_residex: "Thane"
+      rbi_hpi: "Thane"
+  - city: "Vasai Virar"
+    state: "Maharashtra"
+    aliases:
+      nhb_residex: "Vasai Virar"
+  - city: "Bhubaneswar"
+    state: "Odisha"
+    aliases:
+      nhb_residex: "Bhubaneswar"
+  - city: "Ludhiana"
+    state: "Punjab"
+    aliases:
+      nhb_residex: "Ludhiana"
+  - city: "Bhiwadi"
+    state: "Rajasthan"
+    aliases:
+      nhb_residex: "Bhiwadi"
+  - city: "Jaipur"
+    state: "Rajasthan"
+    aliases:
+      nhb_residex: "Jaipur"
+      rbi_hpi: "Jaipur"
+  - city: "Chennai"
+    state: "Tamil Nadu"
+    aliases:
+      nhb_residex: "Chennai"
+      rbi_hpi: "Chennai"
+  - city: "Coimbatore"
+    state: "Tamil Nadu"
+    aliases:
+      nhb_residex: "Coimbatore"
+  - city: "Hyderabad"
+    state: "Telangana"
+    aliases:
+      nhb_residex: "Hyderabad"
+      rbi_hpi: "Hyderabad"
+  - city: "Gautam Buddha Nagar"
+    state: "Uttar Pradesh"
+    aliases:
+      rbi_hpi: "Gautam Buddha Nagar"
+  - city: "Ghaziabad"
+    state: "Uttar Pradesh"
+    aliases:
+      nhb_residex: "Ghaziabad"
+      rbi_hpi: "Ghaziabad"
+  - city: "Greater Noida"
+    state: "Uttar Pradesh"
+    aliases:
+      nhb_residex: "Greater Noida"
+  - city: "Kanpur"
+    state: "Uttar Pradesh"
+    aliases:
+      nhb_residex: "Kanpur"
+      rbi_hpi: "Kanpur"
+  - city: "Lucknow"
+    state: "Uttar Pradesh"
+    aliases:
+      nhb_residex: "Lucknow"
+      rbi_hpi: "Lucknow"
+  - city: "Meerut"
+    state: "Uttar Pradesh"
+    aliases:
+      nhb_residex: "Meerut"
+  - city: "Noida"
+    state: "Uttar Pradesh"
+    aliases:
+      nhb_residex: "Noida"
+  - city: "Dehradun"
+    state: "Uttarakhand"
+    aliases:
+      nhb_residex: "Dehradun"
+  - city: "Bidhan Nagar (Excluding Rajarhat)"
+    state: "West Bengal"
+    aliases:
+      nhb_residex: "Bidhan Nagar (Excluding Rajarhat)"
+  - city: "Howrah"
+    state: "West Bengal"
+    aliases:
+      nhb_residex: "Howrah"
+  - city: "Kolkata"
+    state: "West Bengal"
+    aliases:
+      nhb_residex: "Kolkata"
+      rbi_hpi: "Kolkata"
+  - city: "New Town Kolkata"
+    state: "West Bengal"
+    aliases:
+      nhb_residex: "New Town Kolkata"

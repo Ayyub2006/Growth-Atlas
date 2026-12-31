@@ -1,0 +1,89 @@
+/* City data wall: grid of small multiples. Board tokens only (light and dark follow the theme). */
+.dash{padding:28px 0 8px;min-width:0}
+.dash-hd{display:flex;flex-direction:column;gap:4px;margin-bottom:16px}
+.dash-hd .b-h{font-size:clamp(26px,3.2vw,36px);font-weight:700;margin:0}
+.dk-row{list-style:none;margin:0 0 16px;padding:0;display:grid;grid-template-columns:repeat(6,minmax(0,1fr));gap:12px}
+.dk-3 b,.dk-4 b{display:inline-flex;align-items:baseline;gap:8px}
+.dk{position:relative;display:flex;flex-direction:column;gap:4px;padding:16px 16px 12px;background:var(--k-bg-111F33);border:1px solid var(--k-border-22364F);border-radius:8px;min-width:0}
+.dk b{font:600 clamp(24px,2.4vw,32px)/1.05 var(--serif);font-variant-numeric:tabular-nums;color:var(--k-text-EAF0F6)}
+.dk span{font-size:12px;line-height:1.35;color:var(--k-text-A9B8C8)}
+.dk .dk-spark{margin-top:4px}
+.dg-h{font:600 12px/1 var(--sans);letter-spacing:0;color:var(--k-text-5EDCCB);margin:28px 0 12px;display:flex;align-items:center;gap:12px}
+.dg-h::after{content:"";flex:1;height:1px;background:var(--k-border-22364F)}
+.cw-m{display:none}
+.dg{grid-auto-flow:dense;display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:16px;align-items:stretch}
+.dp{display:flex;flex-direction:column;gap:8px;padding:16px 16px 12px;background:var(--k-bg-111F33);border:1px solid var(--k-border-22364F);border-radius:8px;min-width:0}
+.dp-2{grid-column:span 2}.dp-3{grid-column:span 3}
+.dp-h{font:600 16px/1.25 var(--serif);margin:0;color:var(--k-text-EAF0F6)}
+.dp-t{margin:0;font-size:13px;line-height:1.45;color:var(--k-text-C9D4E0)}
+.dp-t b{font-variant-numeric:tabular-nums;color:var(--k-text-EAF0F6)}
+.dp-b{flex:1;display:flex;flex-direction:column;justify-content:center;gap:6px;min-width:0}
+.dp-s{margin:0;font-size:12px;line-height:1.4;color:var(--k-text-A9B8C8);border-top:1px solid var(--k-border-1A2B42);padding-top:6px}
+.dk-svg{width:100%;height:auto;display:block;overflow:visible}
+.hb,.rb{list-style:none;margin:0;padding:0;display:grid;gap:4px}
+.hb li{display:grid;grid-template-columns:112px minmax(0,1fr) minmax(52px,auto);gap:8px;align-items:center;min-height:24px;font-size:12px}
+.rb-r{display:grid;grid-template-columns:112px minmax(0,1fr) 124px;gap:8px;align-items:center;min-height:24px;font-size:12px}
+.hb-k{overflow:hidden;text-overflow:ellipsis;white-space:nowrap;color:var(--k-text-C9D4E0)}
+.hb-k a{color:inherit;text-decoration:underline dotted currentColor 1px;text-underline-offset:2px}
+.hb-k a:hover{color:var(--k-text-5EDCCB)}
+.hb-k a:focus-visible{outline:2px solid var(--k-border-2FC4B5);outline-offset:2px;border-radius:2px}
+.hb-k a,.dk{transition:color .15s ease}
+.hb-t,.rb-t{position:relative;height:12px;background:var(--k-bg-1A2B42);border-radius:3px;display:block}
+.hb-t i{position:absolute;left:0;top:0;bottom:0;border-radius:3px}
+.hb-v{font-variant-numeric:tabular-nums;font-size:12px;font-weight:700;text-align:right;white-space:nowrap;color:var(--k-text-EAF0F6)}
+.rb-t i{position:absolute;top:0;bottom:0;border-radius:3px;min-width:3px}
+.rb-t u{position:absolute;top:-2px;bottom:-2px;width:1px;background:var(--k-stroke-1E3149);text-decoration:none}
+.rb-ax{position:relative;display:block;height:14px;margin:0 132px 2px 120px;font-size:12px;color:var(--k-text-A9B8C8)}
+.rb-ax span{position:absolute;transform:translateX(-50%);top:0;white-space:nowrap}
+.rg{display:flex;align-items:center;gap:14px;margin:0;flex-wrap:wrap}
+.rg svg{width:118px;height:118px;flex:none}
+.rg-l{list-style:none;margin:0;padding:0;display:grid;gap:4px;font-size:12px;flex:1 1 130px;min-width:0}
+.rg-l li{display:grid;grid-template-columns:12px minmax(0,1fr) auto auto;gap:8px;align-items:center}
+.rg-l i{width:12px;height:12px;border-radius:3px}
+.rg-l b{font-variant-numeric:tabular-nums}
+.rg-l em{font-style:normal;color:var(--k-text-8FA1B4);min-width:34px;text-align:right}
+.rg-l li>span{min-width:0;overflow-wrap:anywhere} /* Figtree is wider than the old face: a long label must wrap, not push the page past 360px */
+@media (max-width:1100px){.dk-row{grid-template-columns:repeat(3,minmax(0,1fr))}.dg{grid-template-columns:repeat(2,minmax(0,1fr))}.dp-3{grid-column:span 2}}
+@media (max-width:720px){.cw-d{display:none}.cw-m{display:block}.hb-k{white-space:normal;line-height:1.15}.dk-row{grid-template-columns:repeat(2,minmax(0,1fr))}.dg{grid-template-columns:minmax(0,1fr)}.dp-2,.dp-3{grid-column:auto}.hb li{grid-template-columns:96px minmax(0,1fr) 44px}.rb-r{grid-template-columns:76px minmax(0,1fr);row-gap:0}.rb-r .hb-v{font-size:12px}.rb-r .hb-v{grid-column:1 / -1;text-align:left;margin-top:-2px}.rb-ax{margin:0 0 2px 104px}}
+/* header search on every board page */
+.b-hs{flex:1 1 240px;max-width:380px;min-width:200px;order:2}
+.b-hs .search{display:flex;max-width:none;margin:0;position:relative;flex:1 1 auto}
+.b-hs .search input{min-height:44px;width:100%;box-sizing:border-box;padding:0 14px 0 38px;border:1px solid var(--k-border-3A5270);border-radius:8px;background:var(--k-bg-111F33) url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='16' height='16' viewBox='0 0 24 24' fill='none' stroke='%2364748B' stroke-width='2.4' stroke-linecap='round'%3E%3Ccircle cx='11' cy='11' r='7'/%3E%3Cpath d='M20 20l-4-4'/%3E%3C/svg%3E") no-repeat 12px center;color:var(--k-text-EAF0F6);font:500 14px var(--sans)}
+.b-hs .search input::placeholder{color:var(--k-text-8FA1B4)}
+.b-hs .search input:focus-visible{outline:2px solid var(--k-border-2FC4B5);outline-offset:1px}
+.b-hs .search-note{position:absolute;top:100%;left:0;margin:4px 0 0;font-size:12px}
+/* narrow (one-column) panels: the range text drops under its bar so the bar keeps its length; the axis follows the shorter label column */
+.dp-1 .rb-r{grid-template-columns:96px minmax(0,1fr);row-gap:0}
+.dp-1 .rb-r .hb-v{grid-column:2;text-align:left;font-size:12px;margin:-2px 0 4px}
+.dp-1 .rb-ax{margin:0 0 2px 104px}
+.dp-1 .rb-ax span:nth-child(even):not(:last-child){display:none}
+/* long source notes on city boards: a readable measure */
+.tpl-city .b-src{max-width:76ch}
+
+/* phones: the search is one 44px icon in the first header row (the header stays compact); focusing it opens the field over the row */
+@media (max-width:720px){
+  .tpl-board header > .b-nv > span{display:none !important}  /* the Preview pill gives its room to the search icon on phones (it may be absent there) */
+  .tpl-board header .b-hs{order:1;flex:0 0 44px;min-width:44px;max-width:44px;margin-left:auto}
+  .tpl-board header .b-hs .search input{width:44px;padding:0;color:transparent;caret-color:transparent;cursor:pointer;background-position:center}
+  .tpl-board header .b-hs .search input::placeholder{color:transparent}
+  .tpl-board header .b-hs:focus-within{position:absolute;left:24px;right:24px;top:6px;z-index:20;flex:none;min-width:0;max-width:none;margin:0}
+  .tpl-board header .b-hs:focus-within .search input{width:100%;padding:0 14px 0 38px;color:var(--k-text-EAF0F6);caret-color:auto;cursor:text;background-position:12px center}
+  .tpl-board header .b-hs:focus-within .search input::placeholder{color:var(--k-text-8FA1B4)}
+}
+.rg-pair{display:flex;gap:28px;flex-wrap:wrap;align-items:flex-start}
+.rg-pair .rg{flex:1 1 240px}
+.ctx-k{margin:0;display:grid;gap:6px}
+.ctx-k>div{display:flex;justify-content:space-between;gap:16px;border-bottom:1px solid var(--k-stroke-1E3149);padding:6px 0}
+.ctx-k dt{color:var(--k-text-A9B8C8);font-size:13px}
+.ctx-k dd{margin:0;color:var(--k-text-EAF0F6);font-size:14px;font-variant-numeric:tabular-nums}
+
+.dp{container-type:inline-size}.ln-w{display:none}@container (min-width:600px){.ln-n{display:none}.ln-w{display:block}}
+/* Below-the-fold report groups that were added to the city pages skip layout and paint until they are near the viewport: the first screen (LCP) no longer waits on them under a throttled phone CPU. */
+#market-rates,#city-context{content-visibility:auto;contain-intrinsic-size:auto 1400px}
+
+/* Wide panels: bar labels get room and may wrap to two lines instead of being cut to "Sub Registrar, Me..." */
+@container (min-width:600px){.hb li{grid-template-columns:minmax(160px,32%) minmax(0,1fr) minmax(64px,auto)}.hb-k{white-space:normal;line-height:1.2}}
+/* A drawing is never scaled past ~1.5x (a 360px drawing stretched across a wide panel printed 24px labels), and the wide column drawing
+   only shows where its panel is wide enough to keep 11px labels readable. */
+.dk-sc{max-width:560px;margin-inline:auto}
+@container (max-width:599px){.cw-d{display:none}.cw-m{display:block}}

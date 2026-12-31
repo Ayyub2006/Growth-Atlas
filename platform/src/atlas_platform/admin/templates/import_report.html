@@ -1,0 +1,33 @@
+{% extends "base.html" %}
+{% block title %}Import report{% endblock %}
+{% block body %}
+<h1>Import {{ batch.source_id }}</h1>
+<p class="muted">Batch {{ batch.batch_id }} · state <strong>{{ batch.outcome }}</strong> · as of {{ batch.as_of }} ({{ batch.date_basis }}{% if batch.date_basis == 'acquired_only' %}: undated, received {{ batch.acquired_at }}{% endif %}) · by {{ batch.operator }} · file {{ (batch.sha or '')[:12] }}</p>
+{% if rep.blocked_reason or batch.outcome in ('blocked', 'failed') %}
+<p class="err" role="alert">Rejected: {{ rep.blocked_reason or batch.reason }}. Recorded in the <a href="/admin/ledger">ledger</a>; nothing was loaded.</p>
+{% endif %}
+{% if batch.evidence_note %}<p class="muted">Date evidence: {{ batch.evidence_note }}</p>{% endif %}
+<table>
+  <tr><th>Rows in file</th><td data-count="rows_in">{{ rep.rows_in }}</td><td></td></tr>
+  <tr><th>Exact duplicates collapsed</th><td data-count="exact_dupes">{{ rep.exact_dupes }}</td><td><a href="/admin/imports/{{ batch.batch_id }}/groups/exact_dupe.csv">CSV</a></td></tr>
+  <tr><th>Already present</th><td data-count="already_present">{{ rep.already_present }}</td><td><a href="/admin/imports/{{ batch.batch_id }}/groups/present.csv">CSV</a></td></tr>
+  <tr><th>New dated versions</th><td data-count="versioned">{{ rep.versioned }}</td><td><a href="/admin/imports/{{ batch.batch_id }}/groups/version.csv">CSV</a></td></tr>
+  <tr><th>Held for review (contradictions)</th><td data-count="held">{{ rep.held }}</td><td><a href="/admin/imports/{{ batch.batch_id }}/groups/held.csv">CSV</a></td></tr>
+  <tr><th>Quarantined clusters</th><td data-count="quarantined">{{ rep.quarantined }}</td><td><a href="/admin/imports/{{ batch.batch_id }}/groups/quarantined.csv">CSV</a></td></tr>
+  <tr><th>Cross-source links</th><td data-count="linked">{{ rep.linked }}</td><td><a href="/admin/imports/{{ batch.batch_id }}/groups/linked.csv">CSV</a></td></tr>
+  <tr><th>Rows to insert</th><td data-count="to_insert">{{ rep.to_insert }}</td><td><a href="/admin/imports/{{ batch.batch_id }}/groups/new.csv">CSV</a></td></tr>
+  <tr><th>Re-observed</th><td data-count="reobserved">{{ rep.reobserved }}</td><td></td></tr>
+</table>
+{% if rep.held_reasons %}<p>Held reasons: {% for reason, n in rep.held_reasons.items() %}{{ reason }} ({{ n }}){% if not loop.last %}, {% endif %}{% endfor %}</p>{% endif %}
+{% if batch.outcome == 'staged' %}
+<form method="post" action="/admin/imports/{{ batch.batch_id }}/commit">
+  <input type="hidden" name="csrf_token" value="{{ csrf_token }}">
+  <button type="submit">Commit</button>
+</form>
+{% elif batch.outcome in ('committed', 'blocked') %}
+<form method="post" action="/admin/imports/{{ batch.batch_id }}/rollback">
+  <input type="hidden" name="csrf_token" value="{{ csrf_token }}">
+  <button type="submit">Roll back this batch</button>
+</form>
+{% endif %}
+{% endblock %}

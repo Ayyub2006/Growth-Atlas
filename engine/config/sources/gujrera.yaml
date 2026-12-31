@@ -1,0 +1,12 @@
+id: gujrera
+tier: B
+consent: approved
+decision_file: docs/access_decisions/gujrera-2026-11-24.md
+hosts: [gujrera.gujarat.gov.in]
+adapter: gujrera_json
+rate_seconds: 3
+daily_budget: 3000
+contacts: drop
+options:
+  ids_file: config/gujrera_ids_priority.txt
+measure_type: supply

@@ -1,0 +1,69 @@
+/* Growth Atlas brand layer (Nash's reference design, 2026-11-26): navy chrome, Inter body, Space Grotesk headings,
+   meaning colours: teal = buy, coral = rent, amber = action/supply highlight, indigo = index (a different measure). */
+:root{
+  --serif:var(--font-serif),"Space Grotesk",Arial,sans-serif; --sans:var(--font-sans),Inter,system-ui,sans-serif;
+  --navy:#0E1B2C; --navy2:#12314A; --navy-line:#2B4A63; --navy-ink:#C9D4E0;
+  --buy:#0F8B8D; --buy2:#2FB5A8; --buy3:#5EDCCB; --rent:#C4552D; --rent2:#F0825A; --gold:#FFC857; --gold2:#F2A93B; --index:#4B4FC9;
+  --bg:#F2F5F8; --ink:#0E1B2C; --ink2:#55606E; --line:#DCE3EA; --accent:#0B6E70; --accent-soft:#E0F3F1;
+}
+:root[data-theme="dark"]{ --bg:#0b1420; --surface:#122033; --surface2:#17293f; --ink:#e8eef5; --ink2:#a9b7c6; --line:#24384f; --accent:#5EDCCB; --accent-ink:#06201d; --accent-soft:#16343a }
+@media (prefers-color-scheme:dark){:root:not([data-theme="light"]){ --bg:#0b1420; --surface:#122033; --surface2:#17293f; --ink:#e8eef5; --ink2:#a9b7c6; --line:#24384f; --accent:#5EDCCB; --accent-ink:#06201d; --accent-soft:#16343a }}
+h1,h2,h3,.headline,.donut-big{font-family:var(--serif);letter-spacing:-.02em}
+h1{font-weight:700}
+/* navy chrome */
+.top{background:var(--navy);border-bottom:0;color:#fff}
+.top a,.top .brand,.top .nav a{color:#fff}
+.top .nav a{color:var(--navy-ink)}.top .nav a:hover{color:#fff}
+.top input[type="search"],.top input{background:var(--navy2);border-color:var(--navy-line);color:#fff}
+.top input::placeholder{color:#C3CFDB}
+.top .brand-a{color:var(--gold)}
+.top button{border-color:var(--navy-line);color:#fff;background:transparent}
+.previewband{background:var(--navy);color:var(--navy-ink);border-bottom:1px solid var(--navy-line)}
+.previewband strong{color:var(--navy);background:var(--gold);border-radius:99px;padding:2px 10px;margin-right:6px}
+.footer{background:var(--navy);color:#B5C2D0;border-top:0;margin-top:40px;padding:28px 16px 40px}
+.footer a{color:var(--navy-ink)}
+/* dark hero card follows the navy */
+.herocard{background:linear-gradient(160deg,var(--navy) 0%,var(--navy2) 100%)}
+.hero2 .eyebrow{color:#0B6E70}
+:root[data-theme="dark"] .hero2 .eyebrow{color:#2FB5A8}
+@media (prefers-color-scheme:dark){:root:not([data-theme="light"]) .hero2 .eyebrow{color:#2FB5A8}}
+/* full-bleed navy band inside the centered layout */
+.bleed{margin-inline:calc(50% - 50vw);padding-inline:calc(50vw - 50%)}
+.navyhero{background:var(--navy);color:#fff;padding-top:28px;padding-bottom:32px;margin-top:-20px}
+.navyhero .eyebrow{color:#5EDCCB !important;font-size:.75rem;font-weight:700;letter-spacing:.09em;text-transform:uppercase;margin:0}
+.navyhero h1{color:#fff;font-size:clamp(2.2rem,5.4vw,3.9rem);line-height:1.02;margin:6px 0 10px}
+.navyhero .lead{color:#C9D4E0;max-width:52ch;margin:0 0 14px}
+.navyhero .hero-grid{display:grid;grid-template-columns:minmax(0,1.05fr) minmax(0,1fr);gap:28px;align-items:center}
+.navyhero input{background:var(--navy2);border-color:var(--navy-line);color:#fff}
+.navyhero .btn{background:var(--gold);border-color:var(--gold);color:var(--navy)}
+.navyhero .btn.ghost{background:transparent;border-color:var(--navy-line);color:#fff}
+.navyhero .sub,.navyhero .scope{color:#B5C2D0}
+.kpi4{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:10px;margin-top:18px}
+.kpi4 div{background:var(--navy2);border:1px solid var(--navy-line);border-radius:14px;padding:12px}
+.kpi4 b{display:block;font:700 1.5rem var(--serif);color:#fff}.kpi4 span{font-size:.75rem;color:#B5C2D0}
+.navymap{background:var(--navy2);border:1px solid var(--navy-line);border-radius:18px;padding:16px}
+.navymap h2{color:#fff;font-size:1.05rem;margin:0 0 6px}
+.navymap .mappreview .pv.nd{fill:#1F3348;stroke:#2B4A63}
+.navymap .mappreview .pv{stroke:#0E1B2C}
+.navymap .scale5{color:#B5C2D0}
+.citytiles{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:14px;margin:26px 0}
+.citytile{display:flex;flex-direction:column;background:var(--surface);border:1px solid var(--line);border-radius:18px;overflow:hidden;text-decoration:none;color:var(--ink)}
+.citytile:hover{border-color:var(--buy)}
+.citytile .skyline{display:block;width:100%;height:96px;background:linear-gradient(180deg,#E6F4F2,#F7FBFA)}
+.citytile .body{padding:12px 14px 14px;display:grid;gap:4px}
+.citytile b{font:700 1.15rem var(--serif)}
+.citytile .cue{font-weight:600}.citytile .cue.buy{color:var(--accent)}.citytile .cue.rent{color:#B4471F}
+.citytile .src{font-size:.75rem;color:var(--ink2)}
+.sky-sun{fill:var(--gold)}.sky-back{fill:#9FD3CC}.sky-front{fill:var(--buy)}
+.sky-coral .sky-back{fill:#F6C4B2}.sky-coral .sky-front{fill:var(--rent2)}
+.sky-indigo .sky-back{fill:#C7C8F2}.sky-indigo .sky-front{fill:var(--index)}
+.sky-gold .sky-back{fill:#FCE3A6}.sky-gold .sky-front{fill:var(--gold2)}
+.sectionhead{display:flex;justify-content:space-between;align-items:end;gap:12px;margin:30px 0 8px}
+.sectionhead .eyebrow{color:var(--accent);font-size:.75rem;font-weight:700;letter-spacing:.09em;text-transform:uppercase;margin:0}
+.sectionhead h2{margin:2px 0 0;font-size:1.6rem}
+@media (max-width:900px){.navyhero .hero-grid{grid-template-columns:1fr}.kpi4{grid-template-columns:repeat(2,minmax(0,1fr))}}
+.navymap .mappreview{position:static;inset:auto;display:block;width:100%;height:auto;max-height:340px;background:transparent;z-index:auto;pointer-events:auto}
+/* no-data districts must not read as the darkest bin: outline only */
+.navymap .mappreview .pv.nd{fill:transparent;stroke:#5B7690;stroke-dasharray:3 3}
+.navymap a{color:#5EDCCB}
+.navymap .nd-sw{background:transparent;border:1px dashed #5B7690}

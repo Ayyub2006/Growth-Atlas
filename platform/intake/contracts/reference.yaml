@@ -1,0 +1,7 @@
+id: reference
+title: National, state and city reference tables (RBI, NHB, BIS, Census, market reports, ...)
+match: {path: '^reference/'}
+key: []
+mode: replace
+link: {by: none}
+publish: {view: reference_table, grain: table, geo: [], caveats: "Reference series with their own bases and sources; never blended."}

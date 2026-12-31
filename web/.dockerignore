@@ -1,0 +1,8 @@
+node_modules
+.next
+qa-shots
+test-results
+playwright-report
+.env
+geo-source
+geo-withheld

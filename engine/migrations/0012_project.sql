@@ -1,0 +1,46 @@
+-- Current-state typed project table (one row per RERA project), filled by the GujRERA projector.
+-- Personal data never lands here: no professional lists, free text is contact-redacted first.
+CREATE TABLE project (
+    prj_reg_id       bigint      PRIMARY KEY,
+    source_id        text        NOT NULL,
+    rera_no          text,
+    rera_state       text,
+    rera_kind        text,
+    rera_serial      text,
+    registered_on    date,
+    extended_to      date,
+    amendments       text[]      NOT NULL DEFAULT '{}',
+    extensions       text[]      NOT NULL DEFAULT '{}',
+    state_code       text,
+    district_id      text,
+    taluka_id        text,
+    pin              text,
+    name             text,
+    name_norm        text,
+    name_key         text,
+    phase            text,
+    address          text,
+    project_class    text,
+    status           text,
+    status_raw       text,
+    estimated_cost   numeric,
+    total_cost       numeric,
+    land_area        numeric,
+    area_unit        text,
+    start_date       date,
+    completion_date  date,
+    months_delayed   integer,
+    reason_delayed   text,
+    units            jsonb       NOT NULL DEFAULT '[]'::jsonb,
+    flags            text[]      NOT NULL DEFAULT '{}',
+    confidence       real        NOT NULL,
+    needs_review     boolean     NOT NULL DEFAULT false,
+    usable           boolean     NOT NULL DEFAULT true,
+    parser_version   integer     NOT NULL,
+    observed_at      timestamptz NOT NULL,
+    snapshot_sha256  text        NOT NULL,
+    projected_at     timestamptz NOT NULL
+);
+CREATE INDEX project_district_idx ON project (district_id, taluka_id);
+CREATE INDEX project_name_key_idx ON project (district_id, name_key);
+CREATE INDEX project_review_idx ON project (needs_review) WHERE needs_review;

@@ -1,0 +1,37 @@
+== baanknet
+allowed  https://baanknet.com/  allowed by robots.txt  crawl_delay=None
+allowed  https://baanknet.com/property-auctions  allowed by robots.txt  crawl_delay=None
+allowed  https://baanknet.com/  allowed by robots.txt  crawl_delay=None
+== squareyards
+allowed  https://www.squareyards.com/  allowed by robots.txt  crawl_delay=None
+allowed  https://www.squareyards.com/ahmedabad-real-estate  allowed by robots.txt  crawl_delay=None
+allowed  https://www.squareyards.com/  allowed by robots.txt  crawl_delay=None
+== adanirealty
+allowed  https://www.adanirealty.com/  allowed by robots.txt  crawl_delay=None
+allowed  https://www.adanirealty.com/sitemap.xml  allowed by robots.txt  crawl_delay=None
+allowed  https://www.adanirealty.com/  allowed by robots.txt  crawl_delay=None
+== auda
+allowed  https://www.auda.org.in/  no robots.txt restrictions  crawl_delay=None
+allowed  https://www.auda.org.in/  no robots.txt restrictions  crawl_delay=None
+== deshgujarat_rss
+allowed  https://deshgujarat.com/feed/  allowed by robots.txt  crawl_delay=None
+allowed  https://deshgujarat.com/  allowed by robots.txt  crawl_delay=None
+== gujrera
+allowed  https://gujrera.gujarat.gov.in/  no robots.txt restrictions  crawl_delay=None
+== 99acres
+DENIED  https://www.99acres.com/  robots.txt is not available to us (401/403)  crawl_delay=None
+DENIED  https://www.99acres.com/property-in-ahmedabad-ffid  robots.txt is not available to us (401/403)  crawl_delay=None
+DENIED  https://www.99acres.com/flats-in-ahmedabad-ffid  robots.txt is not available to us (401/403)  crawl_delay=None
+DENIED  https://www.99acres.com/  robots.txt is not available to us (401/403)  crawl_delay=None
+== magicbricks
+DENIED  https://www.magicbricks.com/  robots.txt is not available to us (401/403)  crawl_delay=None
+DENIED  https://www.magicbricks.com/property-for-sale/residential-real-estate?cityName=Ahmedabad  robots.txt is not available to us (401/403)  crawl_delay=None
+DENIED  https://www.magicbricks.com/  robots.txt is not available to us (401/403)  crawl_delay=None
+== housing
+DENIED  https://housing.com/  robots.txt unavailable, retry later  crawl_delay=None
+DENIED  https://housing.com/in/buy/ahmedabad/ahmedabad  robots.txt unavailable, retry later  crawl_delay=None
+DENIED  https://housing.com/  robots.txt unavailable, retry later  crawl_delay=None
+== makaan
+DENIED  https://www.makaan.com/  robots.txt unavailable, retry later  crawl_delay=None
+DENIED  https://www.makaan.com/ahmedabad-residential-property/buy-property-in-ahmedabad-city  robots.txt unavailable, retry later  crawl_delay=None
+DENIED  https://www.makaan.com/  robots.txt unavailable, retry later  crawl_delay=None

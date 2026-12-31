@@ -1,0 +1,23 @@
+{% extends "base.html" %}
+{% block title %}Sources{% endblock %}
+{% block body %}
+<h1>Source registry</h1>
+<p class="muted">Switching a source off removes it from every public number; the public pages are refreshed straight away.</p>
+<div class="tablewrap"><table>
+  <tr><th>Source</th><th>Family</th><th>Measure</th><th>Last committed import</th><th>Mapping</th><th>Switch</th></tr>
+  {% for id, family, measure, enabled, has_mapping, last in rows %}
+  <tr>
+    <td>{{ id }}</td><td>{{ family }}</td><td>{{ measure }}</td><td>{{ last|ist }}</td>
+    <td>{% if has_mapping %}<a href="/admin/sources/{{ id }}/mapping">edit</a>{% else %}none{% endif %}</td>
+    <td>
+      <form method="post" action="/admin/sources/{{ id }}/enabled">
+        <input type="hidden" name="csrf_token" value="{{ csrf_token }}">
+        <input type="hidden" name="value" value="{{ 'off' if enabled else 'on' }}">
+        <span>{{ 'ON' if enabled else 'OFF' }}</span>
+        <button type="submit">Turn {{ 'off' if enabled else 'on' }}</button>
+      </form>
+    </td>
+  </tr>
+  {% endfor %}
+</table></div>
+{% endblock %}

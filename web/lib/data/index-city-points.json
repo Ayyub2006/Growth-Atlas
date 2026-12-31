@@ -1,0 +1,283 @@
+{
+"source": "GeoNames cities15000 (download.geonames.org/export/dump/cities15000.zip, fetched 2026-11-26, sha256 ef92c9b4d801f1da959372f53d2f586517b704239ea0b8756045a3d804438779)",
+"licence": "CC BY 4.0, GeoNames (geonames.org)",
+"method": "each RBI/NHB index city matched by name or alternate name (accents and brackets removed) among Indian GeoNames places, kept only if the point lies inside its own Survey of India state polygon (/geo/states.json); the most populous match wins. Unmatched names are not placed.",
+"points": {
+"Gujarat|Ahmedabad": {
+"lng": 72.5873,
+"lat": 23.0258,
+"geonameid": "1279233",
+"gn_name": "Ahmedabad"
+},
+"Karnataka|Bengaluru": {
+"lng": 77.5937,
+"lat": 12.9719,
+"geonameid": "1277333",
+"gn_name": "Bengaluru"
+},
+"Rajasthan|Bhiwadi": {
+"lng": 76.8606,
+"lat": 28.2102,
+"geonameid": "7279747",
+"gn_name": "Bhiwadi"
+},
+"Madhya Pradesh|Bhopal": {
+"lng": 77.4029,
+"lat": 23.2547,
+"geonameid": "1275841",
+"gn_name": "Bhopal"
+},
+"Odisha|Bhubaneswar": {
+"lng": 85.8338,
+"lat": 20.2724,
+"geonameid": "1275817",
+"gn_name": "Bhubaneswar"
+},
+"Maharashtra|Chakan": {
+"lng": 73.8635,
+"lat": 18.7606,
+"geonameid": "1274914",
+"gn_name": "Ch\u0101kan"
+},
+"Chandigarh|Chandigarh": {
+"lng": 76.7884,
+"lat": 30.7363,
+"geonameid": "1274746",
+"gn_name": "Chandigarh"
+},
+"Chandigarh|Chandigarh (Tricity)": {
+"lng": 76.7884,
+"lat": 30.7363,
+"geonameid": "1274746",
+"gn_name": "Chandigarh"
+},
+"Tamil Nadu|Chennai": {
+"lng": 80.2785,
+"lat": 13.0878,
+"geonameid": "1264527",
+"gn_name": "Chennai"
+},
+"Tamil Nadu|Coimbatore": {
+"lng": 76.9661,
+"lat": 11.0055,
+"geonameid": "1273865",
+"gn_name": "Coimbatore"
+},
+"Uttarakhand|Dehradun": {
+"lng": 78.0339,
+"lat": 30.3244,
+"geonameid": "1273313",
+"gn_name": "Dehradun"
+},
+"Delhi|Delhi": {
+"lng": 77.2315,
+"lat": 28.6519,
+"geonameid": "1273294",
+"gn_name": "Delhi"
+},
+"Haryana|Faridabad": {
+"lng": 77.3132,
+"lat": 28.4112,
+"geonameid": "1271951",
+"gn_name": "Faridabad"
+},
+"Gujarat|Gandhinagar": {
+"lng": 72.6833,
+"lat": 23.2167,
+"geonameid": "1271715",
+"gn_name": "Gandhinagar"
+},
+"Uttar Pradesh|Ghaziabad": {
+"lng": 77.4391,
+"lat": 28.6654,
+"geonameid": "1271308",
+"gn_name": "Gh\u0101zi\u0101b\u0101d"
+},
+"Uttar Pradesh|Greater Noida": {
+"lng": 77.536,
+"lat": 28.4962,
+"geonameid": "6954929",
+"gn_name": "Greater Noida"
+},
+"Haryana|Gurugram": {
+"lng": 77.0263,
+"lat": 28.4601,
+"geonameid": "1270642",
+"gn_name": "Gurugram"
+},
+"Assam|Guwahati": {
+"lng": 91.7458,
+"lat": 26.1844,
+"geonameid": "1271476",
+"gn_name": "Guwahati"
+},
+"West Bengal|Howrah": {
+"lng": 88.3186,
+"lat": 22.5769,
+"geonameid": "1270396",
+"gn_name": "Howrah"
+},
+"Telangana|Hyderabad": {
+"lng": 78.4564,
+"lat": 17.384,
+"geonameid": "1269843",
+"gn_name": "Hyderabad"
+},
+"Madhya Pradesh|Indore": {
+"lng": 75.8333,
+"lat": 22.7179,
+"geonameid": "1269743",
+"gn_name": "Indore"
+},
+"Rajasthan|Jaipur": {
+"lng": 75.7878,
+"lat": 26.9196,
+"geonameid": "1269515",
+"gn_name": "Jaipur"
+},
+"Uttar Pradesh|Kanpur": {
+"lng": 80.3498,
+"lat": 26.4652,
+"geonameid": "1267995",
+"gn_name": "Kanpur"
+},
+"Kerala|Kochi": {
+"lng": 76.2602,
+"lat": 9.9399,
+"geonameid": "1273874",
+"gn_name": "Kochi"
+},
+"West Bengal|Kolkata": {
+"lng": 88.363,
+"lat": 22.5626,
+"geonameid": "1275004",
+"gn_name": "Kolkata"
+},
+"Uttar Pradesh|Lucknow": {
+"lng": 80.9231,
+"lat": 26.8393,
+"geonameid": "1264733",
+"gn_name": "Lucknow"
+},
+"Punjab|Ludhiana": {
+"lng": 75.8538,
+"lat": 30.912,
+"geonameid": "1264728",
+"gn_name": "Ludhiana"
+},
+"Uttar Pradesh|Meerut": {
+"lng": 77.7064,
+"lat": 28.98,
+"geonameid": "1263214",
+"gn_name": "Meerut"
+},
+"Maharashtra|Mumbai": {
+"lng": 72.8826,
+"lat": 19.0728,
+"geonameid": "1275339",
+"gn_name": "Mumbai"
+},
+"Maharashtra|Nagpur": {
+"lng": 79.0849,
+"lat": 21.1463,
+"geonameid": "1262180",
+"gn_name": "Nagpur"
+},
+"Maharashtra|Nashik": {
+"lng": 73.791,
+"lat": 19.9973,
+"geonameid": "1261731",
+"gn_name": "Nashik"
+},
+"Maharashtra|Navi Mumbai": {
+"lng": 73.0158,
+"lat": 19.0368,
+"geonameid": "6619347",
+"gn_name": "Navi Mumbai"
+},
+"Uttar Pradesh|Noida": {
+"lng": 77.33,
+"lat": 28.58,
+"geonameid": "7279746",
+"gn_name": "Noida"
+},
+"Maharashtra|Panvel": {
+"lng": 73.1101,
+"lat": 18.9888,
+"geonameid": "1260434",
+"gn_name": "Panvel"
+},
+"Bihar|Patna": {
+"lng": 85.1356,
+"lat": 25.5941,
+"geonameid": "1260086",
+"gn_name": "Patna"
+},
+"Maharashtra|Pimpri Chinchwad": {
+"lng": 73.8037,
+"lat": 18.6187,
+"geonameid": "7626690",
+"gn_name": "Pimpri-Chinchwad"
+},
+"Maharashtra|Pune": {
+"lng": 73.8554,
+"lat": 18.5196,
+"geonameid": "1259229",
+"gn_name": "Pune"
+},
+"Chhattisgarh|Raipur": {
+"lng": 81.6333,
+"lat": 21.2333,
+"geonameid": "1258980",
+"gn_name": "Raipur"
+},
+"Gujarat|Rajkot": {
+"lng": 70.7932,
+"lat": 22.2916,
+"geonameid": "1258847",
+"gn_name": "R\u0101jkot"
+},
+"Jharkhand|Ranchi": {
+"lng": 85.3094,
+"lat": 23.3432,
+"geonameid": "1258526",
+"gn_name": "Ranchi"
+},
+"Gujarat|Surat": {
+"lng": 72.8302,
+"lat": 21.1959,
+"geonameid": "1255364",
+"gn_name": "Surat"
+},
+"Maharashtra|Thane": {
+"lng": 72.9635,
+"lat": 19.197,
+"geonameid": "1254661",
+"gn_name": "Th\u0101ne"
+},
+"Kerala|Thiruvananthapuram": {
+"lng": 76.9492,
+"lat": 8.4855,
+"geonameid": "1254163",
+"gn_name": "Thiruvananthapuram"
+},
+"Gujarat|Vadodara": {
+"lng": 73.2081,
+"lat": 22.2994,
+"geonameid": "1253573",
+"gn_name": "Vadodara"
+},
+"Andhra Pradesh|Vijayawada": {
+"lng": 80.6466,
+"lat": 16.5074,
+"geonameid": "1253184",
+"gn_name": "Vijayawada"
+},
+"Andhra Pradesh|Vizag": {
+"lng": 83.2016,
+"lat": 17.6801,
+"geonameid": "1253102",
+"gn_name": "Visakhapatnam"
+}
+}
+}

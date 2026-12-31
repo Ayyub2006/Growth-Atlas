@@ -1,0 +1,12 @@
+# Source label -> canonical value. Unmapped labels are flagged by the projector, never dropped.
+project_type:
+  residential: ["Residential/Group Housing", "Residential", "Group Housing"]
+  mixed: ["Mixed Development"]
+  commercial: ["Commercial"]
+  plotted: ["Plotted Development", "Plotted"]
+status:
+  new: ["New"]
+  ongoing: ["Ongoing"]
+  completed: ["Completed"]
+  lapsed: ["Lapsed"]
+  revoked: ["Revoked"]

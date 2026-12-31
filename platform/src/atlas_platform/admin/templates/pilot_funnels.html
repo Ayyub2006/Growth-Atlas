@@ -1,0 +1,18 @@
+{% extends "base.html" %}
+{% block title %}Funnels{% endblock %}
+{% block body %}
+<h1>Funnels, all advertisers</h1>
+{% include "pilot_nav.html" %}
+<form method="get" action="/admin/pilot/funnels">
+  <label>From <input name="from" type="date" value="{{ frm.isoformat() }}"></label>
+  <label>To <input name="to" type="date" value="{{ to.isoformat() }}"></label>
+  <button type="submit">Show</button>
+</form>
+<div class="tablewrap"><table>
+  <thead><tr><th>Advertiser</th><th>Creative</th><th>Page</th><th>Slot</th><th>Eligible</th><th>Served</th><th>Measurable</th><th>Viewable</th><th>Opens</th><th>Form starts</th><th>Verified leads</th><th>Pacing</th></tr></thead>
+  <tbody>{% for r in rows %}<tr><td>{{ r.advertiser }}</td><td>{{ r.headline }}</td><td>{{ r.page_path }}</td><td>{{ r.slot }}</td>
+    <td>{{ r.eligible }}</td><td>{{ r.served }}</td><td>{{ r.measurable }}</td><td>{{ r.viewable }}</td><td>{{ r.open }}</td><td>{{ r.form_start }}</td><td>{{ r.verified_lead }}</td><td>{{ r.pacing_status or '' }}</td></tr>
+  {% else %}<tr><td colspan="12" class="muted">No placements in this range.</td></tr>{% endfor %}</tbody>
+</table></div>
+<p class="muted">Each stage is its own count (spec A6). Viewability is reported by the visitor's browser.</p>
+{% endblock %}

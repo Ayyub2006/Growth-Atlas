@@ -1,0 +1,70 @@
+/* Astryx (Meta, MIT, @astryxdesign/core 0.7.17 + theme-neutral) as the Atlas chrome theme. Branch platform/astryx.
+   How it works: <html data-astryx-theme="neutral"> makes Astryx define its --color-* / --font-* tokens on <html>; this file points every Atlas
+   colour ROLE (the generated --k-* names in board-theme.css, and the --bg/--ink/--line set in brand.css) at those tokens, so all board templates,
+   the home, state, city, area and dataset pages follow Astryx light AND dark (it switches through color-scheme, driven by data-theme as before).
+   Data colours do NOT change: the teal (buy), amber (rent), indigo (supply) and coral series stay the colourful hues the charts rely on; only the
+   chrome (page, card, border, text, tracks, buttons) becomes Astryx neutral. Imported last so it wins at equal specificity. */
+:root[data-astryx-theme] {
+  --_panel: color-mix(in srgb, var(--color-text-primary) 4%, var(--color-background-surface));
+  --k-bg-0A1424: var(--color-background-body);
+  --k-bg-111F33: var(--color-background-surface);
+  --k-bg-0E1A2C: var(--_panel);
+  --k-bg-15263D: var(--_panel);
+  --k-bg-17324A: var(--_panel);
+  --k-bg-1A2B42: var(--color-neutral);
+  --k-bg-5B7389: var(--color-icon-secondary);
+  --k-border-1A2B42: var(--color-border);
+  --k-border-22364F: var(--color-border);
+  --k-border-2E4663: var(--color-border-emphasized);
+  --k-border-3A5270: var(--color-border-emphasized);
+  --k-border-5B7389: var(--color-border-emphasized);
+  --k-stroke-1E3149: var(--color-border);
+  --k-text-FFFFFF: var(--color-text-primary);
+  --k-text-EAF0F6: var(--color-text-primary);
+  --k-text-C9D4E0: var(--color-text-primary);
+  --k-text-A9B8C8: var(--color-text-secondary);
+  --k-text-8FA1B4: var(--color-text-secondary);
+  --k-text-5B7389: var(--color-icon-secondary);
+
+  /* brand.css set (home, datasets, chrome) */
+  --bg: var(--color-background-body);
+  --surface: var(--color-background-surface);
+  --surface2: var(--_panel);
+  --ink: var(--color-text-primary);
+  --ink2: var(--color-text-secondary);
+  --line: var(--color-border);
+  --accent: var(--color-accent);
+  --accent-ink: var(--color-on-accent);
+  --accent-soft: var(--color-accent-muted);
+  --serif: var(--font-family-heading);
+  --sans: var(--font-family-body);
+}
+:root[data-astryx-theme] body, :root[data-astryx-theme] .tpl-board { font-family: var(--font-family-body); background: var(--color-background-body); color: var(--color-text-primary); }
+:root[data-astryx-theme] .tpl-board { --sans: var(--font-family-body); --serif: var(--font-family-heading); }
+
+/* Dark bands (page chrome on the dataset, method and legal pages; footer): Astryx's own dark neutrals in BOTH themes, so the bands read as one
+   system with the boards instead of the old navy. The gold pill and gold buttons stay (brand accent). */
+:root[data-astryx-theme] { --navy: #1b1b1b; --navy2: #262626; --navy-line: #474747; --navy-ink: #d4d4d4; }
+:root[data-astryx-theme] .chrome-h, :root[data-astryx-theme] .chrome-f { background: #1b1b1b; }
+:root[data-astryx-theme] .chrome-h nav a { color: #d4d4d4; }
+:root[data-astryx-theme] .chrome-h .hs .search { background: #262626; border-color: #474747; }
+
+/* Light only: the Astryx page grey (#f1f1f1) is darker than the old page, which put the teal text roles at 4.49:1. A slightly deeper teal passes AA (4.5:1). */
+:root[data-astryx-theme][data-theme="light"] { --k-text-2FC4B5: #0B6F66; --k-text-5EDCCB: #0B6F66; --k-text-A5F2E7: #0B6F66; }
+
+/* Astryx's base layer sets text colour directly on p/headings; Atlas surfaces (the amber Budget Lens card, pills) set colour on the
+   container and rely on inheritance. Zero-specificity reset: inherit again, and any Atlas class rule still wins. (Dark mode:
+   white text on the amber card measured 1.54:1 before this.) */
+:where([data-astryx-theme]) :where(p, li, label, h1, h2, h3, h4, dd, dt, small){color:inherit}
+
+/* "Excluded" segment of the usable/excluded bar: text is the primary text colour (flips with the theme) on a mid-grey that only
+   passed in one direction (axe: 3.88:1 light, 2.67:1 dark). A tint of the text colour keeps the contrast in both themes. */
+:root[data-astryx-theme] [aria-label$=" excluded"] > span:nth-child(2){background:color-mix(in srgb, var(--color-text-primary) 16%, var(--color-background-surface))}
+
+/* Fonts: Figtree through next/font (optional, see layout.tsx). The Astryx theme's own @font-face (font-display: fallback) is not loaded. */
+:root[data-astryx-theme]{
+  --font-family-body: var(--font-figtree), -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+  --font-family-heading: var(--font-figtree-head), var(--font-figtree), -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+}
+/* inline style on the segment sets the background, so the override needs !important (the first attempt did not apply: axe still read #6a6a6a) */
+:root[data-astryx-theme] [aria-label$=" excluded"] > span:nth-child(2){background:light-dark(#d4d4d4, #474747) !important} /* explicit rgb: axe cannot read the color(srgb ...) a color-mix computes to */

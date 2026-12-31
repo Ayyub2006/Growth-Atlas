@@ -1,0 +1,25 @@
+{% extends "base.html" %}
+{% block title %}Import{% endblock %}
+{% block body %}
+<h1>Import a file</h1>
+<p>Upload limit: <strong>{{ max_mb }} MB or {{ "{:,}".format(max_rows) }} rows per file</strong> (measured). A larger file is rejected and recorded in the ledger before it is read.</p>
+<p class="muted">CSV only for now. Contact columns cannot be mapped; they never enter an import.</p>
+<form method="post" action="/admin/imports" enctype="multipart/form-data">
+  <input type="hidden" name="csrf_token" value="{{ csrf_token }}">
+  <label>Source
+    <select name="source_id" required>
+      {% for id, family, measure in sources %}<option value="{{ id }}">{{ id }} ({{ measure }})</option>{% endfor %}
+    </select>
+  </label>
+  <fieldset>
+    <legend>Is the source's collection date known?</legend>
+    <label><input type="radio" name="date_known" value="no" checked> No (default): the file is undated. It is recorded as received today and can show levels only, never an "updated" date or a trend.</label>
+    <label><input type="radio" name="date_known" value="yes"> Yes: the source states when the data was collected.</label>
+    <label>Collection date <input type="date" name="as_of"></label>
+    <label>Evidence for that date <input name="evidence" maxlength="300" placeholder="e.g. export footer says 24 Nov 2026"></label>
+  </fieldset>
+  <label>File <input type="file" name="file" accept=".csv,text/csv" required></label>
+  <button type="submit">Check file</button>
+</form>
+<p>The column mapping is saved per source: <a href="/admin/sources">edit it on the Sources page</a>.</p>
+{% endblock %}

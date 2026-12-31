@@ -1,0 +1,48 @@
+version: 1
+district: Gandhinagar
+fallback_locality: GIFT City (zone not stated)
+exclude_phrases:  # unrelated developments that merely contain the words; an address is blanked of these before matching
+- shree hari gift city
+- gift city road  # roads and institutions that merely point to GIFT City (Randesan, Koba, Sargasan, Raysan, Karai, Lavarpur): not inside it
+- gift city roads
+- gift city main road
+- pdpu gift city
+- gift city pdpu
+- airport to gift city
+- nr gift city
+- near gift city
+note: GIFT City is a city under Gujarat (district Gandhinagar, per GIFT City Co. Ltd's RTI document). DTA and SEZ-IFSC are the two zones GIFTCL
+  names (giftgujarat.in/about-us/who-we-are). A project whose address says only "GIFT City" lands in "GIFT City (zone not stated)"; the longest alias
+  wins, so "gift city sez" claims its words before "gift city". Numbered land-use areas in older plan PDFs are NOT verified and are not listed.
+  Aliases are standard spellings; add more here, never in code.
+localities:
+- key: dta
+  name: GIFT City DTA
+  aliases:
+  - gift city dta
+  - gift dta
+  - domestic tariff area gift city
+  - dta zone
+  - non sez area of gift city
+  - non sez gift city
+- key: sez_ifsc
+  name: GIFT City SEZ-IFSC
+  aliases:
+  - gift city sez
+  - gift sez
+  - gift city ifsc
+  - gift ifsc
+- key: zone_not_stated
+  name: GIFT City (zone not stated)
+  aliases:
+  - gift city
+  - gift city gandhinagar
+  - ગિફ્ટ સિટી
+  - गिफ्ट सिटी
+project_zones:  # source-cited placements for projects whose register address names no zone (reg_no exact). Never guessed.
+- reg_no: PR/GJ/GANDHINAGAR/GANDHINAGAR/Others/MAA01206/EX1/180219  # Janaadhar Mangala (GujRERA entity 21281)
+  zone: dta
+  sources:
+  - https://api.giftgujarat.in/public/downloads/DisasterManagement/B-DMOList.pdf  # GIFTCL building list, row 7 "Janadhar Mangla (DTA)"
+  - https://smartnet.niua.org/sites/default/files/resources/compendium-bestpractices18.pdf  # NIUA case study, Domestic Tariff Zone
+

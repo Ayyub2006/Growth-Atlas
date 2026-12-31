@@ -1,0 +1,21 @@
+id: auda
+tier: A
+consent: approved
+decision_file: docs/access_decisions/auda-2026-11-25.md
+hosts: [www.auda.org.in, auda.org.in]
+rate_seconds: 5
+daily_budget: 200
+max_depth: 1
+contacts: drop
+adapter: auda_notice
+seeds:
+  - "https://www.auda.org.in/"
+measure_type: context
+options:
+  revisit_hours: 24
+  url_allow:  # notice PDFs about schemes, plans and notifications; housing-draw lists name applicants and are excluded
+    - 'auda\.org\.in/$'
+    - '/uploads/Assets/(notifications|amendments)/.*\.pdf$'
+    - '(?i)/uploads/Assets/news/.*(tps|dtps|scheme|draft|notice|plan|notification|zone|dp|development).*\.pdf$'
+  url_deny:
+    - '(?i)(draw|result|waiting|selected|applicant|allot|beneficiar|awas|member|engineer|list)'

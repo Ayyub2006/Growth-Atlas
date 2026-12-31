@@ -1,0 +1,26 @@
+{% extends "base.html" %}
+{% block title %}Advertisers{% endblock %}
+{% block body %}
+<h1>Advertisers</h1>
+{% include "pilot_nav.html" %}
+{% if invite_url %}
+<div role="status" style="border:1px solid var(--accent);border-radius:var(--r-md);padding:.75rem 1rem;background:var(--surface)">
+  <strong>{{ invited }} onboarded.</strong> Send {{ invited_email }} this one-time link. It is shown only now and expires in 7 days; they set their own password.
+  <p><code>{{ invite_url }}</code></p>
+</div>
+{% endif %}
+<h2>Onboard an advertiser</h2>
+<form method="post" action="/admin/pilot/advertisers">
+  <input type="hidden" name="csrf_token" value="{{ csrf_token }}">
+  <label>Name <input name="name" required maxlength="120"></label>
+  <label>Kind <select name="kind"><option value="project">Project (builder)</option><option value="broker">Broker</option></select></label>
+  <label>Owner login email <input name="email" type="email" required></label>
+  <p><button type="submit">Create and get invite link</button></p>
+</form>
+<h2>All advertisers</h2>
+<div class="tablewrap"><table>
+  <thead><tr><th>Name</th><th>Kind</th><th>Status</th><th>Owner</th><th>Login</th><th>Creatives</th></tr></thead>
+  <tbody>{% for a in advertisers %}<tr><td>{{ a[1] }}</td><td>{{ a[2] }}</td><td>{{ a[3] }}</td><td>{{ a[4] or '' }}</td><td>{{ a[5] }}</td><td>{{ a[6] }}</td></tr>
+  {% else %}<tr><td colspan="6" class="muted">No advertisers yet.</td></tr>{% endfor %}</tbody>
+</table></div>
+{% endblock %}

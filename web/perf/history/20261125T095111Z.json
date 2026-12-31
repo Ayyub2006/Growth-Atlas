@@ -1,0 +1,1152 @@
+{
+  "run_at": "2026-11-25T09:51:11.552Z",
+  "git_sha": "41554fce8dcd7e71590a96c279bcec52319e3296",
+  "complete": true,
+  "expected": 50,
+  "found": 50,
+  "missing": [],
+  "invalid": [],
+  "gate": "pass",
+  "load": {
+    "status": "ok",
+    "reason": "",
+    "max_busy_pct_allowed": 25,
+    "load1_start": 2.45,
+    "load1_end": 2.69,
+    "max_busy_pct_seen": 66,
+    "pinning": "cpuset=2,3 cpus=2 (own container only)",
+    "invalid_runs": [
+      {
+        "run": "mobile-gujarat-5",
+        "attempt": 1,
+        "others_cpu_pct": 30,
+        "performance": 93,
+        "tbt_ms": 155
+      },
+      {
+        "run": "mobile-project-5",
+        "attempt": 1,
+        "others_cpu_pct": 35,
+        "performance": 96,
+        "tbt_ms": 126
+      },
+      {
+        "run": "desktop-gujarat-2",
+        "attempt": 1,
+        "others_cpu_pct": 36,
+        "performance": 100,
+        "tbt_ms": 21
+      },
+      {
+        "run": "desktop-ahmedabad-3",
+        "attempt": 1,
+        "others_cpu_pct": 32,
+        "performance": 100,
+        "tbt_ms": 0
+      },
+      {
+        "run": "desktop-bopal-4",
+        "attempt": 1,
+        "others_cpu_pct": 29,
+        "performance": 100,
+        "tbt_ms": 5
+      }
+    ],
+    "runs": [
+      {
+        "run": "mobile-india-1",
+        "waited_s": 0,
+        "busy_pct": 19,
+        "others_cpu_pct": 19,
+        "contended_attempts": 0
+      },
+      {
+        "run": "mobile-india-2",
+        "waited_s": 0,
+        "busy_pct": 22,
+        "others_cpu_pct": 19,
+        "contended_attempts": 0
+      },
+      {
+        "run": "mobile-india-3",
+        "waited_s": 0,
+        "busy_pct": 17,
+        "others_cpu_pct": 23,
+        "contended_attempts": 0
+      },
+      {
+        "run": "mobile-india-4",
+        "waited_s": 40,
+        "busy_pct": 3,
+        "others_cpu_pct": 6,
+        "contended_attempts": 0
+      },
+      {
+        "run": "mobile-india-5",
+        "waited_s": 0,
+        "busy_pct": 5,
+        "others_cpu_pct": 5,
+        "contended_attempts": 0
+      },
+      {
+        "run": "mobile-gujarat-1",
+        "waited_s": 0,
+        "busy_pct": 4,
+        "others_cpu_pct": 6,
+        "contended_attempts": 0
+      },
+      {
+        "run": "mobile-gujarat-2",
+        "waited_s": 0,
+        "busy_pct": 23,
+        "others_cpu_pct": 16,
+        "contended_attempts": 0
+      },
+      {
+        "run": "mobile-gujarat-3",
+        "waited_s": 0,
+        "busy_pct": 17,
+        "others_cpu_pct": 18,
+        "contended_attempts": 0
+      },
+      {
+        "run": "mobile-gujarat-4",
+        "waited_s": 0,
+        "busy_pct": 14,
+        "others_cpu_pct": 18,
+        "contended_attempts": 0
+      },
+      {
+        "run": "mobile-gujarat-5",
+        "waited_s": 0,
+        "busy_pct": 23,
+        "others_cpu_pct": 14,
+        "contended_attempts": 1
+      },
+      {
+        "run": "mobile-ahmedabad-1",
+        "waited_s": 0,
+        "busy_pct": 4,
+        "others_cpu_pct": 5,
+        "contended_attempts": 0
+      },
+      {
+        "run": "mobile-ahmedabad-2",
+        "waited_s": 0,
+        "busy_pct": 3,
+        "others_cpu_pct": 5,
+        "contended_attempts": 0
+      },
+      {
+        "run": "mobile-ahmedabad-3",
+        "waited_s": 0,
+        "busy_pct": 2,
+        "others_cpu_pct": 14,
+        "contended_attempts": 0
+      },
+      {
+        "run": "mobile-ahmedabad-4",
+        "waited_s": 0,
+        "busy_pct": 15,
+        "others_cpu_pct": 18,
+        "contended_attempts": 0
+      },
+      {
+        "run": "mobile-ahmedabad-5",
+        "waited_s": 0,
+        "busy_pct": 14,
+        "others_cpu_pct": 18,
+        "contended_attempts": 0
+      },
+      {
+        "run": "mobile-bopal-1",
+        "waited_s": 0,
+        "busy_pct": 17,
+        "others_cpu_pct": 20,
+        "contended_attempts": 0
+      },
+      {
+        "run": "mobile-bopal-2",
+        "waited_s": 0,
+        "busy_pct": 18,
+        "others_cpu_pct": 18,
+        "contended_attempts": 0
+      },
+      {
+        "run": "mobile-bopal-3",
+        "waited_s": 100,
+        "busy_pct": 4,
+        "others_cpu_pct": 5,
+        "contended_attempts": 0
+      },
+      {
+        "run": "mobile-bopal-4",
+        "waited_s": 0,
+        "busy_pct": 3,
+        "others_cpu_pct": 5,
+        "contended_attempts": 0
+      },
+      {
+        "run": "mobile-bopal-5",
+        "waited_s": 0,
+        "busy_pct": 4,
+        "others_cpu_pct": 18,
+        "contended_attempts": 0
+      },
+      {
+        "run": "mobile-project-1",
+        "waited_s": 0,
+        "busy_pct": 20,
+        "others_cpu_pct": 17,
+        "contended_attempts": 0
+      },
+      {
+        "run": "mobile-project-2",
+        "waited_s": 0,
+        "busy_pct": 16,
+        "others_cpu_pct": 17,
+        "contended_attempts": 0
+      },
+      {
+        "run": "mobile-project-3",
+        "waited_s": 0,
+        "busy_pct": 17,
+        "others_cpu_pct": 19,
+        "contended_attempts": 0
+      },
+      {
+        "run": "mobile-project-4",
+        "waited_s": 0,
+        "busy_pct": 21,
+        "others_cpu_pct": 18,
+        "contended_attempts": 0
+      },
+      {
+        "run": "mobile-project-5",
+        "waited_s": 50,
+        "busy_pct": 10,
+        "others_cpu_pct": 5,
+        "contended_attempts": 1
+      },
+      {
+        "run": "desktop-india-1",
+        "waited_s": 0,
+        "busy_pct": 4,
+        "others_cpu_pct": 6,
+        "contended_attempts": 0
+      },
+      {
+        "run": "desktop-india-2",
+        "waited_s": 0,
+        "busy_pct": 5,
+        "others_cpu_pct": 5,
+        "contended_attempts": 0
+      },
+      {
+        "run": "desktop-india-3",
+        "waited_s": 0,
+        "busy_pct": 6,
+        "others_cpu_pct": 19,
+        "contended_attempts": 0
+      },
+      {
+        "run": "desktop-india-4",
+        "waited_s": 0,
+        "busy_pct": 19,
+        "others_cpu_pct": 18,
+        "contended_attempts": 0
+      },
+      {
+        "run": "desktop-india-5",
+        "waited_s": 0,
+        "busy_pct": 16,
+        "others_cpu_pct": 19,
+        "contended_attempts": 0
+      },
+      {
+        "run": "desktop-gujarat-1",
+        "waited_s": 0,
+        "busy_pct": 19,
+        "others_cpu_pct": 19,
+        "contended_attempts": 0
+      },
+      {
+        "run": "desktop-gujarat-2",
+        "waited_s": 100,
+        "busy_pct": 2,
+        "others_cpu_pct": 6,
+        "contended_attempts": 1
+      },
+      {
+        "run": "desktop-gujarat-3",
+        "waited_s": 0,
+        "busy_pct": 2,
+        "others_cpu_pct": 5,
+        "contended_attempts": 0
+      },
+      {
+        "run": "desktop-gujarat-4",
+        "waited_s": 0,
+        "busy_pct": 2,
+        "others_cpu_pct": 5,
+        "contended_attempts": 0
+      },
+      {
+        "run": "desktop-gujarat-5",
+        "waited_s": 0,
+        "busy_pct": 20,
+        "others_cpu_pct": 18,
+        "contended_attempts": 0
+      },
+      {
+        "run": "desktop-ahmedabad-1",
+        "waited_s": 0,
+        "busy_pct": 14,
+        "others_cpu_pct": 16,
+        "contended_attempts": 0
+      },
+      {
+        "run": "desktop-ahmedabad-2",
+        "waited_s": 0,
+        "busy_pct": 18,
+        "others_cpu_pct": 17,
+        "contended_attempts": 0
+      },
+      {
+        "run": "desktop-ahmedabad-3",
+        "waited_s": 50,
+        "busy_pct": 5,
+        "others_cpu_pct": 7,
+        "contended_attempts": 1
+      },
+      {
+        "run": "desktop-ahmedabad-4",
+        "waited_s": 0,
+        "busy_pct": 5,
+        "others_cpu_pct": 4,
+        "contended_attempts": 0
+      },
+      {
+        "run": "desktop-ahmedabad-5",
+        "waited_s": 0,
+        "busy_pct": 4,
+        "others_cpu_pct": 4,
+        "contended_attempts": 0
+      },
+      {
+        "run": "desktop-bopal-1",
+        "waited_s": 10,
+        "busy_pct": 16,
+        "others_cpu_pct": 19,
+        "contended_attempts": 0
+      },
+      {
+        "run": "desktop-bopal-2",
+        "waited_s": 0,
+        "busy_pct": 13,
+        "others_cpu_pct": 18,
+        "contended_attempts": 0
+      },
+      {
+        "run": "desktop-bopal-3",
+        "waited_s": 0,
+        "busy_pct": 15,
+        "others_cpu_pct": 20,
+        "contended_attempts": 0
+      },
+      {
+        "run": "desktop-bopal-4",
+        "waited_s": 90,
+        "busy_pct": 9,
+        "others_cpu_pct": 5,
+        "contended_attempts": 1
+      },
+      {
+        "run": "desktop-bopal-5",
+        "waited_s": 0,
+        "busy_pct": 5,
+        "others_cpu_pct": 5,
+        "contended_attempts": 0
+      },
+      {
+        "run": "desktop-project-1",
+        "waited_s": 0,
+        "busy_pct": 5,
+        "others_cpu_pct": 4,
+        "contended_attempts": 0
+      },
+      {
+        "run": "desktop-project-2",
+        "waited_s": 0,
+        "busy_pct": 10,
+        "others_cpu_pct": 19,
+        "contended_attempts": 0
+      },
+      {
+        "run": "desktop-project-3",
+        "waited_s": 0,
+        "busy_pct": 16,
+        "others_cpu_pct": 21,
+        "contended_attempts": 0
+      },
+      {
+        "run": "desktop-project-4",
+        "waited_s": 0,
+        "busy_pct": 14,
+        "others_cpu_pct": 19,
+        "contended_attempts": 0
+      },
+      {
+        "run": "desktop-project-5",
+        "waited_s": 0,
+        "busy_pct": 14,
+        "others_cpu_pct": 20,
+        "contended_attempts": 0
+      }
+    ]
+  },
+  "reasons": [],
+  "results": [
+    {
+      "page": "india",
+      "form": "mobile",
+      "url": "/",
+      "performance": 95,
+      "accessibility": 100,
+      "best_practices": 100,
+      "seo": 100,
+      "noindex_by_design": false,
+      "lcp_ms": 2718,
+      "cls": 0,
+      "tbt_ms": 104,
+      "inp_ms": null,
+      "total_kb": 271,
+      "js_kb": 128,
+      "runs": 5,
+      "run_details": [
+        {
+          "n": 1,
+          "performance": 87,
+          "lcp_ms": 2932,
+          "tbt_ms": 312,
+          "fcp_ms": 1543,
+          "si_ms": 2642,
+          "cpu_busy_pct": 19,
+          "others_cpu_pct": 19,
+          "valid": true
+        },
+        {
+          "n": 2,
+          "performance": 96,
+          "lcp_ms": 2704,
+          "tbt_ms": 60,
+          "fcp_ms": 1521,
+          "si_ms": 2489,
+          "cpu_busy_pct": 22,
+          "others_cpu_pct": 19,
+          "valid": true
+        },
+        {
+          "n": 3,
+          "performance": 71,
+          "lcp_ms": 3240,
+          "tbt_ms": 785,
+          "fcp_ms": 1564,
+          "si_ms": 4512,
+          "cpu_busy_pct": 17,
+          "others_cpu_pct": 23,
+          "valid": true
+        },
+        {
+          "n": 4,
+          "performance": 96,
+          "lcp_ms": 2470,
+          "tbt_ms": 104,
+          "fcp_ms": 1529,
+          "si_ms": 1529,
+          "cpu_busy_pct": 3,
+          "others_cpu_pct": 6,
+          "valid": true
+        },
+        {
+          "n": 5,
+          "performance": 95,
+          "lcp_ms": 2718,
+          "tbt_ms": 97,
+          "fcp_ms": 1524,
+          "si_ms": 2544,
+          "cpu_busy_pct": 5,
+          "others_cpu_pct": 5,
+          "valid": true
+        }
+      ]
+    },
+    {
+      "page": "gujarat",
+      "form": "mobile",
+      "url": "/gujarat",
+      "performance": 96,
+      "accessibility": 100,
+      "best_practices": 100,
+      "seo": 100,
+      "noindex_by_design": false,
+      "lcp_ms": 2503,
+      "cls": 0,
+      "tbt_ms": 93,
+      "inp_ms": null,
+      "total_kb": 246,
+      "js_kb": 128,
+      "runs": 5,
+      "run_details": [
+        {
+          "n": 1,
+          "performance": 96,
+          "lcp_ms": 2503,
+          "tbt_ms": 83,
+          "fcp_ms": 1523,
+          "si_ms": 1564,
+          "cpu_busy_pct": 4,
+          "others_cpu_pct": 6,
+          "valid": true
+        },
+        {
+          "n": 2,
+          "performance": 96,
+          "lcp_ms": 2454,
+          "tbt_ms": 93,
+          "fcp_ms": 1529,
+          "si_ms": 1529,
+          "cpu_busy_pct": 23,
+          "others_cpu_pct": 16,
+          "valid": true
+        },
+        {
+          "n": 3,
+          "performance": 97,
+          "lcp_ms": 2475,
+          "tbt_ms": 71,
+          "fcp_ms": 1519,
+          "si_ms": 1519,
+          "cpu_busy_pct": 17,
+          "others_cpu_pct": 18,
+          "valid": true
+        },
+        {
+          "n": 4,
+          "performance": 94,
+          "lcp_ms": 2730,
+          "tbt_ms": 125,
+          "fcp_ms": 1522,
+          "si_ms": 2462,
+          "cpu_busy_pct": 14,
+          "others_cpu_pct": 18,
+          "valid": true
+        },
+        {
+          "n": 5,
+          "performance": 95,
+          "lcp_ms": 2678,
+          "tbt_ms": 133,
+          "fcp_ms": 1545,
+          "si_ms": 2517,
+          "cpu_busy_pct": 23,
+          "others_cpu_pct": 14,
+          "valid": true
+        }
+      ]
+    },
+    {
+      "page": "ahmedabad",
+      "form": "mobile",
+      "url": "/gujarat/ahmedabad",
+      "performance": 95,
+      "accessibility": 100,
+      "best_practices": 100,
+      "seo": 100,
+      "noindex_by_design": false,
+      "lcp_ms": 2444,
+      "cls": 0,
+      "tbt_ms": 175,
+      "inp_ms": null,
+      "total_kb": 249,
+      "js_kb": 126,
+      "runs": 5,
+      "run_details": [
+        {
+          "n": 1,
+          "performance": 92,
+          "lcp_ms": 2508,
+          "tbt_ms": 260,
+          "fcp_ms": 1535,
+          "si_ms": 1535,
+          "cpu_busy_pct": 4,
+          "others_cpu_pct": 5,
+          "valid": true
+        },
+        {
+          "n": 2,
+          "performance": 96,
+          "lcp_ms": 2419,
+          "tbt_ms": 117,
+          "fcp_ms": 1565,
+          "si_ms": 1565,
+          "cpu_busy_pct": 3,
+          "others_cpu_pct": 5,
+          "valid": true
+        },
+        {
+          "n": 3,
+          "performance": 96,
+          "lcp_ms": 2464,
+          "tbt_ms": 119,
+          "fcp_ms": 1527,
+          "si_ms": 1527,
+          "cpu_busy_pct": 2,
+          "others_cpu_pct": 14,
+          "valid": true
+        },
+        {
+          "n": 4,
+          "performance": 89,
+          "lcp_ms": 2422,
+          "tbt_ms": 346,
+          "fcp_ms": 1524,
+          "si_ms": 1524,
+          "cpu_busy_pct": 15,
+          "others_cpu_pct": 18,
+          "valid": true
+        },
+        {
+          "n": 5,
+          "performance": 95,
+          "lcp_ms": 2444,
+          "tbt_ms": 175,
+          "fcp_ms": 1528,
+          "si_ms": 1528,
+          "cpu_busy_pct": 14,
+          "others_cpu_pct": 18,
+          "valid": true
+        }
+      ]
+    },
+    {
+      "page": "bopal",
+      "form": "mobile",
+      "url": "/gujarat/ahmedabad/bopal",
+      "performance": 97,
+      "accessibility": 100,
+      "best_practices": 100,
+      "seo": 66,
+      "noindex_by_design": true,
+      "lcp_ms": 2411,
+      "cls": 0,
+      "tbt_ms": 107,
+      "inp_ms": null,
+      "total_kb": 240,
+      "js_kb": 117,
+      "runs": 5,
+      "run_details": [
+        {
+          "n": 1,
+          "performance": 97,
+          "lcp_ms": 2419,
+          "tbt_ms": 107,
+          "fcp_ms": 1527,
+          "si_ms": 1527,
+          "cpu_busy_pct": 17,
+          "others_cpu_pct": 20,
+          "valid": true
+        },
+        {
+          "n": 2,
+          "performance": 91,
+          "lcp_ms": 2406,
+          "tbt_ms": 308,
+          "fcp_ms": 1029,
+          "si_ms": 1029,
+          "cpu_busy_pct": 18,
+          "others_cpu_pct": 18,
+          "valid": true
+        },
+        {
+          "n": 3,
+          "performance": 97,
+          "lcp_ms": 2397,
+          "tbt_ms": 106,
+          "fcp_ms": 1524,
+          "si_ms": 1524,
+          "cpu_busy_pct": 4,
+          "others_cpu_pct": 5,
+          "valid": true
+        },
+        {
+          "n": 4,
+          "performance": 96,
+          "lcp_ms": 2411,
+          "tbt_ms": 116,
+          "fcp_ms": 1517,
+          "si_ms": 1517,
+          "cpu_busy_pct": 3,
+          "others_cpu_pct": 5,
+          "valid": true
+        },
+        {
+          "n": 5,
+          "performance": 97,
+          "lcp_ms": 2482,
+          "tbt_ms": 65,
+          "fcp_ms": 1533,
+          "si_ms": 1533,
+          "cpu_busy_pct": 4,
+          "others_cpu_pct": 18,
+          "valid": true
+        }
+      ]
+    },
+    {
+      "page": "project",
+      "form": "mobile",
+      "url": "/projects/37290",
+      "performance": 98,
+      "accessibility": 100,
+      "best_practices": 100,
+      "seo": 66,
+      "noindex_by_design": true,
+      "lcp_ms": 2227,
+      "cls": 0,
+      "tbt_ms": 108,
+      "inp_ms": null,
+      "total_kb": 220,
+      "js_kb": 113,
+      "runs": 5,
+      "run_details": [
+        {
+          "n": 1,
+          "performance": 98,
+          "lcp_ms": 2227,
+          "tbt_ms": 84,
+          "fcp_ms": 1382,
+          "si_ms": 1382,
+          "cpu_busy_pct": 20,
+          "others_cpu_pct": 17,
+          "valid": true
+        },
+        {
+          "n": 2,
+          "performance": 98,
+          "lcp_ms": 2197,
+          "tbt_ms": 108,
+          "fcp_ms": 1370,
+          "si_ms": 1370,
+          "cpu_busy_pct": 16,
+          "others_cpu_pct": 17,
+          "valid": true
+        },
+        {
+          "n": 3,
+          "performance": 97,
+          "lcp_ms": 2272,
+          "tbt_ms": 131,
+          "fcp_ms": 1383,
+          "si_ms": 1383,
+          "cpu_busy_pct": 17,
+          "others_cpu_pct": 19,
+          "valid": true
+        },
+        {
+          "n": 4,
+          "performance": 98,
+          "lcp_ms": 2193,
+          "tbt_ms": 75,
+          "fcp_ms": 1372,
+          "si_ms": 1372,
+          "cpu_busy_pct": 21,
+          "others_cpu_pct": 18,
+          "valid": true
+        },
+        {
+          "n": 5,
+          "performance": 97,
+          "lcp_ms": 2247,
+          "tbt_ms": 115,
+          "fcp_ms": 1368,
+          "si_ms": 1368,
+          "cpu_busy_pct": 10,
+          "others_cpu_pct": 5,
+          "valid": true
+        }
+      ]
+    },
+    {
+      "page": "india",
+      "form": "desktop",
+      "url": "/",
+      "performance": 100,
+      "accessibility": 100,
+      "best_practices": 100,
+      "seo": 100,
+      "noindex_by_design": false,
+      "lcp_ms": 641,
+      "cls": 0,
+      "tbt_ms": 0,
+      "inp_ms": null,
+      "total_kb": 271,
+      "js_kb": 128,
+      "runs": 5,
+      "run_details": [
+        {
+          "n": 1,
+          "performance": 100,
+          "lcp_ms": 641,
+          "tbt_ms": 0,
+          "fcp_ms": 396,
+          "si_ms": 396,
+          "cpu_busy_pct": 4,
+          "others_cpu_pct": 6,
+          "valid": true
+        },
+        {
+          "n": 2,
+          "performance": 100,
+          "lcp_ms": 617,
+          "tbt_ms": 0,
+          "fcp_ms": 382,
+          "si_ms": 439,
+          "cpu_busy_pct": 5,
+          "others_cpu_pct": 5,
+          "valid": true
+        },
+        {
+          "n": 3,
+          "performance": 100,
+          "lcp_ms": 638,
+          "tbt_ms": 0,
+          "fcp_ms": 384,
+          "si_ms": 393,
+          "cpu_busy_pct": 6,
+          "others_cpu_pct": 19,
+          "valid": true
+        },
+        {
+          "n": 4,
+          "performance": 100,
+          "lcp_ms": 642,
+          "tbt_ms": 0,
+          "fcp_ms": 387,
+          "si_ms": 387,
+          "cpu_busy_pct": 19,
+          "others_cpu_pct": 18,
+          "valid": true
+        },
+        {
+          "n": 5,
+          "performance": 100,
+          "lcp_ms": 690,
+          "tbt_ms": 3,
+          "fcp_ms": 394,
+          "si_ms": 411,
+          "cpu_busy_pct": 16,
+          "others_cpu_pct": 19,
+          "valid": true
+        }
+      ]
+    },
+    {
+      "page": "gujarat",
+      "form": "desktop",
+      "url": "/gujarat",
+      "performance": 100,
+      "accessibility": 100,
+      "best_practices": 100,
+      "seo": 100,
+      "noindex_by_design": false,
+      "lcp_ms": 612,
+      "cls": 0,
+      "tbt_ms": 0,
+      "inp_ms": null,
+      "total_kb": 247,
+      "js_kb": 128,
+      "runs": 5,
+      "run_details": [
+        {
+          "n": 1,
+          "performance": 100,
+          "lcp_ms": 554,
+          "tbt_ms": 2,
+          "fcp_ms": 379,
+          "si_ms": 394,
+          "cpu_busy_pct": 19,
+          "others_cpu_pct": 19,
+          "valid": true
+        },
+        {
+          "n": 2,
+          "performance": 100,
+          "lcp_ms": 627,
+          "tbt_ms": 0,
+          "fcp_ms": 387,
+          "si_ms": 387,
+          "cpu_busy_pct": 2,
+          "others_cpu_pct": 6,
+          "valid": true
+        },
+        {
+          "n": 3,
+          "performance": 100,
+          "lcp_ms": 624,
+          "tbt_ms": 0,
+          "fcp_ms": 395,
+          "si_ms": 395,
+          "cpu_busy_pct": 2,
+          "others_cpu_pct": 5,
+          "valid": true
+        },
+        {
+          "n": 4,
+          "performance": 100,
+          "lcp_ms": 612,
+          "tbt_ms": 0,
+          "fcp_ms": 384,
+          "si_ms": 393,
+          "cpu_busy_pct": 2,
+          "others_cpu_pct": 5,
+          "valid": true
+        },
+        {
+          "n": 5,
+          "performance": 100,
+          "lcp_ms": 611,
+          "tbt_ms": 0,
+          "fcp_ms": 381,
+          "si_ms": 393,
+          "cpu_busy_pct": 20,
+          "others_cpu_pct": 18,
+          "valid": true
+        }
+      ]
+    },
+    {
+      "page": "ahmedabad",
+      "form": "desktop",
+      "url": "/gujarat/ahmedabad",
+      "performance": 100,
+      "accessibility": 100,
+      "best_practices": 100,
+      "seo": 100,
+      "noindex_by_design": false,
+      "lcp_ms": 632,
+      "cls": 0,
+      "tbt_ms": 0,
+      "inp_ms": null,
+      "total_kb": 249,
+      "js_kb": 126,
+      "runs": 5,
+      "run_details": [
+        {
+          "n": 1,
+          "performance": 100,
+          "lcp_ms": 632,
+          "tbt_ms": 0,
+          "fcp_ms": 383,
+          "si_ms": 383,
+          "cpu_busy_pct": 14,
+          "others_cpu_pct": 16,
+          "valid": true
+        },
+        {
+          "n": 2,
+          "performance": 100,
+          "lcp_ms": 646,
+          "tbt_ms": 2,
+          "fcp_ms": 377,
+          "si_ms": 382,
+          "cpu_busy_pct": 18,
+          "others_cpu_pct": 17,
+          "valid": true
+        },
+        {
+          "n": 3,
+          "performance": 100,
+          "lcp_ms": 589,
+          "tbt_ms": 18,
+          "fcp_ms": 391,
+          "si_ms": 426,
+          "cpu_busy_pct": 5,
+          "others_cpu_pct": 7,
+          "valid": true
+        },
+        {
+          "n": 4,
+          "performance": 100,
+          "lcp_ms": 569,
+          "tbt_ms": 0,
+          "fcp_ms": 381,
+          "si_ms": 381,
+          "cpu_busy_pct": 5,
+          "others_cpu_pct": 4,
+          "valid": true
+        },
+        {
+          "n": 5,
+          "performance": 100,
+          "lcp_ms": 632,
+          "tbt_ms": 0,
+          "fcp_ms": 391,
+          "si_ms": 475,
+          "cpu_busy_pct": 4,
+          "others_cpu_pct": 4,
+          "valid": true
+        }
+      ]
+    },
+    {
+      "page": "bopal",
+      "form": "desktop",
+      "url": "/gujarat/ahmedabad/bopal",
+      "performance": 100,
+      "accessibility": 100,
+      "best_practices": 100,
+      "seo": 66,
+      "noindex_by_design": true,
+      "lcp_ms": 585,
+      "cls": 0,
+      "tbt_ms": 0,
+      "inp_ms": null,
+      "total_kb": 254,
+      "js_kb": 120,
+      "runs": 5,
+      "run_details": [
+        {
+          "n": 1,
+          "performance": 100,
+          "lcp_ms": 610,
+          "tbt_ms": 0,
+          "fcp_ms": 393,
+          "si_ms": 412,
+          "cpu_busy_pct": 16,
+          "others_cpu_pct": 19,
+          "valid": true
+        },
+        {
+          "n": 2,
+          "performance": 100,
+          "lcp_ms": 583,
+          "tbt_ms": 0,
+          "fcp_ms": 397,
+          "si_ms": 421,
+          "cpu_busy_pct": 13,
+          "others_cpu_pct": 18,
+          "valid": true
+        },
+        {
+          "n": 3,
+          "performance": 100,
+          "lcp_ms": 585,
+          "tbt_ms": 0,
+          "fcp_ms": 386,
+          "si_ms": 386,
+          "cpu_busy_pct": 15,
+          "others_cpu_pct": 20,
+          "valid": true
+        },
+        {
+          "n": 4,
+          "performance": 100,
+          "lcp_ms": 601,
+          "tbt_ms": 0,
+          "fcp_ms": 385,
+          "si_ms": 385,
+          "cpu_busy_pct": 9,
+          "others_cpu_pct": 5,
+          "valid": true
+        },
+        {
+          "n": 5,
+          "performance": 100,
+          "lcp_ms": 582,
+          "tbt_ms": 0,
+          "fcp_ms": 388,
+          "si_ms": 388,
+          "cpu_busy_pct": 5,
+          "others_cpu_pct": 5,
+          "valid": true
+        }
+      ]
+    },
+    {
+      "page": "project",
+      "form": "desktop",
+      "url": "/projects/37290",
+      "performance": 100,
+      "accessibility": 100,
+      "best_practices": 100,
+      "seo": 66,
+      "noindex_by_design": true,
+      "lcp_ms": 568,
+      "cls": 0,
+      "tbt_ms": 0,
+      "inp_ms": null,
+      "total_kb": 222,
+      "js_kb": 113,
+      "runs": 5,
+      "run_details": [
+        {
+          "n": 1,
+          "performance": 100,
+          "lcp_ms": 568,
+          "tbt_ms": 0,
+          "fcp_ms": 346,
+          "si_ms": 374,
+          "cpu_busy_pct": 5,
+          "others_cpu_pct": 4,
+          "valid": true
+        },
+        {
+          "n": 2,
+          "performance": 100,
+          "lcp_ms": 608,
+          "tbt_ms": 2,
+          "fcp_ms": 366,
+          "si_ms": 462,
+          "cpu_busy_pct": 10,
+          "others_cpu_pct": 19,
+          "valid": true
+        },
+        {
+          "n": 3,
+          "performance": 100,
+          "lcp_ms": 574,
+          "tbt_ms": 0,
+          "fcp_ms": 346,
+          "si_ms": 346,
+          "cpu_busy_pct": 16,
+          "others_cpu_pct": 21,
+          "valid": true
+        },
+        {
+          "n": 4,
+          "performance": 100,
+          "lcp_ms": 542,
+          "tbt_ms": 0,
+          "fcp_ms": 343,
+          "si_ms": 343,
+          "cpu_busy_pct": 14,
+          "others_cpu_pct": 19,
+          "valid": true
+        },
+        {
+          "n": 5,
+          "performance": 100,
+          "lcp_ms": 560,
+          "tbt_ms": 0,
+          "fcp_ms": 339,
+          "si_ms": 339,
+          "cpu_busy_pct": 14,
+          "others_cpu_pct": 20,
+          "valid": true
+        }
+      ]
+    }
+  ],
+  "diagnostics": []
+}

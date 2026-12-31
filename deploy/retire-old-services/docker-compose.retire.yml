@@ -1,0 +1,10 @@
+# PREPARED, NOT APPLIED (console single sign-in, step 5). Used as an override only after the Caddyfile snippet is live and verified:
+#   docker compose -f platform/docker-compose.yml -f deploy/retire-old-services/docker-compose.retire.yml up -d --remove-orphans
+# `profiles` keeps admin and portal defined (image, env, volumes) but not started, so rollback is `up -d admin portal` plus the old Caddyfile.
+# The edge service lists `admin` under depends_on in platform/docker-compose.yml: remove that one line in the same commit, or compose refuses
+# to start the edge without it. That edit is NOT made here (it would break today's stack).
+services:
+  admin:
+    profiles: [retired]
+  portal:
+    profiles: [retired]

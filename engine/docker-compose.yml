@@ -1,0 +1,45 @@
+services:
+  atlas-pg:
+    image: postgres:16
+    container_name: atlas-pg
+    restart: unless-stopped
+    environment:
+      POSTGRES_USER: atlas
+      POSTGRES_PASSWORD: ${ATLAS_PG_PASSWORD:?set ATLAS_PG_PASSWORD in engine/.env}
+      POSTGRES_DB: atlas
+    ports:
+      - "127.0.0.1:5433:5432"
+    volumes:
+      - atlas_pgdata:/var/lib/postgresql/data
+    healthcheck:
+      test: ["CMD-SHELL", "pg_isready -U atlas -d atlas"]
+      interval: 5s
+      timeout: 3s
+      retries: 20
+  vpn:
+    # US-exit proxy for every non-government source. Pinned digest: :latest broke the tunnel before.
+    image: qmcgaw/gluetun@sha256:2733bb22b27e3efa7a9f2cef9057ec12791b8b225793fcd3dbfd0508404dfc25
+    container_name: atlas-vpn
+    profiles: ["vpn"]
+    restart: unless-stopped
+    cap_add: [NET_ADMIN]
+    devices: ["/dev/net/tun:/dev/net/tun"]
+    environment:
+      VPN_SERVICE_PROVIDER: privado
+      VPN_TYPE: openvpn
+      OPENVPN_USER: ${OPENVPN_USER:-}
+      OPENVPN_PASSWORD: ${OPENVPN_PASSWORD:-}
+      SERVER_COUNTRIES: ${VPN_SERVER_COUNTRIES:-USA}  # must be "USA", not "United States"
+      HTTPPROXY: "on"
+      HTTPPROXY_LISTENING_ADDRESS: ":8888"
+      TZ: UTC
+    ports:
+      - "127.0.0.1:8888:8888"  # loopback only: the engine runs on the host, nothing else may reach the proxy
+    healthcheck:
+      test: ["CMD-SHELL", "wget -qO- --timeout=10 -e use_proxy=yes -e https_proxy=http://127.0.0.1:8888 https://ipinfo.io/country | grep -qi '^US'"]
+      interval: 60s
+      timeout: 15s
+      retries: 3
+      start_period: 60s
+volumes:
+  atlas_pgdata:

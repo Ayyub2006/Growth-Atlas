@@ -1,0 +1,7 @@
+id: jantri_catalogue
+title: Jantri village catalogue (the district / taluka / village tree the rates hang from)
+match: {table: '^jantri_catalogue', require: [node_id, level, parent_id, name]}
+key: []
+mode: replace
+link: {by: none}
+publish: {view: jantri_catalogue, grain: node, geo: [], caveats: "A fetch catalogue, not a rate list. Context only."}

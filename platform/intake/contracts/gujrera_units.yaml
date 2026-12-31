@@ -1,0 +1,7 @@
+id: gujrera_units
+title: GujRERA unit inventory lines
+match: {table: '^gujrera_units', require: [prj_reg_id, unit_class, units_total]}
+key: []
+mode: replace
+link: {by: none}
+publish: {view: gujrera_unit_line, grain: unit_line, geo: [], caveats: "Units as declared by developers: not a count of homes sold or finished."}

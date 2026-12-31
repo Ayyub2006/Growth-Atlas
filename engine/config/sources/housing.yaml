@@ -1,0 +1,27 @@
+id: housing
+tier: B
+consent: approved
+network: direct  # US exit blocked; Nash approved the Indian IP for this site (decision file)
+render: browser
+decision_file: docs/access_decisions/housing-2026-11-26.md
+ignore_robots: true
+hosts: [housing.com]
+rate_seconds: 6
+daily_budget: 30  # raised 2026-12-04 (Nash: 5 priority cities added; was 5)
+max_depth: 3
+contacts: drop
+adapter: html_listing
+seeds:
+  - "https://housing.com/in/buy/ahmedabad/"
+  # priority cities, Nash 2026-12-04
+  - "https://housing.com/in/buy/chandigarh/"
+  - "https://housing.com/in/buy/jaipur/"
+  - "https://housing.com/in/buy/lucknow/"
+  - "https://housing.com/in/buy/bhopal/"
+  - "https://housing.com/in/buy/indore/"
+options:
+  item: "article"
+  fields:
+    title: "h2"
+    link: "a@href"
+measure_type: asking_price

@@ -1,0 +1,69 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex,nofollow">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns=%27http://www.w3.org/2000/svg%27 viewBox=%270 0 32 32%27%3E%3Crect width=%2732%27 height=%2732%27 rx=%277%27 fill=%27%230d5c57%27/%3E%3C/svg%3E">
+{% if csrf_token %}<meta name="csrf-token" content="{{ csrf_token }}">{% endif %}
+<title>{% block title %}Admin{% endblock %} - Realty Atlas</title>
+<style>
+/* Realty Atlas tokens (web/DESIGN.md). System serif stands in for Source Serif 4: the admin CSP allows no third-party fonts. */
+:root{--bg:#f2f5f4;--surface:#fff;--surface2:#e7ecea;--fg:#16201e;--muted:#46524f;--line:#cfd6d3;--line2:#dfe5e2;--accent:#0d5c57;--accent-ink:#fff;--accent-soft:#dcebe8;--err:#8a3b2f;--focus:#0b4fbf;--r-sm:4px;--r-md:8px;--r-lg:12px;--serif:"Source Serif 4",Georgia,serif;--sans:"IBM Plex Sans",system-ui,-apple-system,"Segoe UI",sans-serif;color-scheme:light}
+@media (prefers-color-scheme:dark){:root{--bg:#0e1514;--surface:#162120;--surface2:#1d2c2a;--fg:#e7eeec;--muted:#a9b8b4;--line:#2c3b39;--line2:#233130;--accent:#5cc1b4;--accent-ink:#06201d;--accent-soft:#1d3a37;--err:#f0a090;--focus:#8bb8ff;color-scheme:dark}}
+*{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--fg);font:16px/1.55 var(--sans);font-variant-numeric:tabular-nums}
+h1,h2,h3{font-family:var(--serif);font-weight:600;line-height:1.2}
+h1{font-size:1.6rem;margin:1rem 0 .5rem}h2{font-size:1.25rem}
+a{color:var(--accent)}
+:focus-visible{outline:3px solid var(--focus);outline-offset:2px;border-radius:var(--r-sm)}
+.bar{background:var(--surface);border-bottom:1px solid var(--line)}
+.bar .in{max-width:64rem;margin:0 auto;padding:.5rem 16px;display:flex;flex-wrap:wrap;align-items:center;gap:.25rem 1.25rem}
+.brand{display:inline-flex;align-items:center;gap:.5rem;font:600 1.1rem var(--serif);color:var(--fg);text-decoration:none;min-height:48px}
+.brand b{color:var(--accent);font-weight:600}
+.tagpill{font-size:.75rem;border:1px solid var(--line);border-radius:var(--r-sm);padding:2px 6px;color:var(--muted)}
+main{max-width:64rem;margin:0 auto;padding:1rem 16px 3rem}
+nav.admin{display:flex;flex-wrap:wrap;gap:.25rem;margin:0 0 1rem}
+nav.admin a{padding:.5rem .75rem;min-height:48px;display:inline-flex;align-items:center;border-radius:var(--r-md);text-decoration:none;color:var(--muted);font-size:.9375rem}
+nav.admin a:hover{background:var(--surface2);color:var(--fg)}
+table{border-collapse:collapse;width:100%;font-size:.9375rem}th,td{border-bottom:1px solid var(--line2);padding:.5rem;text-align:left;vertical-align:top}
+th{background:var(--surface2);font-weight:600}
+.err{color:var(--err)}.muted{color:var(--muted)}
+input,button,select,textarea{font:inherit;color:inherit;padding:.5rem .75rem;margin:.2rem 0;min-height:48px;border:1px solid var(--line);border-radius:var(--r-md);background:var(--surface)}
+input[type=checkbox]{min-height:0;width:1.25rem;height:1.25rem}
+button{background:var(--accent);color:var(--accent-ink);border-color:var(--accent);font-weight:600;cursor:pointer}
+button:hover{filter:brightness(1.1)}
+label{display:block;margin-top:.5rem;color:var(--muted);font-size:.9375rem}
+code{background:var(--surface2);padding:1px 4px;border-radius:var(--r-sm)}
+td.miss{background:var(--surface2);color:var(--err);font-weight:600;box-shadow:inset 3px 0 0 var(--err)}
+.spark{color:var(--accent);vertical-align:middle}
+.tablewrap{overflow-x:auto}
+div[role=alert]{border:1px solid var(--err);border-radius:var(--r-md);padding:.75rem 1rem;background:var(--surface);margin:.5rem 0}
+@media (prefers-reduced-motion:reduce){*{transition:none!important;animation:none!important}}
+</style>
+</head>
+<body>
+<header class="bar"><div class="in">
+  <a class="brand" href="/admin/" aria-label="Realty Atlas admin, home"><svg width="26" height="26" viewBox="0 0 32 32" aria-hidden="true"><rect width="32" height="32" rx="7" fill="#0d5c57"/><path d="M7 24 16 7l9 17" fill="none" stroke="#f5f3ee" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/><path d="M10.5 19.5c3.2-2.2 7.8-2.2 11 0" fill="none" stroke="#f5f3ee" stroke-width="2" stroke-linecap="round"/><circle cx="16" cy="7" r="2.2" fill="#f5f3ee"/></svg><span>Realty <b>Atlas</b></span></a>
+  <span class="tagpill">Admin</span>
+</div></header>
+<main>
+{% if admin %}
+<nav class="admin" aria-label="Admin">
+  <a href="/admin/">Home</a><a href="/admin/imports/new">Import</a><a href="/admin/ledger">Ledger</a>
+  <a href="/admin/review">Locality review</a><a href="/admin/sources">Sources</a>
+  <a href="/admin/expansion">Expansion</a><a href="/admin/coverage">Coverage</a><a href="/admin/performance">Performance</a><a href="/admin/pilot/">Pilot ads</a>
+</nav>
+{% if refresh and refresh.status == 'failed' %}
+<div class="err" role="alert"><strong>Public refresh FAILED at {{ refresh.finished_at|ist }}: {{ refresh.reason }}; affected prices hidden.</strong>
+  <form method="post" action="/admin/refresh" style="display:inline">
+    <input type="hidden" name="csrf_token" value="{{ csrf_token }}"><button type="submit">Retry refresh</button>
+  </form></div>
+{% elif refresh %}
+<p class="muted" role="status">Public pages refresh: {% if refresh.status == 'done' %}done at {{ refresh.finished_at|ist }}{% else %}pending since {{ refresh.requested_at|ist }}{% endif %}</p>
+{% endif %}
+{% endif %}
+{% block body %}{% endblock %}
+</main>
+</body>
+</html>

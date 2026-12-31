@@ -1,0 +1,14 @@
+id: makaan
+tier: B
+consent: pending_consent
+hosts: [www.makaan.com]
+adapter: html_listing
+seeds:
+  - "https://www.makaan.com/"
+  - "https://www.makaan.com/ahmedabad-residential-property/buy-property-in-ahmedabad-city"
+options:
+  item: "article"
+  fields:
+    title: "h2"
+    link: "a@href"
+measure_type: asking_price

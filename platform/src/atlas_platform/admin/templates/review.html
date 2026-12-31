@@ -1,0 +1,31 @@
+{% extends "base.html" %}
+{% block title %}Locality review{% endblock %}
+{% block body %}
+<h1>Locality review queue</h1>
+<p class="muted">{{ total }} unmatched names. Showing up to 200. Assign adds an alias for the locality and attaches matching listings; reject keeps the name out of the queue.</p>
+{% if attached is not none %}<p role="status">Attached {{ attached }} listing(s) to their locality.</p>{% endif %}
+<form method="get"><input name="q" value="{{ q }}" placeholder="Filter names" aria-label="Filter names"><button>Filter</button></form>
+<table>
+  <tr><th>Name seen</th><th>City</th><th>Source</th><th>First seen</th><th>Resolve</th></tr>
+  {% for raw, city_id, city, source, first in rows %}
+  <tr>
+    <td>{{ raw }}</td><td>{{ city or '' }}</td><td>{{ source or '' }}</td><td>{{ first }}</td>
+    <td>
+      <form method="post" action="/admin/review/resolve">
+        <input type="hidden" name="csrf_token" value="{{ csrf_token }}">
+        <input type="hidden" name="raw_name" value="{{ raw }}">
+        <input type="hidden" name="city_area_id" value="{{ city_id or '' }}">
+        <input name="locality_name" list="loc-{{ city_id }}" placeholder="Locality" aria-label="Locality">
+        <input name="alias" value="{{ raw }}" aria-label="Alias to add" maxlength="80">
+        <button name="action" value="assign">Assign</button>
+        <button name="action" value="reject">Reject</button>
+      </form>
+    </td>
+  </tr>
+  {% endfor %}
+</table>
+{% set seen = [] %}
+{% for city_id in rows|map(attribute=1)|unique %}
+<datalist id="loc-{{ city_id }}">{% for parent, name in names %}{% if parent == city_id %}<option value="{{ name }}">{% endif %}{% endfor %}</datalist>
+{% endfor %}
+{% endblock %}

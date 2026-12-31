@@ -1,0 +1,28 @@
+{% extends "base.html" %}
+{% set nav = 'funnel' %}
+{% block title %}Funnel{% endblock %}
+{% block body %}
+<h1>Funnel</h1>
+<p class="lede">Every stage is its own count, from {{ frm.strftime('%d %b %Y') }} to {{ to.strftime('%d %b %Y') }} (IST days).</p>
+<form method="get" action="/advertiser/funnel">
+  <label for="from">From</label><input id="from" name="from" type="date" value="{{ frm.isoformat() }}">
+  <label for="to">To</label><input id="to" name="to" type="date" value="{{ to.isoformat() }}">
+  <p><button type="submit">Show</button></p>
+</form>
+{% if rows %}
+<div class="tablewrap" tabindex="0" role="region" aria-label="Scrollable table"><table class="funnel">
+  <thead><tr><th scope="col">Creative and page</th><th scope="col" class="num">Eligible</th><th scope="col" class="num">Served</th><th scope="col" class="num">Measurable</th><th scope="col" class="num">Viewable</th><th scope="col" class="num">Opens</th><th scope="col" class="num">Form starts</th><th scope="col" class="num">Verified leads</th><th scope="col">Estimate</th></tr></thead>
+  <tbody>
+  {% for r in rows %}
+  <tr><td><strong>{{ r.headline }}</strong><br><span class="muted">{{ r.page_path }} &middot; {{ r.slot }}</span></td>
+    <td class="num">{{ r.eligible }}</td><td class="num">{{ r.served }}</td><td class="num">{{ r.measurable }}</td>
+    <td class="num">{{ r.viewable }}{% if r.ctr %}<br><span class="muted">{{ r.ctr }} open rate</span>{% endif %}</td>
+    <td class="num">{{ r.opens }}</td><td class="num">{{ r.form_starts }}</td><td class="num">{{ r.verified_leads }}</td>
+    <td>{% if r.forecast_per_day is none %}<span class="note">New page: estimate unavailable</span>{% else %}{{ r.forecast_per_day }} viewable impressions per day (last 28 days, this page){% endif %}</td></tr>
+  {% endfor %}
+  </tbody></table></div>
+<p class="muted">Viewable means at least half the tile on screen for one second, reported by the visitor's browser. Leads are counted only after the visitor verifies their phone.</p>
+{% else %}
+<div class="empty"><p><strong>No placements in this period</strong></p><p>Counts appear here once a creative is scheduled on a page.</p></div>
+{% endif %}
+{% endblock %}

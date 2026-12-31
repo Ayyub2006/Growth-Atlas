@@ -1,0 +1,35 @@
+{% extends "base.html" %}
+{% block title %}Performance{% endblock %}
+{% block body %}
+<h1>Page load and scores</h1>
+{% if not latest %}
+<p class="muted">No measurement yet. Run <code>npm run perf</code> in <code>web/</code>.</p>
+{% else %}
+{% if state == 'incomplete' %}
+<div class="err" role="alert"><strong>Incomplete run: {{ latest.found if latest.found is defined else '?' }} of {{ latest.expected if latest.expected is defined else 30 }} reports.</strong>
+  {% for i in latest.invalid or [] %}<br>Invalid report: {{ i.file }} ({{ i.reason }}).{% endfor %}{% if latest.missing %}<br>Missing or invalid: {{ latest.missing|join(', ') }}.{% endif %} Scores below are measured values only; no pass is claimed.</div>
+{% elif state == 'fail' %}
+<div class="err" role="alert"><strong>Gate: fail.</strong><ul>{% for x in latest.reasons %}<li>{{ x }}</li>{% endfor %}</ul></div>
+{% else %}<p role="status"><strong>Gate: pass</strong> (all {{ latest.expected }} reports, every median at or above its threshold).</p>
+{% endif %}
+<p class="muted">Lighthouse run {{ latest.run_at }}, commit <code>{{ latest.git_sha }}</code>. Gates: performance 95 mobile and 98 desktop; accessibility, best practices and SEO 100. A red cell misses its gate. SEO on a page that is noindex by design is expected, not a failure.</p>
+<div class="tablewrap">
+<table>
+  <thead><tr><th>Page</th><th>Preset</th><th>Perf</th><th>A11y</th><th>Best practices</th><th>SEO</th><th>LCP ms</th><th>CLS</th><th>TBT ms</th><th>INP ms</th><th>Transfer KB</th><th>JS KB</th><th>Last runs (perf)</th></tr></thead>
+  <tbody>
+  {% for r in rows %}
+  <tr>
+    <th scope="row">{{ r.page }}</th><td>{{ r.form }}</td>
+    <td class="{{ 'miss' if r.gates.performance == 'miss' }}" data-gate="{{ r.gates.performance }}">{{ r.performance }}</td>
+    <td class="{{ 'miss' if r.gates.accessibility == 'miss' }}" data-gate="{{ r.gates.accessibility }}">{{ r.accessibility }}</td>
+    <td class="{{ 'miss' if r.gates.best_practices == 'miss' }}" data-gate="{{ r.gates.best_practices }}">{{ r.best_practices }}</td>
+    <td class="{{ 'miss' if r.gates.seo == 'miss' }}" data-gate="{{ r.gates.seo }}">{{ r.seo }}{% if r.gates.seo == 'expected' %} <span class="muted">(noindex by design)</span>{% endif %}</td>
+    <td>{{ r.lcp_ms }}</td><td>{{ r.cls }}</td><td>{{ r.tbt_ms }}</td><td>{{ r.inp_ms if r.inp_ms is not none else 'n/a' }}</td><td>{{ r.total_kb }}</td><td>{{ r.js_kb }}</td>
+    <td>{% if r.spark %}<svg class="spark" viewBox="0 0 120 28" width="120" height="28" role="img" aria-label="Performance score, last {{ r.runs }} runs"><polyline points="{{ r.spark }}" fill="none" stroke="currentColor" stroke-width="2"/></svg>{% else %}<span class="muted">{{ r.runs }} run</span>{% endif %}</td>
+  </tr>
+  {% endfor %}
+  </tbody>
+</table>
+</div>
+{% endif %}
+{% endblock %}

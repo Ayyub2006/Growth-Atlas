@@ -1,0 +1,23 @@
+id: houssed
+tier: B
+consent: approved
+network: vpn  # VPN first; the Indian IP only if the VPN is blocked and the owner says so (decision file)
+decision_file: docs/access_decisions/houssed-2026-11-26.md
+hosts: [houssed.com]
+rate_seconds: 5
+daily_budget: 1000
+max_depth: 400  # Ahmedabad alone is about 302 pages of ten projects
+contacts: drop
+adapter: houssed_cards
+seeds:
+  - "https://houssed.com/ahmedabad/sale/flats"
+  - "https://houssed.com/gandhinagar/sale/flats"
+  - "https://houssed.com/surat/sale/flats"
+  - "https://houssed.com/vadodara/sale/flats"
+  - "https://houssed.com/rajkot/sale/flats"
+options:
+  revisit_hours: 168
+  stop_when_no_new: true
+  url_allow:  # new-project sale pages of the five Gujarat cities only (decision file houssed-2026-11-26)
+    - '/(ahmedabad|gandhinagar|surat|vadodara|rajkot)/sale/flats(\?page=\d+)?$'
+measure_type: context  # developer-quoted project price ranges: never enter the asking-price blend

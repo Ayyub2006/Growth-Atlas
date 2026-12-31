@@ -1,0 +1,9040 @@
+# Written by scripts/build_places.py from stored data. Review; fix names and parents by editing curated.yaml.
+places:
+- id: gj/ahmedabad/100-feet-anand-nagar-road
+  name: 100 Feet Anand Nagar Road
+  kind: area
+  parent: gj/ahmedabad
+  aliases:
+  - 100 feet anand nagar road
+- id: gj/ahmedabad/100-feet-road
+  name: 100 Feet Road
+  kind: area
+  parent: gj/ahmedabad
+  aliases:
+  - alias: 100 feet road
+    scope: gj/ahmedabad
+- id: gj/anand/100-feet-road
+  name: 100 Feet Road
+  kind: area
+  parent: gj/anand
+  aliases:
+  - alias: 100 feet road
+    scope: gj/anand
+- id: gj/rajkot/150-feet-ring-road
+  name: 150 Feet Ring Road
+  kind: area
+  parent: gj/rajkot
+  aliases:
+  - 150 feet ring road
+- id: gj/anand/80-feet-road
+  name: 80 Feet Road
+  kind: area
+  parent: gj/anand
+  aliases:
+  - alias: 80 feet road
+    scope: gj/anand
+- id: gj/surendranagar/80-feet-road
+  name: 80 Feet Road
+  kind: area
+  parent: gj/surendranagar
+  aliases:
+  - alias: 80 feet road
+    scope: gj/surendranagar
+- id: gj/rajkot/aalap-avenue
+  name: Aalap Avenue
+  kind: area
+  parent: gj/rajkot
+  aliases:
+  - aalap avenue
+- id: gj/ahmedabad/aarohi-club-road
+  name: Aarohi Club Road
+  kind: area
+  parent: gj/ahmedabad
+  aliases:
+  - aarohi club road
+- id: gj/ahmedabad/abhishek-society
+  name: Abhishek Society
+  kind: area
+  parent: gj/ahmedabad
+  aliases:
+  - abhishek society
+- id: gj/surat/abhva
+  name: Abhva
+  kind: area
+  parent: gj/surat
+  aliases:
+  - abhva
+- id: gj/valsad/abrama
+  name: Abrama
+  kind: area
+  parent: gj/valsad
+  aliases:
+  - abrama
+- id: gj/valsad/abrama-dharampur-road
+  name: Abrama Dharampur Road
+  kind: area
+  parent: gj/valsad
+  aliases:
+  - abrama dharampur road
+- id: gj/valsad/abrama-village
+  name: Abrama Village
+  kind: area
+  parent: gj/valsad
+  aliases:
+  - abrama village
+- id: gj/ahmedabad/acher
+  name: Acher
+  kind: area
+  parent: gj/ahmedabad
+  aliases:
+  - acher
+- id: gj/surat/adajan
+  name: Adajan
+  kind: area
+  parent: gj/surat
+  aliases:
+  - adajan
+- id: gj/surat/adajan-gam
+  name: Adajan Gam
+  kind: area
+  parent: gj/surat
+  aliases:
+  - adajan gam
+- id: gj/surat/adajan-patiya
+  name: Adajan Patiya
+  kind: area
+  parent: gj/surat
+  aliases:
+  - adajan patiya
+- id: gj/vadodara/adarsh-nagar
+  name: Adarsh Nagar
+  kind: area
+  parent: gj/vadodara
+  aliases:
+  - adarsh nagar
+- id: gj/ahmedabad/addor-aspire-ii-panjara-pol
+  name: Addor Aspire II  Panjara Pol
+  kind: area
+  parent: gj/ahmedabad
+  aliases:
+  - addor aspire ii panjara pol
+- id: gj/gandhidham/adipur
+  name: Adipur
+  kind: area
+  parent: gj/gandhidham
+  aliases:
+  - adipur
+- id: gj/ahmedabad/adroda
+  name: Adroda
+  kind: area
+  parent: gj/ahmedabad
+  aliases:
+  - adroda
+- id: gj/ahmedabad/aec-char-rasta
+  name: AEC Char Rasta
+  kind: area
+  parent: gj/ahmedabad
+  aliases:
+  - aec char rasta
+- id: gj/rajkot/africa-colony
+  name: Africa Colony
+  kind: area
+  parent: gj/rajkot
+  aliases:
+  - africa colony
+- id: gj/ahmedabad/agol
+  name: Agol
+  kind: area
+  parent: gj/ahmedabad
+  aliases:
+  - alias: agol
+    scope: gj/ahmedabad
+- id: gj/mehsana/agol
+  name: Agol
+  kind: area
+  parent: gj/mehsana
+  aliases:
+  - alias: agol
+    scope: gj/mehsana
+- id: gj/ahmedabad/ahmedabad-cantonment
+  name: Ahmedabad Cantonment
+  kind: area
+  parent: gj/ahmedabad
+  aliases:
+  - ahmedabad cantonment
+- id: gj/rajkot/airport-main-road
+  name: Airport Main Road
+  kind: area
+  parent: gj/rajkot
+  aliases:
+  - airport main road
+- id: gj/bhuj/airport-ring-road
+  name: Airport Ring Road
+  kind: area
+  parent: gj/bhuj
+  aliases:
+  - airport ring road
+- id: gj/ahmedabad/airport-road
+  name: Airport Road
+  kind: area
+  parent: gj/ahmedabad
+  aliases:
+  - alias: airport road
+    scope: gj/ahmedabad
+- id: gj/bhuj/airport-road
+  name: Airport Road
+  kind: area
+  parent: gj/bhuj
+  aliases:
+  - alias: airport road
+    scope: gj/bhuj
+- id: gj/jamnagar/airport-road
+  name: Airport Road
+  kind: area
+  parent: gj/jamnagar
+  aliases:
+  - alias: airport road
+    scope: gj/jamnagar
+- id: gj/vadodara/ajod
+  name: Ajod
+  kind: area
+  parent: gj/vadodara
+  aliases:
+  - ajod
+- id: gj/vadodara/ajwa-road
+  name: Ajwa Road
+  kind: area
+  parent: gj/vadodara
+  aliases:
+  - ajwa road
+- id: gj/palanpur/akesan-road
+  name: Akesan Road
+  kind: area
+  parent: gj/palanpur
+  aliases:
+  - akesan road
+- id: gj/vadodara/akota
+  name: Akota
+  kind: area
+  parent: gj/vadodara
+  aliases:
+  - akota
+- id: gj/vadodara/akota-road
+  name: Akota Road
+  kind: area
+  parent: gj/vadodara
+  aliases:
+  - akota road
+- id: gj/ahmedabad/akru
+  name: Akru
+  kind: area
+  parent: gj/ahmedabad
+  aliases:
+  - akru
+- id: gj/anand/akshar-farm-road
+  name: Akshar Farm Road
+  kind: area
+  parent: gj/anand
+  aliases:
+  - akshar farm road
+- id: gj/nadiad/akshar-township
+  name: Akshar Township
+  kind: area
+  parent: gj/nadiad
+  aliases:
+  - akshar township
+- id: gj/bhavnagar/akwada
+  name: Akwada
+  kind: area
+  parent: gj/bhavnagar
+  aliases:
+  - akwada
+- id: gj/vadodara/alamgir
+  name: Alamgir
+  kind: area
+  parent: gj/vadodara
+  aliases:
+  - alamgir
+- id: gj/gandhinagar/alampur
+  name: Alampur
+  kind: area
+  parent: gj/gandhinagar
+  aliases:
+  - alampur
+- id: gj/vadodara/alkapuri
+  name: Alkapuri
+  kind: area
+  parent: gj/vadodara
+  aliases:
+  - alias: alkapuri
+    scope: gj/vadodara
+- id: gj/vapi/alkapuri
+  name: Alkapuri
+  kind: area
+  parent: gj/vapi
+  aliases:
+  - alias: alkapuri
+    scope: gj/vapi
+- id: gj/surat/althan
+  name: Althan
+  kind: area
+  parent: gj/surat
+  aliases:
+  - althan
+- id: gj/gandhinagar/aluva
+  name: Aluva
+  kind: area
+  parent: gj/gandhinagar
+  aliases:
+  - aluva
+- id: gj/vadodara/alva
+  name: Alva
+  kind: area
+  parent: gj/vadodara
+  aliases:
+  - alva
+- id: gj/gandhinagar/ambapur
+  name: Ambapur
+  kind: area
+  parent: gj/gandhinagar
+  aliases:
+  - ambapur
+  listed_under:
+  - gj/ahmedabad
+- id: gj/ahmedabad/ambawadi-bazar
+  name: Ambawadi Bazar
+  kind: area
+  parent: gj/ahmedabad
+  aliases:
+  - ambawadi bazar
+- id: gj/rajkot/ambedkar-nagar
+  name: Ambedkar Nagar
+  kind: area
+  parent: gj/rajkot
+  aliases:
+  - alias: ambedkar nagar
+    scope: gj/rajkot
+- id: gj/vadodara/ambedkar-nagar
+  name: Ambedkar Nagar
+  kind: area
+  parent: gj/vadodara
+  aliases:
+  - alias: ambedkar nagar
+    scope: gj/vadodara
+- id: gj/ahmedabad/ambica-nagar-odhav
+  name: Ambica Nagar Odhav
+  kind: area
+  parent: gj/ahmedabad
+  aliases:
+  - ambica nagar odhav
+- id: gj/ahmedabad/ambica-nagar-sabarmati
+  name: Ambica Nagar Sabarmati
+  kind: area
+  parent: gj/ahmedabad
+  aliases:
+  - ambica nagar sabarmati
+- id: gj/kalol/ambika-nagar
+  name: Ambika Nagar
+  kind: area
+  parent: gj/kalol
+  aliases:
+  - ambika nagar
+- id: gj/ahmedabad/ambika-nagar-thaltej
+  name: Ambika Nagar Thaltej
+  kind: area
+  parent: gj/ahmedabad
+  aliases:
+  - ambika nagar thaltej
+- id: gj/rajkot/ambika-park
+  name: Ambika Park
+  kind: area
+  parent: gj/rajkot
+  aliases:
+  - ambika park
+- id: gj/rajkot/ambika-township
+  name: Ambika Township
+  kind: area
+  parent: gj/rajkot
+  aliases:
+  - ambika township
+- id: gj/ahmedabad/ambli-bopal-road
+  name: Ambli Bopal Road
+  kind: area
+  parent: gj/ahmedabad
+  aliases:
+  - ambli bopal road
+- id: gj/ahmedabad/ambli-road
+  name: Ambli Road
+  kind: area
+  parent: gj/ahmedabad
+  aliases:
+  - ambli road
+- id: gj/rajkot/amin-marg
+  name: Amin Marg
+  kind: area
+  parent: gj/rajkot
+  aliases:
+  - amin marg
+- id: gj/vadodara/amit-nagar
+  name: Amit Nagar
+  kind: area
+  parent: gj/vadodara
+  aliases:
+  - amit nagar
+- id: gj/ahmedabad/amiyapur
+  name: Amiyapur
+  kind: area
+  parent: gj/ahmedabad
+  aliases:
+  - amiyapur
+  listed_under:
+  - gj/gandhinagar
+- id: gj/bharuch/amod
+  name: Amod
+  kind: area
+  parent: gj/bharuch
+  aliases:
+  - amod
+- id: gj/vadodara/amodar
+  name: Amodar
+  kind: area
+  parent: gj/vadodara
+  aliases:
+  - amodar
+- id: gj/vadodara/ampad
+  name: Ampad
+  kind: area
+  parent: gj/vadodara
+  aliases:
+  - ampad
+- id: gj/ahmedabad/amraiwadi
+  name: Amraiwadi
+  kind: area
+  parent: gj/ahmedabad
+  aliases:
+  - amraiwadi
+- id: gj/surat/amroli
+  name: Amroli
+  kind: area
+  parent: gj/surat
+  aliases:
+  - amroli
+- id: gj/anand/amul-dairy-road
+  name: Amul Dairy Road
+  kind: area
+  parent: gj/anand
+  aliases:
+  - amul dairy road
+- id: gj/ahmedabad/anadej
+  name: Anadej
+  kind: area
+  parent: gj/ahmedabad
+  aliases:
+  - anadej
+- id: gj/surendranagar/anand-bagh
+  name: Anand Bagh
+  kind: area
+  parent: gj/surendranagar
+  aliases:
+  - anand bagh
+- id: gj/surat/anand-mahal-road
+  name: Anand Mahal Road
+  kind: area
+  parent: gj/surat
+  aliases:
+  - anand mahal road
+- id: gj/ahmedabad/anand-nagar
+  name: Anand Nagar
+  kind: area
+  parent: gj/ahmedabad
+  aliases:
+  - alias: anand nagar
+    scope: gj/ahmedabad
+- id: gj/rajkot/anand-nagar
+  name: Anand Nagar
+  kind: area
+  parent: gj/rajkot
+  aliases:
+  - alias: anand nagar
+    scope: gj/rajkot
+- id: gj/vadodara/anand-nagar
+  name: Anand Nagar
+  kind: area
+  parent: gj/vadodara
+  aliases:
+  - alias: anand nagar
+    scope: gj/vadodara
+- id: gj/vapi/anand-nagar
+  name: Anand Nagar
+  kind: area
+  parent: gj/vapi
+  aliases:
+  - alias: anand nagar
+    scope: gj/vapi
+- id: gj/ahmedabad/anand-nagar-prahlad-nagar
+  name: Anand Nagar Prahlad Nagar
+  kind: area
+  parent: gj/ahmedabad
+  aliases:
+  - anand nagar prahlad nagar
+- id: gj/ahmedabad/anand-nagar-thaltej
+  name: Anand Nagar Thaltej
+  kind: area
+  parent: gj/ahmedabad
+  aliases:
+  - anand nagar thaltej
+- id: gj/anand/anand-sojitra-road
+  name: Anand Sojitra Road
+  kind: area
+  parent: gj/anand
+  aliases:
+  - anand sojitra road
+- id: gj/anand/anand-vaghasi-road
+  name: Anand Vaghasi Road
+  kind: area
+  parent: gj/anand
+  aliases:
+  - anand vaghasi road
+- id: gj/anand/anand-vidyanagar-road
+  name: Anand Vidyanagar Road
+  kind: area
+  parent: gj/anand
+  aliases:
+  - anand vidyanagar road
+- id: gj/vadodara/anandpura
+  name: Anandpura
+  kind: area
+  parent: gj/vadodara
+  aliases:
+  - anandpura
+- id: gj/vadodara/anandvan-society
+  name: Anandvan Society
+  kind: area
+  parent: gj/vadodara
+  aliases:
+  - anandvan society
+- id: gj/palanpur/angola-road
+  name: Angola Road
+  kind: area
+  parent: gj/palanpur
+  aliases:
+  - angola road
+- id: gj/ahmedabad/anjali-cross-roads
+  name: Anjali Cross Roads
+  kind: area
+  parent: gj/ahmedabad
+  aliases:
+  - anjali cross roads
+- id: gj/vadodara/ankhi
+  name: Ankhi
+  kind: area
+  parent: gj/vadodara
+  aliases:
+  - ankhi
+- id: gj/vadodara/ankhol
+  name: Ankhol
+  kind: area
+  parent: gj/vadodara
+  aliases:
+  - ankhol
+- id: gj/anand/anklav
+  name: Anklav
+  kind: area
+  parent: gj/anand
+  aliases:
+  - anklav
+- id: gj/bharuch/ankleshwar
+  name: Ankleshwar
+  kind: area
+  parent: gj/bharuch
+  aliases:
+  - ankleshwar
+- id: gj/bharuch/ankleshwar-gidc
+  name: Ankleshwar GIDC
+  kind: area
+  parent: gj/bharuch
+  aliases:
+  - ankleshwar gidc
+- id: gj/vadodara/ankodiya
+  name: Ankodiya
+  kind: area
+  parent: gj/vadodara
+  aliases:
+  - ankodiya
+- id: gj/rajkot/ankur-nagar
+  name: Ankur Nagar
+  kind: area
+  parent: gj/rajkot
+  aliases:
+  - ankur nagar
+- id: gj/ahmedabad/arbudanagar-mahadev-nagar-tekra
+  name: Arbudanagar Mahadev Nagar Tekra
+  kind: area
+  parent: gj/ahmedabad
+  aliases:
+  - arbudanagar mahadev nagar tekra
+- id: gj/rajkot/arya-nagar
+  name: Arya Nagar
+  kind: area
+  parent: gj/rajkot
+  aliases:
+  - arya nagar
+- id: gj/navsari/asha-nagar
+  name: Asha Nagar
+  kind: area
+  parent: gj/navsari
+  aliases:
+  - asha nagar
+- id: gj/ahmedabad/ashok-vatika
+  name: Ashok Vatika
+  kind: area
+  parent: gj/ahmedabad
+  aliases:
+  - ashok vatika
+- id: gj/ahmedabad/ashram-road-area
+  name: Ashram Road Area
+  kind: area
+  parent: gj/ahmedabad
+  aliases:
+  - ashram road area
+- id: gj/vadodara/ashwamegh-nagar
+  name: Ashwamegh Nagar
+  kind: area
+  parent: gj/vadodara
+  aliases:
+  - ashwamegh nagar
+- id: gj/ahmedabad/aslali
+  name: Aslali
+  kind: area
+  parent: gj/ahmedabad
+  aliases:
+  - aslali
+- id: gj/rajkot/astron-society
+  name: Astron Society
+  kind: area
+  parent: gj/rajkot
+  aliases:
+  - astron society
+- id: gj/surat/athawa-lines
+  name: Athawa Lines
+  kind: area
+  parent: gj/surat
+  aliases:
+  - athawa lines
+- id: gj/surat/athwa
+  name: Athwa
+  kind: area
+  parent: gj/surat
+  aliases:
+  - athwa
+- id: gj/surat/athwa-gate
+  name: Athwa Gate
+  kind: area
+  parent: gj/surat
+  aliases:
+  - athwa gate
+- id: gj/surat/athwalines
+  name: Athwalines
+  kind: area
+  parent: gj/surat
+  aliases:
+  - athwalines
+- id: gj/vadodara/atladara
+  name: Atladara
+  kind: area
+  parent: gj/vadodara
+  aliases:
+  - atladara
+- id: gj/vadodara/atladra
+  name: Atladra
+  kind: area
+  parent: gj/vadodara
+  aliases:
+  - atladra
+- id: gj/valsad/atul
+  name: Atul
+  kind: area
+  parent: gj/valsad
+  aliases:
+  - atul
+- id: gj/rajkot/ayodhya-chowk
+  name: Ayodhya Chowk
+  kind: area
+  parent: gj/rajkot
+  aliases:
+  - ayodhya chowk
+- id: gj/vadodara/ayodhya-township
+  name: Ayodhya Township
+  kind: area
+  parent: gj/vadodara
+  aliases:
+  - ayodhya township
+- id: gj/ahmedabad/ayojan-nagar
+  name: Ayojan Nagar
+  kind: area
+  parent: gj/ahmedabad
+  aliases:
+  - ayojan nagar
+- id: gj/vadodara/babajipura
+  name: Babajipura
+  kind: area
+  parent: gj/vadodara
+  aliases:
+  - babajipura
+- id: gj/surat/baben
+  name: Baben
+  kind: area
+  parent: gj/surat
+  aliases:
+  - baben
+- id: gj/ahmedabad/bagodara
+  name: Bagodara
+  kind: area
+  parent: gj/ahmedabad
+  aliases:
+  - bagodara
+- id: gj/vapi/bagwada
+  name: Bagwada
+  kind: area
+  parent: gj/vapi
+  aliases:
+  - bagwada
+- id: gj/vadodara/bahar-colony
+  name: Bahar Colony
+  kind: area
+  parent: gj/vadodara
+  aliases:
+  - bahar colony
+- id: gj/rajkot/bajaragvadi-gali
+  name: Bajaragvadi Gali
+  kind: area
+  parent: gj/rajkot
+  aliases:
+  - bajaragvadi gali
+- id: gj/rajkot/bajrang-wadi
+  name: Bajrang Wadi
+  kind: area
+  parent: gj/rajkot
+  aliases:
+  - bajrang wadi
+- id: gj/vadodara/bajwa
+  name: Bajwa
+  kind: area
+  parent: gj/vadodara
+  aliases:
+  - bajwa
+- id: gj/vadodara/bajwada
+  name: Bajwada
+  kind: area
+  parent: gj/vadodara
+  aliases:
+  - bajwada
+- id: gj/ahmedabad/bakeri-city
+  name: Bakeri City
+  kind: area
+  parent: gj/ahmedabad
+  aliases:
+  - bakeri city
+- id: gj/ahmedabad/bakrol
+  name: Bakrol
+  kind: area
+  parent: gj/ahmedabad
+  aliases:
+  - alias: bakrol
+    scope: gj/ahmedabad
+- id: gj/anand/bakrol
+  name: Bakrol
+  kind: area
+  parent: gj/anand
+  aliases:
+  - alias: bakrol
+    scope: gj/anand
+- id: gj/vadodara/bakrol
+  name: Bakrol
+  kind: area
+  parent: gj/vadodara
+  aliases:
+  - alias: bakrol
+    scope: gj/vadodara
+- id: gj/ahmedabad/bakrol-badrabad
+  name: Bakrol Badrabad
+  kind: area
+  parent: gj/ahmedabad
+  aliases:
+  - bakrol badrabad
+- id: gj/anand/bakrol-lambhvel-road
+  name: Bakrol Lambhvel Road
+  kind: area
+  parent: gj/anand
+  aliases:
+  - bakrol lambhvel road
+- id: gj/anand/bakrol-road-vallabh-vidyanagar
+  name: Bakrol Road Vallabh Vidyanagar
+  kind: area
+  parent: gj/anand
+  aliases:
+  - bakrol road vallabh vidyanagar
+- id: gj/anand/bakrol-vadtal-road
+  name: Bakrol Vadtal Road
+  kind: area
+  parent: gj/anand
+  aliases:
+  - bakrol vadtal road
+- id: gj/surat/baleshwar
+  name: Baleshwar
+  kind: area
+  parent: gj/surat
+  aliases:
+  - baleshwar
+- id: gj/vapi/balitha
+  name: Balitha
+  kind: area
+  parent: gj/vapi
+  aliases:
+  - balitha
+- id: gj/surat/bamroli
+  name: Bamroli
+  kind: area
+  parent: gj/surat
+  aliases:
+  - bamroli
+- id: gj/godhra/bamroli-road
+  name: Bamroli Road
+  kind: area
+  parent: gj/godhra
+  aliases:
+  - bamroli road
+- id: gj/godhra/bamroli-road-area
+  name: Bamroli Road Area
+  kind: area
+  parent: gj/godhra
+  aliases:
+  - bamroli road area
+- id: gj/palanpur/banas-dairy-road
+  name: Banas Dairy Road
+  kind: area
+  parent: gj/palanpur
+  aliases:
+  - banas dairy road
+- id: gj/vadodara/bapod
+  name: Bapod
+  kind: area
+  parent: gj/vadodara
+  aliases:
+  - bapod
+- id: gj/vadodara/baranpura
+  name: Baranpura
+  kind: area
+  parent: gj/vadodara
+  aliases:
+  - baranpura
+- id: gj/surat/barbodhan
+  name: Barbodhan
+  kind: area
+  parent: gj/surat
+  aliases:
+  - barbodhan
+- id: gj/surat/bardoli
+  name: Bardoli
+  kind: area
+  parent: gj/surat
+  aliases:
+  - bardoli
+- id: gj/ahmedabad/bareja
+  name: Bareja
+  kind: area
+  parent: gj/ahmedabad
+  aliases:
+  - bareja
+- id: gj/ahmedabad/barejadi
+  name: Barejadi
+  kind: area
+  parent: gj/ahmedabad
+  aliases:
+  - barejadi
+- id: gj/ahmedabad/bavlu
+  name: Bavlu
+  kind: area
+  parent: gj/ahmedabad
+  aliases:
+  - bavlu
+- id: gj/mehsana/becharaji
+  name: Becharaji
+  kind: area
+  parent: gj/mehsana
+  aliases:
+  - becharaji
+- id: gj/surat/begampura
+  name: Begampura
+  kind: area
+  parent: gj/surat
+  aliases:
+  - begampura
+- id: gj/ahmedabad/behrampura
+  name: Behrampura
+  kind: area
+  parent: gj/ahmedabad
+  aliases:
+  - behrampura
+- id: gj/ahmedabad/bhadaj
+  name: Bhadaj
+  kind: area
+  parent: gj/ahmedabad
+  aliases:
+  - bhadaj
+- id: gj/valsad/bhadeli
+  name: Bhadeli
+  kind: area
+  parent: gj/valsad
+  aliases:
+  - bhadeli
+- id: gj/porbandar/bhadrakali-road
+  name: Bhadrakali Road
+  kind: area
+  parent: gj/porbandar
+  aliases:
+  - bhadrakali road
+- id: gj/vadodara/bhadran-nagar
+  name: Bhadran Nagar
+  kind: area
+  parent: gj/vadodara
+  aliases:
+  - bhadran nagar
+- id: gj/ahmedabad/bhadwatnagar
+  name: Bhadwatnagar
+  kind: area
+  parent: gj/ahmedabad
+  aliases:
+  - bhadwatnagar
+- id: gj/valsad/bhagadawada
+  name: Bhagadawada
+  kind: area
+  parent: gj/valsad
+  aliases:
+  - bhagadawada
+- id: gj/surat/bhagal
+  name: Bhagal
+  kind: area
+  parent: gj/surat
+  aliases:
+  - bhagal
+- id: gj/valsad/bhagdawada
+  name: Bhagdawada
+  kind: area
+  parent: gj/valsad
+  aliases:
+  - bhagdawada
+- id: gj/rajkot/bhagwatipara
+  name: Bhagwatipara
+  kind: area
+  parent: gj/rajkot
+  aliases:
+  - bhagwatipara
+- id: gj/gandhinagar/bhaijipura
+  name: Bhaijipura
+  kind: area
+  parent: gj/gandhinagar
+  aliases:
+  - bhaijipura
+- id: gj/anand/bhaikaka-crossing
+  name: Bhaikaka Crossing
+  kind: area
+  parent: gj/anand
+  aliases:
+  - bhaikaka crossing
+- id: gj/ahmedabad/bhaikakanagar
+  name: Bhaikakanagar
+  kind: area
+  parent: gj/ahmedabad
+  aliases:
+  - bhaikakanagar
+- id: gj/ahmedabad/bhairavnath
+  name: Bhairavnath
+  kind: area
+  parent: gj/ahmedabad
+  aliases:
+  - bhairavnath
+- id: gj/ahmedabad/bhairavnath-road
+  name: Bhairavnath Road
+  kind: area
+  parent: gj/ahmedabad
+  aliases:
+  - bhairavnath road
+- id: gj/rajkot/bhakti-nagar
+  name: Bhakti Nagar
+  kind: area
+  parent: gj/rajkot
+  aliases:
+  - bhakti nagar
+- id: gj/vadodara/bhakti-nagar-makarpura
+  name: Bhakti Nagar-Makarpura
+  kind: area
+  parent: gj/vadodara
+  aliases:
+  - bhakti nagar makarpura
+- id: gj/rajkot/bhakti-nagar-society
+  name: Bhakti Nagar Society
+  kind: area
+  parent: gj/rajkot
+  aliases:
+  - bhakti nagar society
+- id: gj/vadodara/bhaniyara
+  name: Bhaniyara
+  kind: area
+  parent: gj/vadodara
+  aliases:
+  - bhaniyara
+- id: gj/bhuj/bhanusali-nagar
+  name: Bhanusali Nagar
+  kind: area
+  parent: gj/bhuj
+  aliases:
+  - bhanusali nagar
+- id: gj/rajkot/bharat-nagar
+  name: Bharat Nagar
+  kind: area
+  parent: gj/rajkot
+  aliases:
+  - bharat nagar
+- id: gj/bhavnagar/bharatnagar
+  name: Bharatnagar
+  kind: area
+  parent: gj/bhavnagar
+  aliases:
+  - alias: bharatnagar
+    scope: gj/bhavnagar
+- id: gj/gandhidham/bharatnagar
+  name: Bharatnagar
+  kind: area
+  parent: gj/gandhidham
+  aliases:
+  - alias: bharatnagar
+    scope: gj/gandhidham
+- id: gj/surat/bharthana
+  name: Bharthana
+  kind: area
+  parent: gj/surat
+  aliases:
+  - bharthana
+- id: gj/surat/bhatar
+  name: Bhatar
+  kind: area
+  parent: gj/surat
+  aliases:
+  - bhatar
+- id: gj/surat/bhatar-road
+  name: Bhatar Road
+  kind: area
+  parent: gj/surat
+  aliases:
+  - bhatar road
+- id: gj/surat/bhatha
+  name: Bhatha
+  kind: area
+  parent: gj/surat
+  aliases:
+  - bhatha
+- id: gj/surat/bhatpore
+  name: Bhatpore
+  kind: area
+  parent: gj/surat
+  aliases:
+  - bhatpore
+- id: gj/ahmedabad/bhatta
+  name: Bhatta
+  kind: area
+  parent: gj/ahmedabad
+  aliases:
+  - bhatta
+- id: gj/bhavnagar/bhavnagar-sidsar-road
+  name: Bhavnagar Sidsar Road
+  kind: area
+  parent: gj/bhavnagar
+  aliases:
+  - bhavnagar sidsar road
+- id: gj/ahmedabad/bhavya-park
+  name: Bhavya Park
+  kind: area
+  parent: gj/ahmedabad
+  aliases:
+  - bhavya park
+- id: gj/rajkot/bhawani-nagar
+  name: Bhawani Nagar
+  kind: area
+  parent: gj/rajkot
+  aliases:
+  - bhawani nagar
+- id: gj/vadodara/bhayli
+  name: Bhayli
+  kind: area
+  parent: gj/vadodara
+  aliases:
+  - bhayli
+- id: gj/vadodara/bhayli-road
+  name: Bhayli Road
+  kind: area
+  parent: gj/vadodara
+  aliases:
+  - bhayli road
+- id: gj/vadodara/bhayli-road-sardar-chok
+  name: Bhayli Road Sardar Chok
+  kind: area
+  parent: gj/vadodara
+  aliases:
+  - bhayli road sardar chok
+- id: gj/surat/bhesan
+  name: Bhesan
+  kind: area
+  parent: gj/surat
+  aliases:
+  - bhesan
+- id: gj/surat/bhesan-gam
+  name: Bhesan Gam
+  kind: area
+  parent: gj/surat
+  aliases:
+  - bhesan gam
+- id: gj/surat/bhesan-road
+  name: Bhesan Road
+  kind: area
+  parent: gj/surat
+  aliases:
+  - bhesan road
+- id: gj/surat/bhestan
+  name: Bhestan
+  kind: area
+  parent: gj/surat
+  aliases:
+  - bhestan
+- id: gj/surat/bhimrad
+  name: Bhimrad
+  kind: area
+  parent: gj/surat
+  aliases:
+  - bhimrad
+- id: gj/bharuch/bholav
+  name: Bholav
+  kind: area
+  parent: gj/bharuch
+  aliases:
+  - bholav
+- id: gj/rajkot/bhomeshwar-wadi
+  name: Bhomeshwar Wadi
+  kind: area
+  parent: gj/rajkot
+  aliases:
+  - bhomeshwar wadi
+- id: gj/ahmedabad/bhudarpura
+  name: Bhudarpura
+  kind: area
+  parent: gj/ahmedabad
+  aliases:
+  - bhudarpura
+- id: gj/navsari/bhula-faliya
+  name: Bhula Faliya
+  kind: area
+  parent: gj/navsari
+  aliases:
+  - bhula faliya
+- id: gj/godhra/bhurava
+  name: Bhurava
+  kind: area
+  parent: gj/godhra
+  aliases:
+  - bhurava
+- id: gj/ahmedabad/bhuyang-dev
+  name: Bhuyang Dev
+  kind: area
+  parent: gj/ahmedabad
+  aliases:
+  - bhuyang dev
+- id: gj/ahmedabad/bhuyangdev-cross-road
+  name: Bhuyangdev Cross Road
+  kind: area
+  parent: gj/ahmedabad
+  aliases:
+  - bhuyangdev cross road
+- id: gj/ahmedabad/bilasiya
+  name: Bilasiya
+  kind: area
+  parent: gj/ahmedabad
+  aliases:
+  - bilasiya
+- id: gj/navsari/bilimora
+  name: Bilimora
+  kind: area
+  parent: gj/navsari
+  aliases:
+  - bilimora
+- id: gj/vadodara/bill
+  name: Bill
+  kind: area
+  parent: gj/vadodara
+  aliases:
+  - bill
+- id: gj/vadodara/bodeli
+  name: Bodeli
+  kind: area
+  parent: gj/vadodara
+  aliases:
+  - bodeli
+- id: gj/porbandar/bokhira
+  name: Bokhira
+  kind: area
+  parent: gj/porbandar
+  aliases:
+  - bokhira
+- id: gj/surat/bonand
+  name: Bonand
+  kind: area
+  parent: gj/surat
+  aliases:
+  - bonand
+- id: gj/ahmedabad/bopal-gam
+  name: Bopal Gam
+  kind: area
+  parent: gj/ahmedabad
+  aliases:
+  - bopal gam
+- id: gj/ahmedabad/bopal-ghuma-road
+  name: Bopal Ghuma Road
+  kind: area
+  parent: gj/ahmedabad
+  aliases:
+  - bopal ghuma road
+- id: gj/ahmedabad/bopal-road
+  name: Bopal Road
+  kind: area
+  parent: gj/ahmedabad
+  aliases:
+  - bopal road
+- id: gj/ahmedabad/bopal-shilaj-road
+  name: Bopal Shilaj Road
+  kind: area
+  parent: gj/ahmedabad
+  aliases:
+  - bopal shilaj road
+- id: gj/kalol/borisana-road
+  name: Borisana Road
+  kind: area
+  parent: gj/kalol
+  aliases:
+  - borisana road
+- id: gj/gandhinagar/borishana
+  name: Borishana
+  kind: area
+  parent: gj/gandhinagar
+  aliases:
+  - borishana
+- id: gj/anand/borsad
+  name: Borsad
+  kind: area
+  parent: gj/anand
+  aliases:
+  - borsad
+- id: gj/anand/borsad-chokdi
+  name: Borsad Chokdi
+  kind: area
+  parent: gj/anand
+  aliases:
+  - borsad chokdi
+- id: gj/anand/borsad-road
+  name: Borsad Road
+  kind: area
+  parent: gj/anand
+  aliases:
+  - borsad road
+- id: gj/vadodara/bpc-road
+  name: BPC Road
+  kind: area
+  parent: gj/vadodara
+  aliases:
+  - bpc road
+- id: gj/ahmedabad/c-p-nagar-1
+  name: C P Nagar 1
+  kind: area
+  parent: gj/ahmedabad
+  aliases:
+  - c p nagar 1
+- id: gj/surat/canal-road
+  name: Canal Road
+  kind: area
+  parent: gj/surat
+  aliases:
+  - canal road
+- id: gj/palanpur/chadotar
+  name: Chadotar
+  kind: area
+  parent: gj/palanpur
+  aliases:
+  - chadotar
+- id: gj/vapi/chala
+  name: Chala
+  kind: area
+  parent: gj/vapi
+  aliases:
+  - chala
+- id: gj/surat/chalthan
+  name: Chalthan
+  kind: area
+  parent: gj/surat
+  aliases:
+  - chalthan
+- id: gj/ahmedabad/chamunda-nagar-new-ranip
+  name: Chamunda Nagar New Ranip
+  kind: area
+  parent: gj/ahmedabad
+  aliases:
+  - chamunda nagar new ranip
+- id: gj/ahmedabad/chanakyapuri
+  name: Chanakyapuri
+  kind: area
+  parent: gj/ahmedabad
+  aliases:
+  - alias: chanakyapuri
+    scope: gj/ahmedabad
+- id: gj/vadodara/chanakyapuri
+  name: Chanakyapuri
+  kind: area
+  parent: gj/vadodara
+  aliases:
+  - alias: chanakyapuri
+    scope: gj/vadodara
+- id: gj/rajkot/chandan-park
+  name: Chandan Park
+  kind: area
+  parent: gj/rajkot
+  aliases:
+  - chandan park
+- id: gj/ahmedabad/chandlodia
+  name: Chandlodia
+  kind: area
+  parent: gj/ahmedabad
+  aliases:
+  - chandlodia
+- id: gj/ahmedabad/chandlodiya
+  name: Chandlodiya
+  kind: area
+  parent: gj/ahmedabad
+  aliases:
+  - chandlodiya
+- id: gj/ahmedabad/chandra-nagar
+  name: Chandra Nagar
+  kind: area
+  parent: gj/ahmedabad
+  aliases:
+  - alias: chandra nagar
+    scope: gj/ahmedabad
+- id: gj/vadodara/chandra-nagar
+  name: Chandra Nagar
+  kind: area
+  parent: gj/vadodara
+  aliases:
+  - alias: chandra nagar
+    scope: gj/vadodara
+- id: gj/rajkot/chandra-park
+  name: Chandra Park
+  kind: area
+  parent: gj/rajkot
+  aliases:
+  - chandra park
+- id: gj/vadodara/chandramauleshwar-nagar
+  name: Chandramauleshwar Nagar
+  kind: area
+  parent: gj/vadodara
+  aliases:
+  - chandramauleshwar nagar
+- id: gj/rajkot/chandreshnagar
+  name: Chandreshnagar
+  kind: area
+  parent: gj/rajkot
+  aliases:
+  - chandreshnagar
+- id: gj/vadodara/channi
+  name: Channi
+  kind: area
+  parent: gj/vadodara
+  aliases:
+  - channi
+- id: gj/vapi/chanod
+  name: Chanod
+  kind: area
+  parent: gj/vapi
+  aliases:
+  - chanod
+- id: gj/vapi/chanod-colony
+  name: Chanod Colony
+  kind: area
+  parent: gj/vapi
+  aliases:
+  - chanod colony
+- id: gj/vapi/chanod-gate
+  name: Chanod Gate
+  kind: area
+  parent: gj/vapi
+  aliases:
+  - chanod gate
+- id: gj/vadodara/chansad
+  name: Chansad
+  kind: area
+  parent: gj/vadodara
+  aliases:
+  - chansad
+- id: gj/valsad/chanvai
+  name: Chanvai
+  kind: area
+  parent: gj/valsad
+  aliases:
+  - chanvai
+- id: gj/vadodara/chapad
+  name: Chapad
+  kind: area
+  parent: gj/vadodara
+  aliases:
+  - chapad
+- id: gj/surat/chapprabhatta
+  name: Chapprabhatta
+  kind: area
+  parent: gj/surat
+  aliases:
+  - chapprabhatta
+- id: gj/surat/chauta-bazar
+  name: Chauta Bazar
+  kind: area
+  parent: gj/surat
+  aliases:
+  - chauta bazar
+- id: gj/bharuch/chavaj
+  name: Chavaj
+  kind: area
+  parent: gj/bharuch
+  aliases:
+  - chavaj
+- id: gj/ahmedabad/chekhla
+  name: Chekhla
+  kind: area
+  parent: gj/ahmedabad
+  aliases:
+  - chekhla
+- id: gj/ahmedabad/chenpur-road
+  name: Chenpur Road
+  kind: area
+  parent: gj/ahmedabad
+  aliases:
+  - chenpur road
+- id: gj/ahmedabad/chhabasar
+  name: Chhabasar
+  kind: area
+  parent: gj/ahmedabad
+  aliases:
+  - chhabasar
+- id: gj/vadodara/chhani
+  name: Chhani
+  kind: area
+  parent: gj/vadodara
+  aliases:
+  - chhani
+- id: gj/vadodara/chhani-jakat-naka
+  name: Chhani Jakat Naka
+  kind: area
+  parent: gj/vadodara
+  aliases:
+  - chhani jakat naka
+- id: gj/vadodara/chhani-jakatnaka
+  name: Chhani Jakatnaka
+  kind: area
+  parent: gj/vadodara
+  aliases:
+  - chhani jakatnaka
+- id: gj/navsari/chhapra-road
+  name: Chhapra Road
+  kind: area
+  parent: gj/navsari
+  aliases:
+  - chhapra road
+- id: gj/ahmedabad/chharodi
+  name: Chharodi
+  kind: area
+  parent: gj/ahmedabad
+  aliases:
+  - chharodi
+- id: gj/ahmedabad/chharodi-sanand
+  name: Chharodi Sanand
+  kind: area
+  parent: gj/ahmedabad
+  aliases:
+  - chharodi sanand
+- id: gj/ahmedabad/chharodi-village
+  name: Chharodi Village
+  kind: area
+  parent: gj/ahmedabad
+  aliases:
+  - chharodi village
+- id: gj/valsad/chharwada
+  name: Chharwada
+  kind: area
+  parent: gj/valsad
+  aliases:
+  - alias: chharwada
+    scope: gj/valsad
+- id: gj/vapi/chharwada
+  name: Chharwada
+  kind: area
+  parent: gj/vapi
+  aliases:
+  - alias: chharwada
+    scope: gj/vapi
+- id: gj/porbandar/chhaya
+  name: Chhaya
+  kind: area
+  parent: gj/porbandar
+  aliases:
+  - chhaya
+- id: gj/porbandar/chhaya-road
+  name: Chhaya Road
+  kind: area
+  parent: gj/porbandar
+  aliases:
+  - chhaya road
+- id: gj/valsad/chhipwad
+  name: Chhipwad
+  kind: area
+  parent: gj/valsad
+  aliases:
+  - chhipwad
+- id: gj/vapi/chhiri
+  name: Chhiri
+  kind: area
+  parent: gj/vapi
+  aliases:
+  - chhiri
+- id: gj/vadodara/chikhodara
+  name: Chikhodara
+  kind: area
+  parent: gj/vadodara
+  aliases:
+  - chikhodara
+- id: gj/anand/chikodra-road
+  name: Chikodra Road
+  kind: area
+  parent: gj/anand
+  aliases:
+  - chikodra road
+- id: gj/surat/chikuwadi
+  name: Chikuwadi
+  kind: area
+  parent: gj/surat
+  aliases:
+  - alias: chikuwadi
+    scope: gj/surat
+- id: gj/vadodara/chikuwadi
+  name: Chikuwadi
+  kind: area
+  parent: gj/vadodara
+  aliases:
+  - alias: chikuwadi
+    scope: gj/vadodara
+- id: gj/gandhinagar/chiloda
+  name: Chiloda
+  kind: area
+  parent: gj/gandhinagar
+  aliases:
+  - chiloda
+  listed_under:
+  - gj/ahmedabad
+- id: gj/ahmedabad/chimanlal-girdharlal-road
+  name: Chimanlal Girdharlal Road
+  kind: area
+  parent: gj/ahmedabad
+  aliases:
+  - chimanlal girdharlal road
+- id: gj/ahmedabad/chinar-bungalows
+  name: Chinar Bungalows
+  kind: area
+  parent: gj/ahmedabad
+  aliases:
+  - chinar bungalows
+- id: gj/vadodara/chipad
+  name: Chipad
+  kind: area
+  parent: gj/vadodara
+  aliases:
+  - chipad
+- id: gj/bhavnagar/chitra
+  name: Chitra
+  kind: area
+  parent: gj/bhavnagar
+  aliases:
+  - chitra
+- id: gj/ahmedabad/chittavan
+  name: Chittavan
+  kind: area
+  parent: gj/ahmedabad
+  aliases:
+  - chittavan
+- id: gj/surat/choryasi
+  name: Choryasi
+  kind: area
+  parent: gj/surat
+  aliases:
+  - choryasi
+- id: gj/ahmedabad/chosar
+  name: Chosar
+  kind: area
+  parent: gj/ahmedabad
+  aliases:
+  - chosar
+- id: gj/rajkot/chotila
+  name: Chotila
+  kind: area
+  parent: gj/rajkot
+  aliases:
+  - chotila
+- id: gj/surat/chowk-bazar
+  name: Chowk Bazar
+  kind: area
+  parent: gj/surat
+  aliases:
+  - chowk bazar
+- id: gj/rajkot/chuda-sama-plot
+  name: Chuda Sama Plot
+  kind: area
+  parent: gj/rajkot
+  aliases:
+  - chuda sama plot
+- id: gj/surat/city-light
+  name: City Light
+  kind: area
+  parent: gj/surat
+  aliases:
+  - city light
+- id: gj/surat/city-light-town
+  name: City Light Town
+  kind: area
+  parent: gj/surat
+  aliases:
+  - city light town
+- id: gj/surat/citylight-area
+  name: Citylight Area
+  kind: area
+  parent: gj/surat
+  aliases:
+  - citylight area
+- id: gj/nadiad/civil-hospital-road
+  name: Civil Hospital Road
+  kind: area
+  parent: gj/nadiad
+  aliases:
+  - civil hospital road
+- id: gj/valsad/civil-road
+  name: Civil Road
+  kind: area
+  parent: gj/valsad
+  aliases:
+  - civil road
+- id: gj/nadiad/college-road
+  name: College Road
+  kind: area
+  parent: gj/nadiad
+  aliases:
+  - college road
+- id: gj/ahmedabad/corporate-road
+  name: Corporate Road
+  kind: area
+  parent: gj/ahmedabad
+  aliases:
+  - corporate road
+- id: gj/ahmedabad/cp-nagar-1
+  name: CP Nagar 1
+  kind: area
+  parent: gj/ahmedabad
+  aliases:
+  - cp nagar 1
+- id: gj/ahmedabad/ctm
+  name: Ctm
+  kind: area
+  parent: gj/ahmedabad
+  aliases:
+  - ctm
+- id: gj/ahmedabad/ctm-ramol-road
+  name: CTM Ramol Road
+  kind: area
+  parent: gj/ahmedabad
+  aliases:
+  - ctm ramol road
+- id: gj/ahmedabad/d-colony
+  name: D Colony
+  kind: area
+  parent: gj/ahmedabad
+  aliases:
+  - d colony
+- id: gj/nadiad/dabhan-road
+  name: Dabhan Road
+  kind: area
+  parent: gj/nadiad
+  aliases:
+  - dabhan road
+- id: gj/vapi/dabhel
+  name: Dabhel
+  kind: area
+  parent: gj/vapi
+  aliases:
+  - dabhel
+- id: gj/gandhinagar/dabhoda
+  name: Dabhoda
+  kind: area
+  parent: gj/gandhinagar
+  aliases:
+  - dabhoda
+- id: gj/vadodara/dabhoi
+  name: Dabhoi
+  kind: area
+  parent: gj/vadodara
+  aliases:
+  - dabhoi
+- id: gj/vadodara/dabhoi-road
+  name: Dabhoi Road
+  kind: area
+  parent: gj/vadodara
+  aliases:
+  - dabhoi road
+- id: gj/surat/dabholi
+  name: Dabholi
+  kind: area
+  parent: gj/surat
+  aliases:
+  - dabholi
+- id: gj/gandhinagar/dahegam
+  name: Dahegam
+  kind: area
+  parent: gj/gandhinagar
+  aliases:
+  - dahegam
+  listed_under:
+  - gj/ahmedabad
+- id: gj/gandhinagar/dahegam-lavad-road
+  name: Dahegam Lavad Road
+  kind: area
+  parent: gj/gandhinagar
+  aliases:
+  - dahegam lavad road
+- id: gj/bharuch/dahej
+  name: Dahej
+  kind: area
+  parent: gj/bharuch
+  aliases:
+  - dahej
+- id: gj/surat/dahej-bharuch
+  name: Dahej Bharuch
+  kind: area
+  parent: gj/surat
+  aliases:
+  - dahej bharuch
+- id: gj/surat/dahin-nagar
+  name: Dahin Nagar
+  kind: area
+  parent: gj/surat
+  aliases:
+  - dahin nagar
+- id: gj/godhra/dahod-road
+  name: Dahod Road
+  kind: area
+  parent: gj/godhra
+  aliases:
+  - dahod road
+- id: gj/nadiad/dakor-nadiad-road
+  name: Dakor Nadiad Road
+  kind: area
+  parent: gj/nadiad
+  aliases:
+  - dakor nadiad road
+- id: gj/surat/dandi-road
+  name: Dandi Road
+  kind: area
+  parent: gj/surat
+  aliases:
+  - dandi road
+- id: gj/vadodara/dandia-bazar
+  name: Dandia Bazar
+  kind: area
+  parent: gj/vadodara
+  aliases:
+  - dandia bazar
+- id: gj/ahmedabad/dani-limda
+  name: Dani Limda
+  kind: area
+  parent: gj/ahmedabad
+  aliases:
+  - dani limda
+- id: gj/ahmedabad/danilimda
+  name: Danilimda
+  kind: area
+  parent: gj/ahmedabad
+  aliases:
+  - danilimda
+- id: gj/gandhinagar/dantali
+  name: Dantali
+  kind: area
+  parent: gj/gandhinagar
+  aliases:
+  - dantali
+- id: gj/vadodara/danteshwar
+  name: Danteshwar
+  kind: area
+  parent: gj/vadodara
+  aliases:
+  - danteshwar
+- id: gj/surendranagar/dasada
+  name: Dasada
+  kind: area
+  parent: gj/surendranagar
+  aliases:
+  - dasada
+- id: gj/vadodara/dashrath
+  name: Dashrath
+  kind: area
+  parent: gj/vadodara
+  aliases:
+  - dashrath
+- id: gj/ahmedabad/daskroi
+  name: Daskroi
+  kind: area
+  parent: gj/ahmedabad
+  aliases:
+  - daskroi
+- id: gj/jamnagar/defence-colony
+  name: Defence Colony
+  kind: area
+  parent: gj/jamnagar
+  aliases:
+  - defence colony
+- id: gj/gandhinagar/dehgam
+  name: Dehgam
+  kind: area
+  parent: gj/gandhinagar
+  aliases:
+  - dehgam
+- id: gj/ahmedabad/dehgam-road
+  name: Dehgam Road
+  kind: area
+  parent: gj/ahmedabad
+  aliases:
+  - dehgam road
+- id: gj/valsad/dehri
+  name: Dehri
+  kind: area
+  parent: gj/valsad
+  aliases:
+  - dehri
+- id: gj/surat/deladva-gam
+  name: Deladva Gam
+  kind: area
+  parent: gj/surat
+  aliases:
+  - deladva gam
+- id: gj/vadodara/dev-nagar
+  name: Dev Nagar
+  kind: area
+  parent: gj/vadodara
+  aliases:
+  - dev nagar
+- id: gj/surat/devadh
+  name: Devadh
+  kind: area
+  parent: gj/surat
+  aliases:
+  - devadh
+- id: gj/ahmedabad/devdholera
+  name: Devdholera
+  kind: area
+  parent: gj/ahmedabad
+  aliases:
+  - devdholera
+- id: gj/ahmedabad/dhandhuka
+  name: Dhandhuka
+  kind: area
+  parent: gj/ahmedabad
+  aliases:
+  - dhandhuka
+- id: gj/vadodara/dhaniyavi
+  name: Dhaniyavi
+  kind: area
+  parent: gj/vadodara
+  aliases:
+  - dhaniyavi
+- id: gj/rajkot/dharam-nagar
+  name: Dharam Nagar
+  kind: area
+  parent: gj/rajkot
+  aliases:
+  - dharam nagar
+- id: gj/ahmedabad/dharti-nagar
+  name: Dharti Nagar
+  kind: area
+  parent: gj/ahmedabad
+  aliases:
+  - dharti nagar
+- id: gj/rajkot/dhebar-road
+  name: Dhebar Road
+  kind: area
+  parent: gj/rajkot
+  aliases:
+  - dhebar road
+- id: gj/jamnagar/dhinchada
+  name: Dhinchada
+  kind: area
+  parent: gj/jamnagar
+  aliases:
+  - dhinchada
+- id: gj/bhavnagar/dholeran-highway
+  name: Dholeran Highway
+  kind: area
+  parent: gj/bhavnagar
+  aliases:
+  - dholeran highway
+- id: gj/rajkot/dhoraji
+  name: Dhoraji
+  kind: area
+  parent: gj/rajkot
+  aliases:
+  - dhoraji
+- id: gj/jamnagar/dhrol
+  name: Dhrol
+  kind: area
+  parent: gj/jamnagar
+  aliases:
+  - dhrol
+- id: gj/jamnagar/digjam
+  name: Digjam
+  kind: area
+  parent: gj/jamnagar
+  aliases:
+  - digjam
+- id: gj/jamnagar/digjam-circle
+  name: Digjam Circle
+  kind: area
+  parent: gj/jamnagar
+  aliases:
+  - digjam circle
+- id: gj/jamnagar/digvijay-plot
+  name: Digvijay Plot
+  kind: area
+  parent: gj/jamnagar
+  aliases:
+  - digvijay plot
+- id: gj/surat/dindoli
+  name: Dindoli
+  kind: area
+  parent: gj/surat
+  aliases:
+  - dindoli
+- id: gj/junagadh/dipanjali
+  name: Dipanjali
+  kind: area
+  parent: gj/junagadh
+  aliases:
+  - dipanjali
+- id: gj/ahmedabad/divine-road
+  name: Divine Road
+  kind: area
+  parent: gj/ahmedabad
+  aliases:
+  - divine road
+- id: gj/vadodara/diwalipura
+  name: Diwalipura
+  kind: area
+  parent: gj/vadodara
+  aliases:
+  - diwalipura
+- id: gj/rajkot/diwanpara
+  name: Diwanpara
+  kind: area
+  parent: gj/rajkot
+  aliases:
+  - diwanpara
+- id: gj/ahmedabad/dr-jivraj-mehta-marg
+  name: Dr Jivraj Mehta Marg
+  kind: area
+  parent: gj/ahmedabad
+  aliases:
+  - dr jivraj mehta marg
+- id: gj/rajkot/dr-yagnik-road
+  name: Dr Yagnik Road
+  kind: area
+  parent: gj/rajkot
+  aliases:
+  - dr yagnik road
+- id: gj/mehsana/dudhsagar-dairy-area
+  name: Dudhsagar Dairy Area
+  kind: area
+  parent: gj/mehsana
+  aliases:
+  - dudhsagar dairy area
+- id: gj/vadodara/dumad
+  name: Dumad
+  kind: area
+  parent: gj/vadodara
+  aliases:
+  - dumad
+- id: gj/surat/dumas
+  name: Dumas
+  kind: area
+  parent: gj/surat
+  aliases:
+  - dumas
+- id: gj/surat/dumas-road
+  name: Dumas Road
+  kind: area
+  parent: gj/surat
+  aliases:
+  - dumas road
+- id: gj/surat/dumas-road-piplod
+  name: Dumas Road Piplod
+  kind: area
+  parent: gj/surat
+  aliases:
+  - dumas road piplod
+- id: gj/surat/dumas-road-sultanabad
+  name: Dumas Road Sultanabad
+  kind: area
+  parent: gj/surat
+  aliases:
+  - dumas road sultanabad
+- id: gj/surat/dundi
+  name: Dundi
+  kind: area
+  parent: gj/surat
+  aliases:
+  - dundi
+- id: gj/ahmedabad/dungarshinagar
+  name: Dungarshinagar
+  kind: area
+  parent: gj/ahmedabad
+  aliases:
+  - dungarshinagar
+- id: gj/vapi/dungra
+  name: Dungra
+  kind: area
+  parent: gj/vapi
+  aliases:
+  - dungra
+- id: gj/valsad/dungri
+  name: Dungri
+  kind: area
+  parent: gj/valsad
+  aliases:
+  - dungri
+- id: gj/vadodara/ekta-nagar
+  name: Ekta Nagar
+  kind: area
+  parent: gj/vadodara
+  aliases:
+  - ekta nagar
+- id: gj/vadodara/ellora-park
+  name: Ellora Park
+  kind: area
+  parent: gj/vadodara
+  aliases:
+  - ellora park
+- id: gj/ahmedabad/enasan
+  name: Enasan
+  kind: area
+  parent: gj/ahmedabad
+  aliases:
+  - enasan
+- id: gj/vadodara/eshanya
+  name: Eshanya
+  kind: area
+  parent: gj/vadodara
+  aliases:
+  - eshanya
+- id: gj/ahmedabad/fangdi
+  name: Fangdi
+  kind: area
+  parent: gj/ahmedabad
+  aliases:
+  - fangdi
+- id: gj/vadodara/fatehgunj
+  name: Fatehgunj
+  kind: area
+  parent: gj/vadodara
+  aliases:
+  - fatehgunj
+- id: gj/ahmedabad/fatehpura
+  name: Fatehpura
+  kind: area
+  parent: gj/ahmedabad
+  aliases:
+  - alias: fatehpura
+    scope: gj/ahmedabad
+- id: gj/vadodara/fatehpura
+  name: Fatehpura
+  kind: area
+  parent: gj/vadodara
+  aliases:
+  - alias: fatehpura
+    scope: gj/vadodara
+- id: gj/ahmedabad/fatehpura-gam
+  name: Fatehpura Gam
+  kind: area
+  parent: gj/ahmedabad
+  aliases:
+  - fatehpura gam
+- id: gj/rajkot/flora-ring-road
+  name: Flora Ring Road
+  kind: area
+  parent: gj/rajkot
+  aliases:
+  - flora ring road
+- id: gj/ahmedabad/friends-colony-bodakdev
+  name: Friends Colony Bodakdev
+  kind: area
+  parent: gj/ahmedabad
+  aliases:
+  - friends colony bodakdev
+- id: gj/bhavnagar/fulsar
+  name: Fulsar
+  kind: area
+  parent: gj/bhavnagar
+  aliases:
+  - fulsar
+- id: gj/surat/gabheni
+  name: Gabheni
+  kind: area
+  parent: gj/surat
+  aliases:
+  - gabheni
+- id: gj/vadodara/gadapura
+  name: Gadapura
+  kind: area
+  parent: gj/vadodara
+  aliases:
+  - gadapura
+- id: gj/surat/gail-colony
+  name: Gail Colony
+  kind: area
+  parent: gj/surat
+  aliases:
+  - gail colony
+- id: gj/surat/gajera-road
+  name: Gajera Road
+  kind: area
+  parent: gj/surat
+  aliases:
+  - gajera road
+- id: gj/ahmedabad/gala-gymkhana-road
+  name: Gala Gymkhana Road
+  kind: area
+  parent: gj/ahmedabad
+  aliases:
+  - gala gymkhana road
+- id: gj/gandhidham/galpadar
+  name: Galpadar
+  kind: area
+  parent: gj/gandhidham
+  aliases:
+  - galpadar
+- id: gj/ahmedabad/gamdi
+  name: Gamdi
+  kind: area
+  parent: gj/ahmedabad
+  aliases:
+  - gamdi
+- id: gj/navsari/gandevi
+  name: Gandevi
+  kind: area
+  parent: gj/navsari
+  aliases:
+  - gandevi
+- id: gj/rajkot/gandhi-gram
+  name: Gandhi Gram
+  kind: area
+  parent: gj/rajkot
+  aliases:
+  - gandhi gram
+- id: gj/jamnagar/gandhi-nagar
+  name: Gandhi Nagar
+  kind: area
+  parent: gj/jamnagar
+  aliases:
+  - alias: gandhi nagar
+    scope: gj/jamnagar
+- id: gj/rajkot/gandhi-nagar
+  name: Gandhi Nagar
+  kind: area
+  parent: gj/rajkot
+  aliases:
+  - alias: gandhi nagar
+    scope: gj/rajkot
+- id: gj/rajkot/gandhigram
+  name: Gandhigram
+  kind: area
+  parent: gj/rajkot
+  aliases:
+  - gandhigram
+- id: gj/ahmedabad/gandhinagar-ahmedabad-road
+  name: Gandhinagar Ahmedabad Road
+  kind: area
+  parent: gj/ahmedabad
+  aliases:
+  - gandhinagar ahmedabad road
+- id: gj/gandhinagar/gandhinagar-mahudi-main-road
+  name: Gandhinagar Mahudi Main Road
+  kind: area
+  parent: gj/gandhinagar
+  aliases:
+  - gandhinagar mahudi main road
+- id: gj/ahmedabad/gandhinagar-rd
+  name: Gandhinagar Rd
+  kind: area
+  parent: gj/ahmedabad
+  aliases:
+  - gandhinagar rd
+- id: gj/anand/ganesh-chokdi
+  name: Ganesh Chokdi
+  kind: area
+  parent: gj/anand
+  aliases:
+  - ganesh chokdi
+- id: gj/surat/ganeshpura
+  name: Ganeshpura
+  kind: area
+  parent: gj/surat
+  aliases:
+  - ganeshpura
+- id: gj/ahmedabad/garodiya
+  name: Garodiya
+  kind: area
+  parent: gj/ahmedabad
+  aliases:
+  - garodiya
+- id: gj/palanpur/gathaman
+  name: Gathaman
+  kind: area
+  parent: gj/palanpur
+  aliases:
+  - gathaman
+- id: gj/surat/gaviyer
+  name: Gaviyer
+  kind: area
+  parent: gj/surat
+  aliases:
+  - gaviyer
+- id: gj/kalol/gayatri-mandir
+  name: Gayatri Mandir
+  kind: area
+  parent: gj/kalol
+  aliases:
+  - gayatri mandir
+- id: gj/patan/gayatri-mandir-road
+  name: Gayatri Mandir Road
+  kind: area
+  parent: gj/patan
+  aliases:
+  - gayatri mandir road
+- id: gj/rajkot/gayatri-nagar
+  name: Gayatri Nagar
+  kind: area
+  parent: gj/rajkot
+  aliases:
+  - alias: gayatri nagar
+    scope: gj/rajkot
+- id: gj/vadodara/gayatri-nagar
+  name: Gayatri Nagar
+  kind: area
+  parent: gj/vadodara
+  aliases:
+  - alias: gayatri nagar
+    scope: gj/vadodara
+- id: gj/ahmedabad/gayatri-nagar-chandlodiya
+  name: Gayatri Nagar Chandlodiya
+  kind: area
+  parent: gj/ahmedabad
+  aliases:
+  - gayatri nagar chandlodiya
+- id: gj/porbandar/geb-colony
+  name: GEB Colony
+  kind: area
+  parent: gj/porbandar
+  aliases:
+  - geb colony
+- id: gj/rajkot/geeta-nagar
+  name: Geeta Nagar
+  kind: area
+  parent: gj/rajkot
+  aliases:
+  - alias: geeta nagar
+    scope: gj/rajkot
+- id: gj/vapi/geeta-nagar
+  name: Geeta Nagar
+  kind: area
+  parent: gj/vapi
+  aliases:
+  - alias: geeta nagar
+    scope: gj/vapi
+- id: gj/rajkot/geeta-nagar-society
+  name: Geeta Nagar Society
+  kind: area
+  parent: gj/rajkot
+  aliases:
+  - geeta nagar society
+- id: gj/ahmedabad/geratpur
+  name: Geratpur
+  kind: area
+  parent: gj/ahmedabad
+  aliases:
+  - geratpur
+- id: gj/rajkot/ghanshyam-nagar
+  name: Ghanshyam Nagar
+  kind: area
+  parent: gj/rajkot
+  aliases:
+  - ghanshyam nagar
+- id: gj/vadodara/ghanshyam-nagar-society-2
+  name: Ghanshyam Nagar Society 2
+  kind: area
+  parent: gj/vadodara
+  aliases:
+  - ghanshyam nagar society 2
+- id: gj/rajkot/ghanteshwer
+  name: Ghanteshwer
+  kind: area
+  parent: gj/rajkot
+  aliases:
+  - ghanteshwer
+- id: gj/ahmedabad/ghatalodia
+  name: Ghatalodia
+  kind: area
+  parent: gj/ahmedabad
+  aliases:
+  - ghatalodia
+- id: gj/ahmedabad/ghatlodiya
+  name: Ghatlodiya
+  kind: area
+  parent: gj/ahmedabad
+  aliases:
+  - ghatlodiya
+- id: gj/ahmedabad/gheekanta
+  name: Gheekanta
+  kind: area
+  parent: gj/ahmedabad
+  aliases:
+  - gheekanta
+- id: gj/surat/ghod-dhod-road
+  name: Ghod Dhod Road
+  kind: area
+  parent: gj/surat
+  aliases:
+  - ghod dhod road
+- id: gj/surat/ghod-dod-road
+  name: Ghod Dod Road
+  kind: area
+  parent: gj/surat
+  aliases:
+  - ghod dod road
+- id: gj/ahmedabad/ghodasar-canal-road
+  name: Ghodasar Canal Road
+  kind: area
+  parent: gj/ahmedabad
+  aliases:
+  - ghodasar canal road
+- id: gj/ahmedabad/ghodsar
+  name: Ghodsar
+  kind: area
+  parent: gj/ahmedabad
+  aliases:
+  - ghodsar
+- id: gj/bhavnagar/ghogha-road
+  name: Ghogha Road
+  kind: area
+  parent: gj/bhavnagar
+  aliases:
+  - ghogha road
+- id: gj/ahmedabad/ghuma-road
+  name: Ghuma Road
+  kind: area
+  parent: gj/ahmedabad
+  aliases:
+  - ghuma road
+- id: gj/bharuch/gidc
+  name: GIDC
+  kind: area
+  parent: gj/bharuch
+  aliases:
+  - alias: gidc
+    scope: gj/bharuch
+- id: gj/gandhinagar/gidc
+  name: GIDC
+  kind: area
+  parent: gj/gandhinagar
+  aliases:
+  - alias: gidc
+    scope: gj/gandhinagar
+- id: gj/vapi/gidc
+  name: GIDC
+  kind: area
+  parent: gj/vapi
+  aliases:
+  - alias: gidc
+    scope: gj/vapi
+- id: gj/vadodara/gidc-industrial-area
+  name: GIDC Industrial Area
+  kind: area
+  parent: gj/vadodara
+  aliases:
+  - gidc industrial area
+- id: gj/vapi/gidc-industrial-area-ph-3
+  name: GIDC Industrial Area Ph - 3
+  kind: area
+  parent: gj/vapi
+  aliases:
+  - gidc industrial area ph 3
+- id: gj/ahmedabad/gidc-naroda
+  name: GIDC Naroda
+  kind: area
+  parent: gj/ahmedabad
+  aliases:
+  - gidc naroda
+- id: gj/ahmedabad/girdhar-nagar
+  name: Girdhar Nagar
+  kind: area
+  parent: gj/ahmedabad
+  aliases:
+  - girdhar nagar
+- id: gj/rajkot/giriraj-nagar
+  name: Giriraj Nagar
+  kind: area
+  parent: gj/rajkot
+  aliases:
+  - giriraj nagar
+- id: gj/rajkot/girirajnagar
+  name: Girirajnagar
+  kind: area
+  parent: gj/rajkot
+  aliases:
+  - girirajnagar
+- id: gj/ahmedabad/girivar-society
+  name: Girivar Society
+  kind: area
+  parent: gj/ahmedabad
+  aliases:
+  - girivar society
+- id: gj/ahmedabad/gita-mandir-road
+  name: Gita Mandir Road
+  kind: area
+  parent: gj/ahmedabad
+  aliases:
+  - gita mandir road
+- id: gj/porbandar/gita-nagar
+  name: Gita Nagar
+  kind: area
+  parent: gj/porbandar
+  aliases:
+  - gita nagar
+- id: gj/surat/godadara
+  name: Godadara
+  kind: area
+  parent: gj/surat
+  aliases:
+  - godadara
+- id: gj/ahmedabad/godhavi
+  name: Godhavi
+  kind: area
+  parent: gj/ahmedabad
+  aliases:
+  - godhavi
+- id: gj/dahod/godi-road
+  name: Godi Road
+  kind: area
+  parent: gj/dahod
+  aliases:
+  - godi road
+- id: gj/ahmedabad/godrej-garden-city
+  name: Godrej Garden City
+  kind: area
+  parent: gj/ahmedabad
+  aliases:
+  - godrej garden city
+- id: gj/ahmedabad/godrej-garden-city-road
+  name: Godrej Garden City Road
+  kind: area
+  parent: gj/ahmedabad
+  aliases:
+  - godrej garden city road
+- id: gj/jamnagar/gokul-nagar
+  name: Gokul Nagar
+  kind: area
+  parent: gj/jamnagar
+  aliases:
+  - alias: gokul nagar
+    scope: gj/jamnagar
+- id: gj/vadodara/gokul-nagar
+  name: Gokul Nagar
+  kind: area
+  parent: gj/vadodara
+  aliases:
+  - alias: gokul nagar
+    scope: gj/vadodara
+- id: gj/ahmedabad/gokul-nagar-makarba
+  name: Gokul Nagar Makarba
+  kind: area
+  parent: gj/ahmedabad
+  aliases:
+  - gokul nagar makarba
+- id: gj/ahmedabad/gokul-nagar-odhav
+  name: Gokul Nagar Odhav
+  kind: area
+  parent: gj/ahmedabad
+  aliases:
+  - gokul nagar odhav
+- id: gj/ahmedabad/gokuldham
+  name: Gokuldham
+  kind: area
+  parent: gj/ahmedabad
+  aliases:
+  - gokuldham
+- id: gj/vadodara/golden-chokdi
+  name: Golden Chokdi
+  kind: area
+  parent: gj/vadodara
+  aliases:
+  - golden chokdi
+- id: gj/rajkot/gondal
+  name: Gondal
+  kind: area
+  parent: gj/rajkot
+  aliases:
+  - gondal
+- id: gj/rajkot/gondal-road
+  name: Gondal Road
+  kind: area
+  parent: gj/rajkot
+  aliases:
+  - gondal road
+- id: gj/rajkot/gopal-nagar
+  name: Gopal Nagar
+  kind: area
+  parent: gj/rajkot
+  aliases:
+  - gopal nagar
+- id: gj/surat/gopi-pura
+  name: Gopi Pura
+  kind: area
+  parent: gj/surat
+  aliases:
+  - gopi pura
+- id: gj/ahmedabad/goraj
+  name: Goraj
+  kind: area
+  parent: gj/ahmedabad
+  aliases:
+  - alias: goraj
+    scope: gj/ahmedabad
+- id: gj/vadodara/goraj
+  name: Goraj
+  kind: area
+  parent: gj/vadodara
+  aliases:
+  - alias: goraj
+    scope: gj/vadodara
+- id: gj/vadodara/gorwa
+  name: Gorwa
+  kind: area
+  parent: gj/vadodara
+  aliases:
+  - gorwa
+- id: gj/vadodara/gorwa-road
+  name: Gorwa Road
+  kind: area
+  parent: gj/vadodara
+  aliases:
+  - gorwa road
+- id: gj/ahmedabad/gota-gam
+  name: Gota Gam
+  kind: area
+  parent: gj/ahmedabad
+  aliases:
+  - gota gam
+- id: gj/surat/gothan
+  name: Gothan
+  kind: area
+  parent: gj/surat
+  aliases:
+  - gothan
+- id: gj/vadodara/gotri
+  name: Gotri
+  kind: area
+  parent: gj/vadodara
+  aliases:
+  - gotri
+- id: gj/vadodara/gotri-road
+  name: Gotri Road
+  kind: area
+  parent: gj/vadodara
+  aliases:
+  - gotri road
+- id: gj/vadodara/gotri-road-gotri
+  name: Gotri Road Gotri
+  kind: area
+  parent: gj/vadodara
+  aliases:
+  - gotri road gotri
+- id: gj/vadodara/gotri-sevasi-road
+  name: Gotri Sevasi Road
+  kind: area
+  parent: gj/vadodara
+  aliases:
+  - gotri sevasi road
+- id: gj/mehsana/govindpura
+  name: Govindpura
+  kind: area
+  parent: gj/mehsana
+  aliases:
+  - govindpura
+- id: gj/ahmedabad/govindwadi
+  name: Govindwadi
+  kind: area
+  parent: gj/ahmedabad
+  aliases:
+  - govindwadi
+- id: gj/ahmedabad/goyal-intercity
+  name: Goyal Intercity
+  kind: area
+  parent: gj/ahmedabad
+  aliases:
+  - goyal intercity
+- id: gj/jamnagar/green-city
+  name: Green City
+  kind: area
+  parent: gj/jamnagar
+  aliases:
+  - green city
+- id: gj/anand/grid-crossing
+  name: Grid Crossing
+  kind: area
+  parent: gj/anand
+  aliases:
+  - grid crossing
+- id: gj/ahmedabad/gujarat-housing-board-chandkheda
+  name: Gujarat Housing Board Chandkheda
+  kind: area
+  parent: gj/ahmedabad
+  aliases:
+  - gujarat housing board chandkheda
+- id: gj/ahmedabad/gujarat-housing-board-naranpura
+  name: Gujarat Housing Board Naranpura
+  kind: area
+  parent: gj/ahmedabad
+  aliases:
+  - gujarat housing board naranpura
+- id: gj/rajkot/gulab-nagar
+  name: Gulab Nagar
+  kind: area
+  parent: gj/rajkot
+  aliases:
+  - gulab nagar
+- id: gj/jamnagar/gulabnagar
+  name: Gulabnagar
+  kind: area
+  parent: gj/jamnagar
+  aliases:
+  - gulabnagar
+- id: gj/ahmedabad/gulbai-tekra
+  name: Gulbai Tekra
+  kind: area
+  parent: gj/ahmedabad
+  aliases:
+  - gulbai tekra
+- id: gj/ahmedabad/gulmohar
+  name: Gulmohar
+  kind: area
+  parent: gj/ahmedabad
+  aliases:
+  - gulmohar
+- id: gj/rajkot/gundavadi
+  name: Gundavadi
+  kind: area
+  parent: gj/rajkot
+  aliases:
+  - gundavadi
+- id: gj/valsad/gundlav
+  name: Gundlav
+  kind: area
+  parent: gj/valsad
+  aliases:
+  - gundlav
+- id: gj/vapi/gunjan-road
+  name: Gunjan Road
+  kind: area
+  parent: gj/vapi
+  aliases:
+  - gunjan road
+- id: gj/vadodara/guru-gobindsinhji-marg
+  name: Guru Gobindsinhji Marg
+  kind: area
+  parent: gj/vadodara
+  aliases:
+  - guru gobindsinhji marg
+- id: gj/anand/hadgood
+  name: Hadgood
+  kind: area
+  parent: gj/anand
+  aliases:
+  - hadgood
+- id: gj/surat/hajira
+  name: Hajira
+  kind: area
+  parent: gj/surat
+  aliases:
+  - hajira
+- id: gj/valsad/halar-road
+  name: Halar Road
+  kind: area
+  parent: gj/valsad
+  aliases:
+  - halar road
+- id: gj/surat/haldharu
+  name: Haldharu
+  kind: area
+  parent: gj/surat
+  aliases:
+  - haldharu
+- id: gj/vadodara/halol
+  name: Halol
+  kind: area
+  parent: gj/vadodara
+  aliases:
+  - halol
+- id: gj/vadodara/halol-bypass-road
+  name: Halol Bypass Road
+  kind: area
+  parent: gj/vadodara
+  aliases:
+  - halol bypass road
+- id: gj/morbi/halvad
+  name: Halvad
+  kind: area
+  parent: gj/morbi
+  aliases:
+  - halvad
+- id: gj/ahmedabad/hansol
+  name: Hansol
+  kind: area
+  parent: gj/ahmedabad
+  aliases:
+  - hansol
+- id: gj/bharuch/hansot-road
+  name: Hansot Road
+  kind: area
+  parent: gj/bharuch
+  aliases:
+  - hansot road
+- id: gj/ahmedabad/hanspura
+  name: Hanspura
+  kind: area
+  parent: gj/ahmedabad
+  aliases:
+  - hanspura
+- id: gj/rajkot/hansraj-nagar
+  name: Hansraj Nagar
+  kind: area
+  parent: gj/rajkot
+  aliases:
+  - hansraj nagar
+- id: gj/valsad/hanuman-bhagda
+  name: Hanuman Bhagda
+  kind: area
+  parent: gj/valsad
+  aliases:
+  - hanuman bhagda
+- id: gj/amreli/hanumanpara
+  name: Hanumanpara
+  kind: area
+  parent: gj/amreli
+  aliases:
+  - hanumanpara
+- id: gj/vadodara/hanumanpura
+  name: Hanumanpura
+  kind: area
+  parent: gj/vadodara
+  aliases:
+  - hanumanpura
+- id: gj/jamnagar/hapa
+  name: Hapa
+  kind: area
+  parent: gj/jamnagar
+  aliases:
+  - hapa
+- id: gj/rajkot/hari-nagar
+  name: Hari Nagar
+  kind: area
+  parent: gj/rajkot
+  aliases:
+  - alias: hari nagar
+    scope: gj/rajkot
+- id: gj/vadodara/hari-nagar
+  name: Hari Nagar
+  kind: area
+  parent: gj/vadodara
+  aliases:
+  - alias: hari nagar
+    scope: gj/vadodara
+- id: gj/vapi/haria-park
+  name: Haria Park
+  kind: area
+  parent: gj/vapi
+  aliases:
+  - haria park
+- id: gj/surat/haripura
+  name: Haripura
+  kind: area
+  parent: gj/surat
+  aliases:
+  - alias: haripura
+    scope: gj/surat
+- id: gj/vadodara/haripura
+  name: Haripura
+  kind: area
+  parent: gj/vadodara
+  aliases:
+  - alias: haripura
+    scope: gj/vadodara
+- id: gj/ahmedabad/haripura-asarwa
+  name: Haripura Asarwa
+  kind: area
+  parent: gj/ahmedabad
+  aliases:
+  - haripura asarwa
+- id: gj/vadodara/harni
+  name: Harni
+  kind: area
+  parent: gj/vadodara
+  aliases:
+  - harni
+- id: gj/vadodara/harni-road
+  name: Harni Road
+  kind: area
+  parent: gj/vadodara
+  aliases:
+  - harni road
+- id: gj/ahmedabad/hathijan
+  name: Hathijan
+  kind: area
+  parent: gj/ahmedabad
+  aliases:
+  - hathijan
+- id: gj/ahmedabad/hatkeshwar
+  name: Hatkeshwar
+  kind: area
+  parent: gj/ahmedabad
+  aliases:
+  - hatkeshwar
+- id: gj/ahmedabad/hatkeshwar-ctm-road
+  name: Hatkeshwar CTM Road
+  kind: area
+  parent: gj/ahmedabad
+  aliases:
+  - hatkeshwar ctm road
+- id: gj/surat/hazira
+  name: Hazira
+  kind: area
+  parent: gj/surat
+  aliases:
+  - hazira
+- id: gj/surat/hazira-road
+  name: Hazira Road
+  kind: area
+  parent: gj/surat
+  aliases:
+  - hazira road
+- id: gj/bhavnagar/hill-drive
+  name: Hill Drive
+  kind: area
+  parent: gj/bhavnagar
+  aliases:
+  - hill drive
+- id: gj/ahmedabad/hinglajnagar
+  name: Hinglajnagar
+  kind: area
+  parent: gj/ahmedabad
+  aliases:
+  - hinglajnagar
+- id: gj/ahmedabad/hiradhan-city
+  name: Hiradhan City
+  kind: area
+  parent: gj/ahmedabad
+  aliases:
+  - hiradhan city
+- id: gj/surat/ichhapore
+  name: Ichhapore
+  kind: area
+  parent: gj/surat
+  aliases:
+  - ichhapore
+- id: gj/ahmedabad/iim
+  name: IIM
+  kind: area
+  parent: gj/ahmedabad
+  aliases:
+  - iim
+- id: gj/vapi/imran-nagar
+  name: Imran Nagar
+  kind: area
+  parent: gj/vapi
+  aliases:
+  - imran nagar
+- id: gj/rajkot/income-tax-society
+  name: Income Tax Society
+  kind: area
+  parent: gj/rajkot
+  aliases:
+  - income tax society
+- id: gj/ahmedabad/india-colony-abhishek-society
+  name: India Colony Abhishek Society
+  kind: area
+  parent: gj/ahmedabad
+  aliases:
+  - india colony abhishek society
+- id: gj/ahmedabad/india-colony-road
+  name: India Colony Road
+  kind: area
+  parent: gj/ahmedabad
+  aliases:
+  - india colony road
+- id: gj/rajkot/indian-park
+  name: Indian Park
+  kind: area
+  parent: gj/rajkot
+  aliases:
+  - indian park
+- id: gj/rajkot/indira-circle
+  name: Indira Circle
+  kind: area
+  parent: gj/rajkot
+  aliases:
+  - indira circle
+- id: gj/nadiad/indira-gandhi-marg
+  name: Indira Gandhi Marg
+  kind: area
+  parent: gj/nadiad
+  aliases:
+  - indira gandhi marg
+- id: gj/gandhinagar/infocity
+  name: Infocity
+  kind: area
+  parent: gj/gandhinagar
+  aliases:
+  - infocity
+- id: gj/ahmedabad/iscon-ambli-road
+  name: Iscon Ambli Road
+  kind: area
+  parent: gj/ahmedabad
+  aliases:
+  - iscon ambli road
+- id: gj/rajkot/ishvariya
+  name: Ishvariya
+  kind: area
+  parent: gj/rajkot
+  aliases:
+  - ishvariya
+- id: gj/navsari/italva
+  name: Italva
+  kind: area
+  parent: gj/navsari
+  aliases:
+  - italva
+- id: gj/amreli/jafarabad
+  name: Jafarabad
+  kind: area
+  parent: gj/amreli
+  aliases:
+  - jafarabad
+- id: gj/ahmedabad/jagatpur
+  name: Jagatpur
+  kind: area
+  parent: gj/ahmedabad
+  aliases:
+  - jagatpur
+- id: gj/ahmedabad/jagatpur-road
+  name: Jagatpur Road
+  kind: area
+  parent: gj/ahmedabad
+  aliases:
+  - jagatpur road
+- id: gj/rajkot/jagnath-plot
+  name: Jagnath Plot
+  kind: area
+  parent: gj/rajkot
+  aliases:
+  - jagnath plot
+- id: gj/rajkot/jagnath-plot-area
+  name: Jagnath Plot Area
+  kind: area
+  parent: gj/rajkot
+  aliases:
+  - jagnath plot area
+- id: gj/surat/jahangir-pura
+  name: Jahangir Pura
+  kind: area
+  parent: gj/surat
+  aliases:
+  - jahangir pura
+- id: gj/surat/jahangirabad
+  name: Jahangirabad
+  kind: area
+  parent: gj/surat
+  aliases:
+  - jahangirabad
+- id: gj/surat/jahangirpura
+  name: Jahangirpura
+  kind: area
+  parent: gj/surat
+  aliases:
+  - jahangirpura
+- id: gj/ahmedabad/jai-ambe-nagar
+  name: Jai Ambe Nagar
+  kind: area
+  parent: gj/ahmedabad
+  aliases:
+  - jai ambe nagar
+- id: gj/rajkot/jai-bhimnagar
+  name: Jai Bhimnagar
+  kind: area
+  parent: gj/rajkot
+  aliases:
+  - jai bhimnagar
+- id: gj/ahmedabad/jain-nagar-dhandhuka
+  name: Jain nagar Dhandhuka
+  kind: area
+  parent: gj/ahmedabad
+  aliases:
+  - jain nagar dhandhuka
+- id: gj/ahmedabad/jain-nagar-ghuma
+  name: Jain Nagar Ghuma
+  kind: area
+  parent: gj/ahmedabad
+  aliases:
+  - jain nagar ghuma
+- id: gj/ahmedabad/jain-nagar-paldi
+  name: Jain Nagar Paldi
+  kind: area
+  parent: gj/ahmedabad
+  aliases:
+  - jain nagar paldi
+- id: gj/jamnagar/jakat-naka-road
+  name: Jakat Naka Road
+  kind: area
+  parent: gj/jamnagar
+  aliases:
+  - jakat naka road
+- id: gj/rajkot/jala-ram-nagar
+  name: Jala Ram Nagar
+  kind: area
+  parent: gj/rajkot
+  aliases:
+  - jala ram nagar
+- id: gj/navsari/jalalpore
+  name: Jalalpore
+  kind: area
+  parent: gj/navsari
+  aliases:
+  - jalalpore
+- id: gj/vadodara/jalaram-nagar
+  name: Jalaram Nagar
+  kind: area
+  parent: gj/vadodara
+  aliases:
+  - jalaram nagar
+- id: gj/jamnagar/jam-khambhaliya-road
+  name: Jam Khambhaliya Road
+  kind: area
+  parent: gj/jamnagar
+  aliases:
+  - jam khambhaliya road
+- id: gj/navsari/jamalpore
+  name: Jamalpore
+  kind: area
+  parent: gj/navsari
+  aliases:
+  - jamalpore
+- id: gj/ahmedabad/jamalpur
+  name: Jamalpur
+  kind: area
+  parent: gj/ahmedabad
+  aliases:
+  - jamalpur
+- id: gj/vadodara/jambuva
+  name: Jambuva
+  kind: area
+  parent: gj/vadodara
+  aliases:
+  - jambuva
+- id: gj/rajkot/jamnagar-road
+  name: Jamnagar Road
+  kind: area
+  parent: gj/rajkot
+  aliases:
+  - jamnagar road
+- id: gj/ahmedabad/janta-nagar-chandkheda
+  name: Janta Nagar Chandkheda
+  kind: area
+  parent: gj/ahmedabad
+  aliases:
+  - janta nagar chandkheda
+- id: gj/vadodara/jarod
+  name: Jarod
+  kind: area
+  parent: gj/vadodara
+  aliases:
+  - jarod
+- id: gj/rajkot/jasdan
+  name: Jasdan
+  kind: area
+  parent: gj/rajkot
+  aliases:
+  - jasdan
+- id: gj/ahmedabad/jashoda-nagar
+  name: Jashoda Nagar
+  kind: area
+  parent: gj/ahmedabad
+  aliases:
+  - jashoda nagar
+- id: gj/ahmedabad/jashoda-nagar-road
+  name: Jashoda Nagar Road
+  kind: area
+  parent: gj/ahmedabad
+  aliases:
+  - jashoda nagar road
+- id: gj/gandhinagar/jaspur
+  name: Jaspur
+  kind: area
+  parent: gj/gandhinagar
+  aliases:
+  - jaspur
+- id: gj/ahmedabad/jawaharchowk-maninagar
+  name: Jawaharchowk Maninagar
+  kind: area
+  parent: gj/ahmedabad
+  aliases:
+  - jawaharchowk maninagar
+- id: gj/surat/jeevkar-nagar
+  name: Jeevkar Nagar
+  kind: area
+  parent: gj/surat
+  aliases:
+  - jeevkar nagar
+- id: gj/vadodara/jesangpura
+  name: Jesangpura
+  kind: area
+  parent: gj/vadodara
+  aliases:
+  - jesangpura
+- id: gj/ahmedabad/jetalpur
+  name: Jetalpur
+  kind: area
+  parent: gj/ahmedabad
+  aliases:
+  - alias: jetalpur
+    scope: gj/ahmedabad
+- id: gj/vadodara/jetalpur
+  name: Jetalpur
+  kind: area
+  parent: gj/vadodara
+  aliases:
+  - alias: jetalpur
+    scope: gj/vadodara
+- id: gj/gandhinagar/jethalaj
+  name: Jethalaj
+  kind: area
+  parent: gj/gandhinagar
+  aliases:
+  - jethalaj
+- id: gj/rajkot/jetpur
+  name: Jetpur
+  kind: area
+  parent: gj/rajkot
+  aliases:
+  - jetpur
+- id: gj/dahod/jhalod
+  name: Jhalod
+  kind: area
+  parent: gj/dahod
+  aliases:
+  - jhalod
+- id: gj/surat/jiav
+  name: Jiav
+  kind: area
+  parent: gj/surat
+  aliases:
+  - jiav
+- id: gj/anand/jitodia
+  name: Jitodia
+  kind: area
+  parent: gj/anand
+  aliases:
+  - jitodia
+- id: gj/anand/jitodiya-road
+  name: Jitodiya Road
+  kind: area
+  parent: gj/anand
+  aliases:
+  - jitodiya road
+- id: gj/ahmedabad/jodhpur-gam-road
+  name: Jodhpur Gam Road
+  kind: area
+  parent: gj/ahmedabad
+  aliases:
+  - jodhpur gam road
+- id: gj/ahmedabad/jodhpur-village
+  name: Jodhpur Village
+  kind: area
+  parent: gj/ahmedabad
+  aliases:
+  - jodhpur village
+- id: gj/anand/jogni-mata-road
+  name: Jogni Mata Road
+  kind: area
+  parent: gj/anand
+  aliases:
+  - jogni mata road
+- id: gj/surat/jolva
+  name: Jolva
+  kind: area
+  parent: gj/surat
+  aliases:
+  - jolva
+- id: gj/junagadh/joshipura
+  name: Joshipura
+  kind: area
+  parent: gj/junagadh
+  aliases:
+  - joshipura
+- id: gj/surat/jothan
+  name: Jothan
+  kind: area
+  parent: gj/surat
+  aliases:
+  - jothan
+- id: gj/ahmedabad/juda
+  name: Juda
+  kind: area
+  parent: gj/ahmedabad
+  aliases:
+  - juda
+- id: gj/ahmedabad/judges-bunglow-road
+  name: Judges Bunglow Road
+  kind: area
+  parent: gj/ahmedabad
+  aliases:
+  - judges bunglow road
+- id: gj/rajkot/junction-plot
+  name: Junction Plot
+  kind: area
+  parent: gj/rajkot
+  aliases:
+  - junction plot
+- id: gj/navsari/kabilpore
+  name: Kabilpore
+  kind: area
+  parent: gj/navsari
+  aliases:
+  - kabilpore
+- id: gj/vapi/kachigam
+  name: Kachigam
+  kind: area
+  parent: gj/vapi
+  aliases:
+  - kachigam
+- id: gj/ahmedabad/kadi
+  name: Kadi
+  kind: area
+  parent: gj/ahmedabad
+  aliases:
+  - alias: kadi
+    scope: gj/ahmedabad
+- id: gj/mehsana/kadi
+  name: Kadi
+  kind: area
+  parent: gj/mehsana
+  aliases:
+  - alias: kadi
+    scope: gj/mehsana
+- id: gj/ahmedabad/kadi-khoda-road
+  name: Kadi Khoda Road
+  kind: area
+  parent: gj/ahmedabad
+  aliases:
+  - kadi khoda road
+- id: gj/ahmedabad/kadi-road
+  name: Kadi Road
+  kind: area
+  parent: gj/ahmedabad
+  aliases:
+  - kadi road
+- id: gj/surat/kadodar
+  name: Kadodar
+  kind: area
+  parent: gj/surat
+  aliases:
+  - kadodar
+- id: gj/surat/kadodara
+  name: Kadodara
+  kind: area
+  parent: gj/surat
+  aliases:
+  - kadodara
+- id: gj/jamnagar/kailash-nagar
+  name: Kailash Nagar
+  kind: area
+  parent: gj/jamnagar
+  aliases:
+  - alias: kailash nagar
+    scope: gj/jamnagar
+- id: gj/surat/kailash-nagar
+  name: Kailash Nagar
+  kind: area
+  parent: gj/surat
+  aliases:
+  - alias: kailash nagar
+    scope: gj/surat
+- id: gj/valsad/kailash-road
+  name: Kailash Road
+  kind: area
+  parent: gj/valsad
+  aliases:
+  - kailash road
+- id: gj/patan/kakoshi-sidhpur-road
+  name: Kakoshi Sidhpur Road
+  kind: area
+  parent: gj/patan
+  aliases:
+  - kakoshi sidhpur road
+- id: gj/vadodara/kalali
+  name: Kalali
+  kind: area
+  parent: gj/vadodara
+  aliases:
+  - kalali
+- id: gj/vadodara/kalali-road
+  name: Kalali Road
+  kind: area
+  parent: gj/vadodara
+  aliases:
+  - kalali road
+- id: gj/bhavnagar/kalanala
+  name: Kalanala
+  kind: area
+  parent: gj/bhavnagar
+  aliases:
+  - kalanala
+- id: gj/ahmedabad/kalapi-nagar
+  name: Kalapi Nagar
+  kind: area
+  parent: gj/ahmedabad
+  aliases:
+  - kalapi nagar
+- id: gj/jamnagar/kalavad
+  name: Kalavad
+  kind: area
+  parent: gj/jamnagar
+  aliases:
+  - kalavad
+- id: gj/rajkot/kalavad-road
+  name: Kalavad Road
+  kind: area
+  parent: gj/rajkot
+  aliases:
+  - kalavad road
+- id: gj/rajkot/kalawad-road
+  name: Kalawad Road
+  kind: area
+  parent: gj/rajkot
+  aliases:
+  - kalawad road
+- id: gj/navsari/kaliawadi
+  name: Kaliawadi
+  kind: area
+  parent: gj/navsari
+  aliases:
+  - kaliawadi
+- id: gj/bhavnagar/kaliyabid
+  name: Kaliyabid
+  kind: area
+  parent: gj/bhavnagar
+  aliases:
+  - kaliyabid
+- id: gj/ahmedabad/kalupur
+  name: Kalupur
+  kind: area
+  parent: gj/ahmedabad
+  aliases:
+  - kalupur
+- id: gj/ahmedabad/kalupura
+  name: Kalupura
+  kind: area
+  parent: gj/ahmedabad
+  aliases:
+  - kalupura
+- id: gj/junagadh/kalva-chok
+  name: Kalva Chok
+  kind: area
+  parent: gj/junagadh
+  aliases:
+  - kalva chok
+- id: gj/bhavnagar/kalvibid
+  name: Kalvibid
+  kind: area
+  parent: gj/bhavnagar
+  aliases:
+  - kalvibid
+- id: gj/ahmedabad/kalyangadh
+  name: Kalyangadh
+  kind: area
+  parent: gj/ahmedabad
+  aliases:
+  - kalyangadh
+- id: gj/kalol/kalyanpura
+  name: Kalyanpura
+  kind: area
+  parent: gj/kalol
+  aliases:
+  - kalyanpura
+- id: gj/jamnagar/kamdar-colony
+  name: Kamdar Colony
+  kind: area
+  parent: gj/jamnagar
+  aliases:
+  - kamdar colony
+- id: gj/ahmedabad/kameshwar-vihar-satellite
+  name: Kameshwar Vihar Satellite
+  kind: area
+  parent: gj/ahmedabad
+  aliases:
+  - kameshwar vihar satellite
+- id: gj/porbandar/kamla-bagh
+  name: Kamla Bagh
+  kind: area
+  parent: gj/porbandar
+  aliases:
+  - kamla bagh
+- id: gj/vadodara/kamla-nagar
+  name: Kamla Nagar
+  kind: area
+  parent: gj/vadodara
+  aliases:
+  - kamla nagar
+- id: gj/vadodara/kamlapura
+  name: Kamlapura
+  kind: area
+  parent: gj/vadodara
+  aliases:
+  - kamlapura
+- id: gj/surat/kamrej
+  name: Kamrej
+  kind: area
+  parent: gj/surat
+  aliases:
+  - kamrej
+- id: gj/surat/kamrej-char-rasta
+  name: Kamrej Char Rasta
+  kind: area
+  parent: gj/surat
+  aliases:
+  - kamrej char rasta
+- id: gj/surat/kamrej-road
+  name: Kamrej Road
+  kind: area
+  parent: gj/surat
+  aliases:
+  - kamrej road
+- id: gj/ahmedabad/kanbha
+  name: Kanbha
+  kind: area
+  parent: gj/ahmedabad
+  aliases:
+  - kanbha
+- id: gj/vapi/kanchan-nagar
+  name: Kanchan Nagar
+  kind: area
+  parent: gj/vapi
+  aliases:
+  - kanchan nagar
+- id: gj/rajkot/kangsiyali
+  name: Kangsiyali
+  kind: area
+  parent: gj/rajkot
+  aliases:
+  - kangsiyali
+- id: gj/rajkot/kankot
+  name: Kankot
+  kind: area
+  parent: gj/rajkot
+  aliases:
+  - kankot
+- id: gj/mehsana/kansa
+  name: Kansa
+  kind: area
+  parent: gj/mehsana
+  aliases:
+  - kansa
+- id: gj/surat/kansad
+  name: Kansad
+  kind: area
+  parent: gj/surat
+  aliases:
+  - kansad
+- id: gj/valsad/kapadia-chal
+  name: Kapadia Chal
+  kind: area
+  parent: gj/valsad
+  aliases:
+  - kapadia chal
+- id: gj/vadodara/kapurai
+  name: Kapurai
+  kind: area
+  parent: gj/vadodara
+  aliases:
+  - kapurai
+- id: gj/vadodara/kapurai-village
+  name: Kapurai Village
+  kind: area
+  parent: gj/vadodara
+  aliases:
+  - kapurai village
+- id: gj/vadodara/karadiya
+  name: Karadiya
+  kind: area
+  parent: gj/vadodara
+  aliases:
+  - karadiya
+- id: gj/surat/karadva-gam
+  name: Karadva Gam
+  kind: area
+  parent: gj/surat
+  aliases:
+  - karadva gam
+- id: gj/surat/karamala
+  name: Karamala
+  kind: area
+  parent: gj/surat
+  aliases:
+  - karamala
+- id: gj/anand/karamsad
+  name: Karamsad
+  kind: area
+  parent: gj/anand
+  aliases:
+  - karamsad
+- id: gj/anand/karamsad-road
+  name: Karamsad Road
+  kind: area
+  parent: gj/anand
+  aliases:
+  - karamsad road
+- id: gj/rajkot/karan-park
+  name: Karan Park
+  kind: area
+  parent: gj/rajkot
+  aliases:
+  - karan park
+- id: gj/surat/karanj
+  name: Karanj
+  kind: area
+  parent: gj/surat
+  aliases:
+  - karanj
+- id: gj/rajkot/karanpara
+  name: Karanpara
+  kind: area
+  parent: gj/rajkot
+  aliases:
+  - karanpara
+- id: gj/vadodara/kareli-bagh
+  name: Kareli Bagh
+  kind: area
+  parent: gj/vadodara
+  aliases:
+  - kareli bagh
+- id: gj/vadodara/karelibagh
+  name: Karelibagh
+  kind: area
+  parent: gj/vadodara
+  aliases:
+  - karelibagh
+- id: gj/vadodara/karelibaug
+  name: Karelibaug
+  kind: area
+  parent: gj/vadodara
+  aliases:
+  - karelibaug
+- id: gj/surat/karjan
+  name: Karjan
+  kind: area
+  parent: gj/surat
+  aliases:
+  - alias: karjan
+    scope: gj/surat
+- id: gj/vadodara/karjan
+  name: Karjan
+  kind: area
+  parent: gj/vadodara
+  aliases:
+  - alias: karjan
+    scope: gj/vadodara
+- id: gj/ahmedabad/karmchari-nagar
+  name: Karmchari Nagar
+  kind: area
+  parent: gj/ahmedabad
+  aliases:
+  - karmchari nagar
+- id: gj/nadiad/karmvir-nagar
+  name: Karmvir Nagar
+  kind: area
+  parent: gj/nadiad
+  aliases:
+  - karmvir nagar
+- id: gj/ahmedabad/karnavati-club-road
+  name: Karnavati Club Road
+  kind: area
+  parent: gj/ahmedabad
+  aliases:
+  - karnavati club road
+- id: gj/ahmedabad/kasindra
+  name: Kasindra
+  kind: area
+  parent: gj/ahmedabad
+  aliases:
+  - kasindra
+- id: gj/vadodara/kasturba-nagar
+  name: Kasturba Nagar
+  kind: area
+  parent: gj/vadodara
+  aliases:
+  - kasturba nagar
+- id: gj/surat/katar-gam
+  name: Katar Gam
+  kind: area
+  parent: gj/surat
+  aliases:
+  - katar gam
+- id: gj/surat/katargam
+  name: Katargam
+  kind: area
+  parent: gj/surat
+  aliases:
+  - katargam
+- id: gj/surat/kathor
+  name: Kathor
+  kind: area
+  parent: gj/surat
+  aliases:
+  - kathor
+- id: gj/ahmedabad/kathwada
+  name: Kathwada
+  kind: area
+  parent: gj/ahmedabad
+  aliases:
+  - kathwada
+- id: gj/ahmedabad/kathwada-gidc
+  name: Kathwada GIDC
+  kind: area
+  parent: gj/ahmedabad
+  aliases:
+  - kathwada gidc
+- id: gj/ahmedabad/kathwada-road
+  name: Kathwada Road
+  kind: area
+  parent: gj/ahmedabad
+  aliases:
+  - kathwada road
+- id: gj/jamnagar/kaushal-nagar
+  name: Kaushal Nagar
+  kind: area
+  parent: gj/jamnagar
+  aliases:
+  - kaushal nagar
+- id: gj/ahmedabad/kavisha-c3-celebration-city-center-south-bopal
+  name: Kavisha C3 Celebration City Center  South Bopal
+  kind: area
+  parent: gj/ahmedabad
+  aliases:
+  - kavisha c3 celebration city center south bopal
+- id: gj/surat/kawas
+  name: Kawas
+  kind: area
+  parent: gj/surat
+  aliases:
+  - kawas
+- id: gj/ahmedabad/kazipur-dariyapur
+  name: Kazipur Dariyapur
+  kind: area
+  parent: gj/ahmedabad
+  aliases:
+  - kazipur dariyapur
+- id: gj/vadodara/kelanpur
+  name: Kelanpur
+  kind: area
+  parent: gj/vadodara
+  aliases:
+  - kelanpur
+- id: gj/vadodara/kendranagar
+  name: Kendranagar
+  kind: area
+  parent: gj/vadodara
+  aliases:
+  - kendranagar
+- id: gj/ahmedabad/kerala
+  name: Kerala
+  kind: area
+  parent: gj/ahmedabad
+  aliases:
+  - kerala
+- id: gj/ahmedabad/keshav-nagar
+  name: Keshav Nagar
+  kind: area
+  parent: gj/ahmedabad
+  aliases:
+  - alias: keshav nagar
+    scope: gj/ahmedabad
+- id: gj/surat/keshav-nagar
+  name: Keshav Nagar
+  kind: area
+  parent: gj/surat
+  aliases:
+  - alias: keshav nagar
+    scope: gj/surat
+- id: gj/junagadh/keshod
+  name: Keshod
+  kind: area
+  parent: gj/junagadh
+  aliases:
+  - keshod
+- id: gj/rajkot/kevada-vadi
+  name: Kevada Vadi
+  kind: area
+  parent: gj/rajkot
+  aliases:
+  - kevada vadi
+- id: gj/vadodara/kevdabaug
+  name: Kevdabaug
+  kind: area
+  parent: gj/vadodara
+  aliases:
+  - kevdabaug
+- id: gj/rajkot/kewdavadi
+  name: Kewdavadi
+  kind: area
+  parent: gj/rajkot
+  aliases:
+  - kewdavadi
+- id: gj/ahmedabad/khadia
+  name: Khadia
+  kind: area
+  parent: gj/ahmedabad
+  aliases:
+  - khadia
+- id: gj/valsad/khadki
+  name: Khadki
+  kind: area
+  parent: gj/valsad
+  aliases:
+  - alias: khadki
+    scope: gj/valsad
+- id: gj/vapi/khadki
+  name: Khadki
+  kind: area
+  parent: gj/vapi
+  aliases:
+  - alias: khadki
+    scope: gj/vapi
+- id: gj/surat/khadsad
+  name: Khadsad
+  kind: area
+  parent: gj/surat
+  aliases:
+  - khadsad
+- id: gj/navsari/khadsupa
+  name: Khadsupa
+  kind: area
+  parent: gj/navsari
+  aliases:
+  - khadsupa
+- id: gj/ahmedabad/khanpur
+  name: Khanpur
+  kind: area
+  parent: gj/ahmedabad
+  aliases:
+  - alias: khanpur
+    scope: gj/ahmedabad
+- id: gj/vadodara/khanpur
+  name: Khanpur
+  kind: area
+  parent: gj/vadodara
+  aliases:
+  - alias: khanpur
+    scope: gj/vadodara
+- id: gj/vadodara/khatamba
+  name: Khatamba
+  kind: area
+  parent: gj/vadodara
+  aliases:
+  - khatamba
+- id: gj/surat/khatodra-wadi
+  name: Khatodra Wadi
+  kind: area
+  parent: gj/surat
+  aliases:
+  - khatodra wadi
+- id: gj/ahmedabad/khatraj
+  name: Khatraj
+  kind: area
+  parent: gj/ahmedabad
+  aliases:
+  - khatraj
+  listed_under:
+  - gj/gandhinagar
+- id: gj/rajkot/khirasara
+  name: Khirasara
+  kind: area
+  parent: gj/rajkot
+  aliases:
+  - khirasara
+- id: gj/ahmedabad/khodiyar
+  name: Khodiyar
+  kind: area
+  parent: gj/ahmedabad
+  aliases:
+  - khodiyar
+- id: gj/jamnagar/khodiyar-colony
+  name: Khodiyar Colony
+  kind: area
+  parent: gj/jamnagar
+  aliases:
+  - khodiyar colony
+- id: gj/ahmedabad/khodiyar-nagar
+  name: Khodiyar Nagar
+  kind: area
+  parent: gj/ahmedabad
+  aliases:
+  - alias: khodiyar nagar
+    scope: gj/ahmedabad
+- id: gj/vadodara/khodiyar-nagar
+  name: Khodiyar Nagar
+  kind: area
+  parent: gj/vadodara
+  aliases:
+  - alias: khodiyar nagar
+    scope: gj/vadodara
+- id: gj/vapi/khodiyar-nagar
+  name: Khodiyar Nagar
+  kind: area
+  parent: gj/vapi
+  aliases:
+  - alias: khodiyar nagar
+    scope: gj/vapi
+- id: gj/ahmedabad/khokhara
+  name: Khokhara
+  kind: area
+  parent: gj/ahmedabad
+  aliases:
+  - khokhara
+- id: gj/surat/kholvad
+  name: Kholvad
+  kind: area
+  parent: gj/surat
+  aliases:
+  - kholvad
+- id: gj/gandhinagar/khoraj
+  name: Khoraj
+  kind: area
+  parent: gj/gandhinagar
+  aliases:
+  - khoraj
+  listed_under:
+  - gj/ahmedabad
+- id: gj/rajkot/kidwai-nagar
+  name: Kidwai Nagar
+  kind: area
+  parent: gj/rajkot
+  aliases:
+  - kidwai nagar
+- id: gj/surat/kim
+  name: Kim
+  kind: area
+  parent: gj/surat
+  aliases:
+  - kim
+- id: gj/surat/kim-char-rasta
+  name: Kim Char Rasta
+  kind: area
+  parent: gj/surat
+  aliases:
+  - kim char rasta
+- id: gj/rajkot/kishan-para
+  name: Kishan Para
+  kind: area
+  parent: gj/rajkot
+  aliases:
+  - kishan para
+- id: gj/vadodara/kishanwadi
+  name: Kishanwadi
+  kind: area
+  parent: gj/vadodara
+  aliases:
+  - kishanwadi
+- id: gj/ahmedabad/kk-nagar
+  name: KK Nagar
+  kind: area
+  parent: gj/ahmedabad
+  aliases:
+  - kk nagar
+- id: gj/mehsana/kolad
+  name: Kolad
+  kind: area
+  parent: gj/mehsana
+  aliases:
+  - kolad
+- id: gj/ahmedabad/kolat
+  name: Kolat
+  kind: area
+  parent: gj/ahmedabad
+  aliases:
+  - kolat
+- id: gj/gandhinagar/kolavada
+  name: Kolavada
+  kind: area
+  parent: gj/gandhinagar
+  aliases:
+  - kolavada
+- id: gj/vapi/koparli-road
+  name: Koparli Road
+  kind: area
+  parent: gj/vapi
+  aliases:
+  - koparli road
+- id: gj/surat/kosad
+  name: Kosad
+  kind: area
+  parent: gj/surat
+  aliases:
+  - kosad
+- id: gj/surat/kosamba
+  name: Kosamba
+  kind: area
+  parent: gj/surat
+  aliases:
+  - alias: kosamba
+    scope: gj/surat
+- id: gj/valsad/kosamba
+  name: Kosamba
+  kind: area
+  parent: gj/valsad
+  aliases:
+  - alias: kosamba
+    scope: gj/valsad
+- id: gj/vadodara/kotali
+  name: Kotali
+  kind: area
+  parent: gj/vadodara
+  aliases:
+  - kotali
+- id: gj/vadodara/kotambi
+  name: Kotambi
+  kind: area
+  parent: gj/vadodara
+  aliases:
+  - kotambi
+- id: gj/ahmedabad/kotarpur
+  name: Kotarpur
+  kind: area
+  parent: gj/ahmedabad
+  aliases:
+  - kotarpur
+- id: gj/rajkot/kotecha-nagar
+  name: Kotecha Nagar
+  kind: area
+  parent: gj/rajkot
+  aliases:
+  - kotecha nagar
+- id: gj/ahmedabad/koteshwar
+  name: Koteshwar
+  kind: area
+  parent: gj/ahmedabad
+  aliases:
+  - koteshwar
+- id: gj/rajkot/kotharia
+  name: Kotharia
+  kind: area
+  parent: gj/rajkot
+  aliases:
+  - kotharia
+- id: gj/rajkot/kothariya
+  name: Kothariya
+  kind: area
+  parent: gj/rajkot
+  aliases:
+  - kothariya
+- id: gj/rajkot/kothariya-main-road
+  name: Kothariya Main Road
+  kind: area
+  parent: gj/rajkot
+  aliases:
+  - kothariya main road
+- id: gj/vadodara/koyali
+  name: Koyali
+  kind: area
+  parent: gj/vadodara
+  aliases:
+  - koyali
+- id: gj/ahmedabad/krishna-bungalows-1
+  name: Krishna Bungalows 1
+  kind: area
+  parent: gj/ahmedabad
+  aliases:
+  - krishna bungalows 1
+- id: gj/ahmedabad/krishna-nagar
+  name: Krishna Nagar
+  kind: area
+  parent: gj/ahmedabad
+  aliases:
+  - alias: krishna nagar
+    scope: gj/ahmedabad
+- id: gj/bhavnagar/krishna-nagar
+  name: Krishna Nagar
+  kind: area
+  parent: gj/bhavnagar
+  aliases:
+  - alias: krishna nagar
+    scope: gj/bhavnagar
+- id: gj/rajkot/krishna-nagar
+  name: Krishna Nagar
+  kind: area
+  parent: gj/rajkot
+  aliases:
+  - alias: krishna nagar
+    scope: gj/rajkot
+- id: gj/surat/krishna-nagar
+  name: Krishna Nagar
+  kind: area
+  parent: gj/surat
+  aliases:
+  - alias: krishna nagar
+    scope: gj/surat
+- id: gj/ahmedabad/krishna-nagar-saijpur-bogha
+  name: Krishna Nagar Saijpur Bogha
+  kind: area
+  parent: gj/ahmedabad
+  aliases:
+  - krishna nagar saijpur bogha
+- id: gj/ahmedabad/krishna-park-society-nikol
+  name: Krishna Park Society Nikol
+  kind: area
+  parent: gj/ahmedabad
+  aliases:
+  - krishna park society nikol
+- id: gj/vadodara/krishnadham-society
+  name: Krishnadham Society
+  kind: area
+  parent: gj/vadodara
+  aliases:
+  - krishnadham society
+- id: gj/ahmedabad/krishnanagar
+  name: Krishnanagar
+  kind: area
+  parent: gj/ahmedabad
+  aliases:
+  - krishnanagar
+- id: gj/ahmedabad/krupal-pathshala-jodhpur-village
+  name: Krupal Pathshala  Jodhpur Village
+  kind: area
+  parent: gj/ahmedabad
+  aliases:
+  - krupal pathshala jodhpur village
+- id: gj/gandhinagar/kudasan
+  name: Kudasan
+  kind: area
+  parent: gj/gandhinagar
+  aliases:
+  - kudasan
+  listed_under:
+  - gj/ahmedabad
+- id: gj/ahmedabad/kuha
+  name: Kuha
+  kind: area
+  parent: gj/ahmedabad
+  aliases:
+  - kuha
+- id: gj/bhuj/kumbhardi
+  name: Kumbhardi
+  kind: area
+  parent: gj/bhuj
+  aliases:
+  - kumbhardi
+- id: gj/surat/kumbhariya
+  name: Kumbhariya
+  kind: area
+  parent: gj/surat
+  aliases:
+  - kumbhariya
+- id: gj/vadodara/kumetha
+  name: Kumetha
+  kind: area
+  parent: gj/vadodara
+  aliases:
+  - kumetha
+- id: gj/ahmedabad/kunvar
+  name: Kunvar
+  kind: area
+  parent: gj/ahmedabad
+  aliases:
+  - kunvar
+- id: gj/rajkot/kuvadva
+  name: Kuvadva
+  kind: area
+  parent: gj/rajkot
+  aliases:
+  - kuvadva
+- id: gj/rajkot/kuvadva-road
+  name: Kuvadva Road
+  kind: area
+  parent: gj/rajkot
+  aliases:
+  - kuvadva road
+- id: gj/surat/lajpore
+  name: Lajpore
+  kind: area
+  parent: gj/surat
+  aliases:
+  - lajpore
+- id: gj/jamnagar/lakhabawal
+  name: Lakhabawal
+  kind: area
+  parent: gj/jamnagar
+  aliases:
+  - lakhabawal
+- id: gj/ahmedabad/lakshmanpura
+  name: Lakshmanpura
+  kind: area
+  parent: gj/ahmedabad
+  aliases:
+  - lakshmanpura
+- id: gj/rajkot/lakshmiwadi
+  name: Lakshmiwadi
+  kind: area
+  parent: gj/rajkot
+  aliases:
+  - lakshmiwadi
+- id: gj/bhuj/lal-tekri
+  name: Lal Tekri
+  kind: area
+  parent: gj/bhuj
+  aliases:
+  - lal tekri
+- id: gj/ahmedabad/lambha
+  name: Lambha
+  kind: area
+  parent: gj/ahmedabad
+  aliases:
+  - lambha
+- id: gj/ahmedabad/lambha-gam
+  name: Lambha Gam
+  kind: area
+  parent: gj/ahmedabad
+  aliases:
+  - lambha gam
+- id: gj/anand/lambhel
+  name: Lambhel
+  kind: area
+  parent: gj/anand
+  aliases:
+  - lambhel
+- id: gj/anand/lambhvel
+  name: Lambhvel
+  kind: area
+  parent: gj/anand
+  aliases:
+  - lambhvel
+- id: gj/anand/lambhvel-road-vishwakarma-society
+  name: Lambhvel Road Vishwakarma Society
+  kind: area
+  parent: gj/anand
+  aliases:
+  - lambhvel road vishwakarma society
+- id: gj/surat/laskana
+  name: Laskana
+  kind: area
+  parent: gj/surat
+  aliases:
+  - laskana
+- id: gj/rajkot/laxmi-nagar
+  name: Laxmi Nagar
+  kind: area
+  parent: gj/rajkot
+  aliases:
+  - laxmi nagar
+- id: gj/ahmedabad/laxmi-nagar-gujarat-housing-board
+  name: Laxmi Nagar Gujarat Housing Board
+  kind: area
+  parent: gj/ahmedabad
+  aliases:
+  - laxmi nagar gujarat housing board
+- id: gj/ahmedabad/laxmi-nagar-narolgam
+  name: Laxmi Nagar Narolgam
+  kind: area
+  parent: gj/ahmedabad
+  aliases:
+  - laxmi nagar narolgam
+- id: gj/rajkot/laxmi-vadi
+  name: Laxmi Vadi
+  kind: area
+  parent: gj/rajkot
+  aliases:
+  - laxmi vadi
+- id: gj/vadodara/laxmipura
+  name: Laxmipura
+  kind: area
+  parent: gj/vadodara
+  aliases:
+  - laxmipura
+- id: gj/ahmedabad/lekhamba
+  name: Lekhamba
+  kind: area
+  parent: gj/ahmedabad
+  aliases:
+  - lekhamba
+- id: gj/vadodara/lg-nagar
+  name: LG Nagar
+  kind: area
+  parent: gj/vadodara
+  aliases:
+  - lg nagar
+- id: gj/valsad/lilapore
+  name: Lilapore
+  kind: area
+  parent: gj/valsad
+  aliases:
+  - lilapore
+- id: gj/ahmedabad/lilapur
+  name: Lilapur
+  kind: area
+  parent: gj/ahmedabad
+  aliases:
+  - lilapur
+- id: gj/gandhinagar/limbadiya
+  name: Limbadiya
+  kind: area
+  parent: gj/gandhinagar
+  aliases:
+  - limbadiya
+- id: gj/surat/limbayat
+  name: Limbayat
+  kind: area
+  parent: gj/surat
+  aliases:
+  - limbayat
+- id: gj/surendranagar/limbdi
+  name: Limbdi
+  kind: area
+  parent: gj/surendranagar
+  aliases:
+  - limbdi
+- id: gj/vadodara/limda
+  name: Limda
+  kind: area
+  parent: gj/vadodara
+  aliases:
+  - limda
+- id: gj/jamnagar/limda-ln
+  name: Limda Ln
+  kind: area
+  parent: gj/jamnagar
+  aliases:
+  - limda ln
+- id: gj/bharuch/link-road
+  name: Link Road
+  kind: area
+  parent: gj/bharuch
+  aliases:
+  - link road
+- id: gj/ahmedabad/linkin-road
+  name: Linkin Road
+  kind: area
+  parent: gj/ahmedabad
+  aliases:
+  - linkin road
+- id: gj/rajkot/lodhika
+  name: Lodhika
+  kind: area
+  parent: gj/rajkot
+  aliases:
+  - lodhika
+- id: gj/ahmedabad/lothal
+  name: Lothal
+  kind: area
+  parent: gj/ahmedabad
+  aliases:
+  - lothal
+- id: gj/surat/lp-savani
+  name: LP Savani
+  kind: area
+  parent: gj/surat
+  aliases:
+  - lp savani
+- id: gj/godhra/lunawada-road
+  name: Lunawada Road
+  kind: area
+  parent: gj/godhra
+  aliases:
+  - lunawada road
+- id: gj/navsari/lunsikui
+  name: Lunsikui
+  kind: area
+  parent: gj/navsari
+  aliases:
+  - lunsikui
+- id: gj/bhuj/madhapar
+  name: Madhapar
+  kind: area
+  parent: gj/bhuj
+  aliases:
+  - alias: madhapar
+    scope: gj/bhuj
+- id: gj/rajkot/madhapar
+  name: Madhapar
+  kind: area
+  parent: gj/rajkot
+  aliases:
+  - alias: madhapar
+    scope: gj/rajkot
+- id: gj/vadodara/madhavpura
+  name: Madhavpura
+  kind: area
+  parent: gj/vadodara
+  aliases:
+  - madhavpura
+- id: gj/ahmedabad/madhupura
+  name: Madhupura
+  kind: area
+  parent: gj/ahmedabad
+  aliases:
+  - madhupura
+- id: gj/rajkot/madhur-nagar
+  name: Madhur Nagar
+  kind: area
+  parent: gj/rajkot
+  aliases:
+  - madhur nagar
+- id: gj/junagadh/madhuram
+  name: Madhuram
+  kind: area
+  parent: gj/junagadh
+  aliases:
+  - madhuram
+- id: gj/surat/magdall-road
+  name: Magdall Road
+  kind: area
+  parent: gj/surat
+  aliases:
+  - magdall road
+- id: gj/surat/magdalla
+  name: Magdalla
+  kind: area
+  parent: gj/surat
+  aliases:
+  - magdalla
+- id: gj/surat/magob
+  name: Magob
+  kind: area
+  parent: gj/surat
+  aliases:
+  - magob
+- id: gj/ahmedabad/mahadev-nagar
+  name: Mahadev Nagar
+  kind: area
+  parent: gj/ahmedabad
+  aliases:
+  - alias: mahadev nagar
+    scope: gj/ahmedabad
+- id: gj/surat/mahadev-nagar
+  name: Mahadev Nagar
+  kind: area
+  parent: gj/surat
+  aliases:
+  - alias: mahadev nagar
+    scope: gj/surat
+- id: gj/valsad/mahadev-nagar
+  name: Mahadev Nagar
+  kind: area
+  parent: gj/valsad
+  aliases:
+  - alias: mahadev nagar
+    scope: gj/valsad
+- id: gj/vadodara/mahapura
+  name: Mahapura
+  kind: area
+  parent: gj/vadodara
+  aliases:
+  - mahapura
+- id: gj/surat/mahavir-nagar
+  name: Mahavir Nagar
+  kind: area
+  parent: gj/surat
+  aliases:
+  - mahavir nagar
+- id: gj/ahmedabad/mahavir-nagar-society
+  name: Mahavir Nagar Society
+  kind: area
+  parent: gj/ahmedabad
+  aliases:
+  - mahavir nagar society
+- id: gj/ahmedabad/mahavir-nagar-vejalpur
+  name: Mahavir Nagar Vejalpur
+  kind: area
+  parent: gj/ahmedabad
+  aliases:
+  - mahavir nagar vejalpur
+- id: gj/morbi/mahendranagar
+  name: Mahendranagar
+  kind: area
+  parent: gj/morbi
+  aliases:
+  - mahendranagar
+- id: gj/mehsana/mahesana-gidc
+  name: Mahesana GIDC
+  kind: area
+  parent: gj/mehsana
+  aliases:
+  - mahesana gidc
+- id: gj/surat/mahidhar-pur
+  name: Mahidhar Pur
+  kind: area
+  parent: gj/surat
+  aliases:
+  - mahidhar pur
+- id: gj/gandhinagar/mahudi
+  name: Mahudi
+  kind: area
+  parent: gj/gandhinagar
+  aliases:
+  - mahudi
+- id: gj/bhavnagar/mahuva
+  name: Mahuva
+  kind: area
+  parent: gj/bhavnagar
+  aliases:
+  - mahuva
+- id: gj/surat/majura-gate
+  name: Majura Gate
+  kind: area
+  parent: gj/surat
+  aliases:
+  - majura gate
+- id: gj/vadodara/makar-pura
+  name: Makar Pura
+  kind: area
+  parent: gj/vadodara
+  aliases:
+  - makar pura
+- id: gj/ahmedabad/makarba-road
+  name: Makarba Road
+  kind: area
+  parent: gj/ahmedabad
+  aliases:
+  - makarba road
+- id: gj/vadodara/makarpura
+  name: Makarpura
+  kind: area
+  parent: gj/vadodara
+  aliases:
+  - makarpura
+- id: gj/vadodara/makarpura-gidc
+  name: Makarpura GIDC
+  kind: area
+  parent: gj/vadodara
+  aliases:
+  - makarpura gidc
+- id: gj/vadodara/makarpura-road
+  name: Makarpura Road
+  kind: area
+  parent: gj/vadodara
+  aliases:
+  - makarpura road
+- id: gj/bharuch/maktampur-road
+  name: Maktampur Road
+  kind: area
+  parent: gj/bharuch
+  aliases:
+  - maktampur road
+- id: gj/rajkot/malaviya-chowk
+  name: Malaviya Chowk
+  kind: area
+  parent: gj/rajkot
+  aliases:
+  - malaviya chowk
+- id: gj/rajkot/malaviya-nagar
+  name: Malaviya Nagar
+  kind: area
+  parent: gj/rajkot
+  aliases:
+  - malaviya nagar
+- id: gj/mehsana/malgodown
+  name: Malgodown
+  kind: area
+  parent: gj/mehsana
+  aliases:
+  - malgodown
+- id: gj/rajkot/maliyasan
+  name: Maliyasan
+  kind: area
+  parent: gj/rajkot
+  aliases:
+  - maliyasan
+- id: gj/rajkot/malviya-nagar
+  name: Malviya Nagar
+  kind: area
+  parent: gj/rajkot
+  aliases:
+  - malviya nagar
+- id: gj/junagadh/manavadar
+  name: Manavadar
+  kind: area
+  parent: gj/junagadh
+  aliases:
+  - manavadar
+- id: gj/surat/mandvi
+  name: Mandvi
+  kind: area
+  parent: gj/surat
+  aliases:
+  - alias: mandvi
+    scope: gj/surat
+- id: gj/vadodara/mandvi
+  name: Mandvi
+  kind: area
+  parent: gj/vadodara
+  aliases:
+  - alias: mandvi
+    scope: gj/vadodara
+- id: gj/vadodara/maneja
+  name: Maneja
+  kind: area
+  parent: gj/vadodara
+  aliases:
+  - maneja
+- id: gj/vadodara/maneja-crossing-road
+  name: Maneja Crossing Road
+  kind: area
+  parent: gj/vadodara
+  aliases:
+  - maneja crossing road
+- id: gj/ahmedabad/manekbag-society
+  name: Manekbag Society
+  kind: area
+  parent: gj/ahmedabad
+  aliases:
+  - manekbag society
+- id: gj/ahmedabad/manekbaug
+  name: Manekbaug
+  kind: area
+  parent: gj/ahmedabad
+  aliases:
+  - manekbaug
+- id: gj/ahmedabad/mangal-park
+  name: Mangal Park
+  kind: area
+  parent: gj/ahmedabad
+  aliases:
+  - alias: mangal park
+    scope: gj/ahmedabad
+- id: gj/rajkot/mangal-park
+  name: Mangal Park
+  kind: area
+  parent: gj/rajkot
+  aliases:
+  - alias: mangal park
+    scope: gj/rajkot
+- id: gj/navsari/mangaliya-wad
+  name: Mangaliya Wad
+  kind: area
+  parent: gj/navsari
+  aliases:
+  - mangaliya wad
+- id: gj/junagadh/mangnath-road
+  name: Mangnath Road
+  kind: area
+  parent: gj/junagadh
+  aliases:
+  - mangnath road
+- id: gj/rajkot/manhar-plot
+  name: Manhar Plot
+  kind: area
+  parent: gj/rajkot
+  aliases:
+  - manhar plot
+- id: gj/rajkot/manharpur
+  name: Manharpur
+  kind: area
+  parent: gj/rajkot
+  aliases:
+  - manharpur
+- id: gj/rajkot/manharpura-1
+  name: Manharpura 1
+  kind: area
+  parent: gj/rajkot
+  aliases:
+  - manharpura 1
+- id: gj/ahmedabad/maninagar-east
+  name: Maninagar East
+  kind: area
+  parent: gj/ahmedabad
+  aliases:
+  - maninagar east
+- id: gj/ahmedabad/maninagar-west
+  name: Maninagar West
+  kind: area
+  parent: gj/ahmedabad
+  aliases:
+  - maninagar west
+- id: gj/ahmedabad/manipur
+  name: Manipur
+  kind: area
+  parent: gj/ahmedabad
+  aliases:
+  - manipur
+- id: gj/vadodara/manjalpur
+  name: Manjalpur
+  kind: area
+  parent: gj/vadodara
+  aliases:
+  - manjalpur
+- id: gj/nadiad/manjipura
+  name: Manjipura
+  kind: area
+  parent: gj/nadiad
+  aliases:
+  - manjipura
+- id: gj/vadodara/manjusar
+  name: Manjusar
+  kind: area
+  parent: gj/vadodara
+  aliases:
+  - manjusar
+- id: gj/ahmedabad/mankol
+  name: Mankol
+  kind: area
+  parent: gj/ahmedabad
+  aliases:
+  - mankol
+- id: gj/gandhinagar/mansa
+  name: Mansa
+  kind: area
+  parent: gj/gandhinagar
+  aliases:
+  - mansa
+  listed_under:
+  - gj/ahmedabad
+- id: gj/kalol/mansa-kalol-road
+  name: Mansa Kalol Road
+  kind: area
+  parent: gj/kalol
+  aliases:
+  - mansa kalol road
+- id: gj/gandhinagar/mansa-road
+  name: Mansa Road
+  kind: area
+  parent: gj/gandhinagar
+  aliases:
+  - mansa road
+- id: gj/navsari/maroli
+  name: Maroli
+  kind: area
+  parent: gj/navsari
+  aliases:
+  - alias: maroli
+    scope: gj/navsari
+- id: gj/surat/maroli
+  name: Maroli
+  kind: area
+  parent: gj/surat
+  aliases:
+  - alias: maroli
+    scope: gj/surat
+- id: gj/surat/maroli-ubhrat-road
+  name: Maroli Ubhrat Road
+  kind: area
+  parent: gj/surat
+  aliases:
+  - maroli ubhrat road
+- id: gj/bharuch/maruti-nagar
+  name: Maruti Nagar
+  kind: area
+  parent: gj/bharuch
+  aliases:
+  - alias: maruti nagar
+    scope: gj/bharuch
+- id: gj/rajkot/maruti-nagar
+  name: Maruti Nagar
+  kind: area
+  parent: gj/rajkot
+  aliases:
+  - alias: maruti nagar
+    scope: gj/rajkot
+- id: gj/vadodara/maruti-nagar
+  name: Maruti Nagar
+  kind: area
+  parent: gj/vadodara
+  aliases:
+  - alias: maruti nagar
+    scope: gj/vadodara
+- id: gj/surat/masma
+  name: Masma
+  kind: area
+  parent: gj/surat
+  aliases:
+  - masma
+- id: gj/rajkot/master-society
+  name: Master Society
+  kind: area
+  parent: gj/rajkot
+  aliases:
+  - master society
+- id: gj/rajkot/mavadi-plot
+  name: Mavadi Plot
+  kind: area
+  parent: gj/rajkot
+  aliases:
+  - mavadi plot
+- id: gj/rajkot/mavdi
+  name: Mavdi
+  kind: area
+  parent: gj/rajkot
+  aliases:
+  - mavdi
+- id: gj/rajkot/mavdi-chowkdi
+  name: Mavdi Chowkdi
+  kind: area
+  parent: gj/rajkot
+  aliases:
+  - mavdi chowkdi
+- id: gj/rajkot/mavdi-village
+  name: Mavdi Village
+  kind: area
+  parent: gj/rajkot
+  aliases:
+  - mavdi village
+- id: gj/anand/mayfair-road
+  name: Mayfair Road
+  kind: area
+  parent: gj/anand
+  aliases:
+  - mayfair road
+- id: gj/mehsana/medha
+  name: Medha
+  kind: area
+  parent: gj/mehsana
+  aliases:
+  - medha
+- id: gj/ahmedabad/meghaninagar
+  name: Meghaninagar
+  kind: area
+  parent: gj/ahmedabad
+  aliases:
+  - meghaninagar
+- id: gj/gandhidham/meghpar-borichi
+  name: Meghpar Borichi
+  kind: area
+  parent: gj/gandhidham
+  aliases:
+  - meghpar borichi
+- id: gj/jamnagar/mehul-nagar
+  name: Mehul Nagar
+  kind: area
+  parent: gj/jamnagar
+  aliases:
+  - alias: mehul nagar
+    scope: gj/jamnagar
+- id: gj/rajkot/mehul-nagar
+  name: Mehul Nagar
+  kind: area
+  parent: gj/rajkot
+  aliases:
+  - alias: mehul nagar
+    scope: gj/rajkot
+- id: gj/ahmedabad/metal
+  name: Metal
+  kind: area
+  parent: gj/ahmedabad
+  aliases:
+  - metal
+- id: gj/rajkot/metoda
+  name: Metoda
+  kind: area
+  parent: gj/rajkot
+  aliases:
+  - metoda
+- id: gj/junagadh/mg-road
+  name: MG Road
+  kind: area
+  parent: gj/junagadh
+  aliases:
+  - alias: mg road
+    scope: gj/junagadh
+- id: gj/porbandar/mg-road
+  name: MG Road
+  kind: area
+  parent: gj/porbandar
+  aliases:
+  - alias: mg road
+    scope: gj/porbandar
+- id: gj/rajkot/millpara
+  name: Millpara
+  kind: area
+  parent: gj/rajkot
+  aliases:
+  - millpara
+- id: gj/bhuj/mirjapar
+  name: Mirjapar
+  kind: area
+  parent: gj/bhuj
+  aliases:
+  - mirjapar
+- id: gj/bhuj/mirzapar-bypass-road
+  name: Mirzapar Bypass Road
+  kind: area
+  parent: gj/bhuj
+  aliases:
+  - mirzapar bypass road
+- id: gj/rajkot/mochi-nagar
+  name: Mochi Nagar
+  kind: area
+  parent: gj/rajkot
+  aliases:
+  - mochi nagar
+- id: gj/ahmedabad/modasar
+  name: Modasar
+  kind: area
+  parent: gj/ahmedabad
+  aliases:
+  - modasar
+- id: gj/bharuch/moficer-jin-compound
+  name: Moficer Jin Compound
+  kind: area
+  parent: gj/bharuch
+  aliases:
+  - moficer jin compound
+- id: gj/valsad/mograwadi
+  name: Mograwadi
+  kind: area
+  parent: gj/valsad
+  aliases:
+  - mograwadi
+- id: gj/anand/mogri
+  name: Mogri
+  kind: area
+  parent: gj/anand
+  aliases:
+  - mogri
+- id: gj/gandhinagar/mokhasan
+  name: Mokhasan
+  kind: area
+  parent: gj/gandhinagar
+  aliases:
+  - mokhasan
+- id: gj/ahmedabad/moraiya
+  name: Moraiya
+  kind: area
+  parent: gj/ahmedabad
+  aliases:
+  - moraiya
+- id: gj/ahmedabad/moriaya-gam-road
+  name: Moriaya Gam Road
+  kind: area
+  parent: gj/ahmedabad
+  aliases:
+  - moriaya gam road
+- id: gj/vadodara/morlipura
+  name: Morlipura
+  kind: area
+  parent: gj/vadodara
+  aliases:
+  - morlipura
+- id: gj/anand/mota-bazar
+  name: Mota Bazar
+  kind: area
+  parent: gj/anand
+  aliases:
+  - mota bazar
+- id: gj/rajkot/mota-mava
+  name: Mota Mava
+  kind: area
+  parent: gj/rajkot
+  aliases:
+  - mota mava
+- id: gj/surat/mota-varachha
+  name: Mota Varachha
+  kind: area
+  parent: gj/surat
+  aliases:
+  - mota varachha
+- id: gj/ahmedabad/motera-koteshwar-road
+  name: Motera Koteshwar Road
+  kind: area
+  parent: gj/ahmedabad
+  aliases:
+  - motera koteshwar road
+- id: gj/ahmedabad/motera-road
+  name: Motera Road
+  kind: area
+  parent: gj/ahmedabad
+  aliases:
+  - motera road
+- id: gj/ahmedabad/motera-stadium-road
+  name: Motera Stadium Road
+  kind: area
+  parent: gj/ahmedabad
+  aliases:
+  - motera stadium road
+- id: gj/junagadh/moti-baug
+  name: Moti Baug
+  kind: area
+  parent: gj/junagadh
+  aliases:
+  - moti baug
+- id: gj/ahmedabad/moti-devati
+  name: Moti Devati
+  kind: area
+  parent: gj/ahmedabad
+  aliases:
+  - moti devati
+- id: gj/ahmedabad/moti-devti
+  name: Moti Devti
+  kind: area
+  parent: gj/ahmedabad
+  aliases:
+  - moti devti
+- id: gj/vadodara/moti-nagar
+  name: Moti Nagar
+  kind: area
+  parent: gj/vadodara
+  aliases:
+  - moti nagar
+- id: gj/junagadh/moti-palace-twp
+  name: Moti Palace Twp
+  kind: area
+  parent: gj/junagadh
+  aliases:
+  - moti palace twp
+- id: gj/ahmedabad/motidevti
+  name: Motidevti
+  kind: area
+  parent: gj/ahmedabad
+  aliases:
+  - motidevti
+- id: gj/ahmedabad/motinagar
+  name: Motinagar
+  kind: area
+  parent: gj/ahmedabad
+  aliases:
+  - motinagar
+- id: gj/vadodara/muj-mahuda
+  name: Muj Mahuda
+  kind: area
+  parent: gj/vadodara
+  aliases:
+  - muj mahuda
+- id: gj/vadodara/mujmahuda
+  name: Mujmahuda
+  kind: area
+  parent: gj/vadodara
+  aliases:
+  - mujmahuda
+- id: gj/surat/muktanand-nagar
+  name: Muktanand Nagar
+  kind: area
+  parent: gj/surat
+  aliases:
+  - muktanand nagar
+- id: gj/ahmedabad/mumatpura
+  name: Mumatpura
+  kind: area
+  parent: gj/ahmedabad
+  aliases:
+  - mumatpura
+- id: gj/ahmedabad/mumatpura-karnavati-club-road
+  name: Mumatpura Karnavati Club Road
+  kind: area
+  parent: gj/ahmedabad
+  aliases:
+  - mumatpura karnavati club road
+- id: gj/gandhidham/mundra
+  name: Mundra
+  kind: area
+  parent: gj/gandhidham
+  aliases:
+  - mundra
+- id: gj/rajkot/munjka
+  name: Munjka
+  kind: area
+  parent: gj/rajkot
+  aliases:
+  - munjka
+- id: gj/ahmedabad/muthia
+  name: Muthia
+  kind: area
+  parent: gj/ahmedabad
+  aliases:
+  - muthia
+- id: gj/ahmedabad/muthiya
+  name: Muthiya
+  kind: area
+  parent: gj/ahmedabad
+  aliases:
+  - muthiya
+- id: gj/mehsana/nagalpur
+  name: Nagalpur
+  kind: area
+  parent: gj/mehsana
+  aliases:
+  - nagalpur
+- id: gj/jamnagar/naghedi
+  name: Naghedi
+  kind: area
+  parent: gj/jamnagar
+  aliases:
+  - naghedi
+- id: gj/ahmedabad/nalsarovar
+  name: Nalsarovar
+  kind: area
+  parent: gj/ahmedabad
+  aliases:
+  - nalsarovar
+- id: gj/vapi/namdha
+  name: Namdha
+  kind: area
+  parent: gj/vapi
+  aliases:
+  - namdha
+- id: gj/surat/nan-pura
+  name: Nan Pura
+  kind: area
+  parent: gj/surat
+  aliases:
+  - nan pura
+- id: gj/ahmedabad/nana-chiloda
+  name: Nana Chiloda
+  kind: area
+  parent: gj/ahmedabad
+  aliases:
+  - nana chiloda
+- id: gj/rajkot/nana-mava
+  name: Nana Mava
+  kind: area
+  parent: gj/rajkot
+  aliases:
+  - nana mava
+- id: gj/rajkot/nana-mava-road
+  name: Nana Mava Road
+  kind: area
+  parent: gj/rajkot
+  aliases:
+  - nana mava road
+- id: gj/surat/nana-varachha
+  name: Nana Varachha
+  kind: area
+  parent: gj/surat
+  aliases:
+  - nana varachha
+- id: gj/valsad/nanakwada
+  name: Nanakwada
+  kind: area
+  parent: gj/valsad
+  aliases:
+  - nanakwada
+- id: gj/jamnagar/nandanvan-society-jamnagar
+  name: Nandanvan Society Jamnagar
+  kind: area
+  parent: gj/jamnagar
+  aliases:
+  - nandanvan society jamnagar
+- id: gj/bharuch/nandelav
+  name: Nandelav
+  kind: area
+  parent: gj/bharuch
+  aliases:
+  - nandelav
+- id: gj/vadodara/nani-bapod
+  name: Nani Bapod
+  kind: area
+  parent: gj/vadodara
+  aliases:
+  - nani bapod
+- id: gj/ahmedabad/nani-devati
+  name: Nani Devati
+  kind: area
+  parent: gj/ahmedabad
+  aliases:
+  - nani devati
+- id: gj/anand/nanikhodiyar
+  name: Nanikhodiyar
+  kind: area
+  parent: gj/anand
+  aliases:
+  - nanikhodiyar
+- id: gj/surat/nanpura
+  name: Nanpura
+  kind: area
+  parent: gj/surat
+  aliases:
+  - nanpura
+- id: gj/ahmedabad/narayan-nagar
+  name: Narayan Nagar
+  kind: area
+  parent: gj/ahmedabad
+  aliases:
+  - alias: narayan nagar
+    scope: gj/ahmedabad
+- id: gj/rajkot/narayan-nagar
+  name: Narayan Nagar
+  kind: area
+  parent: gj/rajkot
+  aliases:
+  - alias: narayan nagar
+    scope: gj/rajkot
+- id: gj/ahmedabad/naroda-patiya
+  name: Naroda Patiya
+  kind: area
+  parent: gj/ahmedabad
+  aliases:
+  - naroda patiya
+- id: gj/ahmedabad/naroda-road
+  name: Naroda Road
+  kind: area
+  parent: gj/ahmedabad
+  aliases:
+  - naroda road
+- id: gj/ahmedabad/narol-road
+  name: Narol Road
+  kind: area
+  parent: gj/ahmedabad
+  aliases:
+  - narol road
+- id: gj/ahmedabad/narol-vatva-road
+  name: Narol Vatva Road
+  kind: area
+  parent: gj/ahmedabad
+  aliases:
+  - narol vatva road
+- id: gj/ahmedabad/narolgam
+  name: Narolgam
+  kind: area
+  parent: gj/ahmedabad
+  aliases:
+  - narolgam
+- id: gj/surat/narthan
+  name: Narthan
+  kind: area
+  parent: gj/surat
+  aliases:
+  - narthan
+- id: gj/vadodara/nava-bazar
+  name: Nava Bazar
+  kind: area
+  parent: gj/vadodara
+  aliases:
+  - nava bazar
+- id: gj/ahmedabad/nava-naroda
+  name: Nava Naroda
+  kind: area
+  parent: gj/ahmedabad
+  aliases:
+  - nava naroda
+- id: gj/ahmedabad/nava-vadaj
+  name: Nava Vadaj
+  kind: area
+  parent: gj/ahmedabad
+  aliases:
+  - nava vadaj
+- id: gj/ahmedabad/nava-vadaj-road
+  name: Nava Vadaj Road
+  kind: area
+  parent: gj/ahmedabad
+  aliases:
+  - nava vadaj road
+- id: gj/ahmedabad/nava-wadaj
+  name: Nava Wadaj
+  kind: area
+  parent: gj/ahmedabad
+  aliases:
+  - nava wadaj
+- id: gj/rajkot/navagam
+  name: Navagam
+  kind: area
+  parent: gj/rajkot
+  aliases:
+  - alias: navagam
+    scope: gj/rajkot
+- id: gj/surat/navagam
+  name: Navagam
+  kind: area
+  parent: gj/surat
+  aliases:
+  - alias: navagam
+    scope: gj/surat
+- id: gj/anand/navakhal
+  name: Navakhal
+  kind: area
+  parent: gj/anand
+  aliases:
+  - navakhal
+- id: gj/rajkot/naval-nagar
+  name: Naval Nagar
+  kind: area
+  parent: gj/rajkot
+  aliases:
+  - naval nagar
+- id: gj/vadodara/navapura
+  name: Navapura
+  kind: area
+  parent: gj/vadodara
+  aliases:
+  - navapura
+- id: gj/ahmedabad/navarangpura
+  name: Navarangpura
+  kind: area
+  parent: gj/ahmedabad
+  aliases:
+  - navarangpura
+- id: gj/surat/navsari-gandevi-road
+  name: Navsari Gandevi Road
+  kind: area
+  parent: gj/surat
+  aliases:
+  - navsari gandevi road
+- id: gj/surat/navsari-maroli-main-road
+  name: Navsari Maroli Main road
+  kind: area
+  parent: gj/surat
+  aliases:
+  - navsari maroli main road
+- id: gj/surat/navyug-college
+  name: NavYug College
+  kind: area
+  parent: gj/surat
+  aliases:
+  - navyug college
+- id: gj/anand/nddb-jagnath-road
+  name: NDDB-Jagnath Road
+  kind: area
+  parent: gj/anand
+  aliases:
+  - nddb jagnath road
+- id: gj/vadodara/nehru-chacha-nagar
+  name: Nehru Chacha Nagar
+  kind: area
+  parent: gj/vadodara
+  aliases:
+  - nehru chacha nagar
+- id: gj/ahmedabad/nehru-nagar
+  name: Nehru Nagar
+  kind: area
+  parent: gj/ahmedabad
+  aliases:
+  - alias: nehru nagar
+    scope: gj/ahmedabad
+- id: gj/rajkot/nehru-nagar
+  name: Nehru Nagar
+  kind: area
+  parent: gj/rajkot
+  aliases:
+  - alias: nehru nagar
+    scope: gj/rajkot
+- id: gj/ahmedabad/nehru-nagar-ambawadi
+  name: Nehru Nagar Ambawadi
+  kind: area
+  parent: gj/ahmedabad
+  aliases:
+  - nehru nagar ambawadi
+- id: gj/ahmedabad/nehru-nagar-amraiwadi
+  name: Nehru Nagar Amraiwadi
+  kind: area
+  parent: gj/ahmedabad
+  aliases:
+  - nehru nagar amraiwadi
+- id: gj/ahmedabad/nehru-park
+  name: Nehru Park
+  kind: area
+  parent: gj/ahmedabad
+  aliases:
+  - nehru park
+- id: gj/ahmedabad/nesda
+  name: Nesda
+  kind: area
+  parent: gj/ahmedabad
+  aliases:
+  - nesda
+- id: gj/vadodara/new-alkapuri
+  name: New Alkapuri
+  kind: area
+  parent: gj/vadodara
+  aliases:
+  - new alkapuri
+- id: gj/surat/new-althan
+  name: New Althan
+  kind: area
+  parent: gj/surat
+  aliases:
+  - new althan
+- id: gj/ahmedabad/new-cg-road
+  name: New CG Road
+  kind: area
+  parent: gj/ahmedabad
+  aliases:
+  - new cg road
+- id: gj/surat/new-city-light
+  name: New City Light
+  kind: area
+  parent: gj/surat
+  aliases:
+  - new city light
+- id: gj/surat/new-citylight
+  name: New citylight
+  kind: area
+  parent: gj/surat
+  aliases:
+  - new citylight
+- id: gj/vadodara/new-gotri
+  name: New Gotri
+  kind: area
+  parent: gj/vadodara
+  aliases:
+  - new gotri
+- id: gj/rajkot/new-jagnath
+  name: New Jagnath
+  kind: area
+  parent: gj/rajkot
+  aliases:
+  - new jagnath
+- id: gj/vadodara/new-kareli-baug
+  name: New Kareli Baug
+  kind: area
+  parent: gj/vadodara
+  aliases:
+  - new kareli baug
+- id: gj/vadodara/new-karelibaug
+  name: New Karelibaug
+  kind: area
+  parent: gj/vadodara
+  aliases:
+  - new karelibaug
+- id: gj/ahmedabad/new-maninagar
+  name: New Maninagar
+  kind: area
+  parent: gj/ahmedabad
+  aliases:
+  - new maninagar
+- id: gj/jamnagar/new-mehul-nagar
+  name: New Mehul Nagar
+  kind: area
+  parent: gj/jamnagar
+  aliases:
+  - new mehul nagar
+- id: gj/ahmedabad/new-naroda
+  name: New Naroda
+  kind: area
+  parent: gj/ahmedabad
+  aliases:
+  - new naroda
+- id: gj/ahmedabad/new-ranip
+  name: New Ranip
+  kind: area
+  parent: gj/ahmedabad
+  aliases:
+  - new ranip
+- id: gj/vadodara/new-sama
+  name: New Sama
+  kind: area
+  parent: gj/vadodara
+  aliases:
+  - new sama
+- id: gj/vadodara/new-sama-road
+  name: New Sama Road
+  kind: area
+  parent: gj/vadodara
+  aliases:
+  - new sama road
+- id: gj/vadodara/new-sama-road-chanakyapuri-society
+  name: New Sama Road Chanakyapuri Society
+  kind: area
+  parent: gj/vadodara
+  aliases:
+  - new sama road chanakyapuri society
+- id: gj/ahmedabad/new-vadaj
+  name: New Vadaj
+  kind: area
+  parent: gj/ahmedabad
+  aliases:
+  - new vadaj
+- id: gj/ahmedabad/new-vatva-road
+  name: New Vatva Road
+  kind: area
+  parent: gj/ahmedabad
+  aliases:
+  - new vatva road
+- id: gj/vadodara/new-vip-road
+  name: New VIP Road
+  kind: area
+  parent: gj/vadodara
+  aliases:
+  - new vip road
+- id: gj/vadodara/new-vip-road-area
+  name: New VIP Road Area
+  kind: area
+  parent: gj/vadodara
+  aliases:
+  - new vip road area
+- id: gj/vadodara/new-vip-road-baikunth
+  name: New VIP Road Baikunth
+  kind: area
+  parent: gj/vadodara
+  aliases:
+  - new vip road baikunth
+- id: gj/ahmedabad/nicol-gam
+  name: Nicol Gam
+  kind: area
+  parent: gj/ahmedabad
+  aliases:
+  - nicol gam
+- id: gj/ahmedabad/nidhraad
+  name: Nidhraad
+  kind: area
+  parent: gj/ahmedabad
+  aliases:
+  - nidhraad
+- id: gj/ahmedabad/nigam-nagar
+  name: Nigam Nagar
+  kind: area
+  parent: gj/ahmedabad
+  aliases:
+  - nigam nagar
+- id: gj/ahmedabad/nikol-gam-road
+  name: Nikol Gam Road
+  kind: area
+  parent: gj/ahmedabad
+  aliases:
+  - nikol gam road
+- id: gj/ahmedabad/nikol-naroda-road
+  name: Nikol Naroda Road
+  kind: area
+  parent: gj/ahmedabad
+  aliases:
+  - nikol naroda road
+- id: gj/vadodara/nilamber-palms
+  name: Nilamber Palms
+  kind: area
+  parent: gj/vadodara
+  aliases:
+  - nilamber palms
+- id: gj/vadodara/nimeta
+  name: Nimeta
+  kind: area
+  parent: gj/vadodara
+  aliases:
+  - nimeta
+- id: gj/vadodara/nizampur
+  name: Nizampur
+  kind: area
+  parent: gj/vadodara
+  aliases:
+  - nizampur
+- id: gj/vadodara/nizampura
+  name: Nizampura
+  kind: area
+  parent: gj/vadodara
+  aliases:
+  - nizampura
+- id: gj/vadodara/nizampura-main-road
+  name: Nizampura Main Road
+  kind: area
+  parent: gj/vadodara
+  aliases:
+  - nizampura main road
+- id: gj/ahmedabad/noble-nagar-tenament
+  name: Noble Nagar Tenament
+  kind: area
+  parent: gj/ahmedabad
+  aliases:
+  - noble nagar tenament
+- id: gj/ahmedabad/north-bopal
+  name: North Bopal
+  kind: area
+  parent: gj/ahmedabad
+  aliases:
+  - north bopal
+- id: gj/anand/ode
+  name: Ode
+  kind: area
+  parent: gj/anand
+  aliases:
+  - ode
+- id: gj/ahmedabad/ognaj
+  name: Ognaj
+  kind: area
+  parent: gj/ahmedabad
+  aliases:
+  - ognaj
+- id: gj/ahmedabad/ognaj-gota-road
+  name: Ognaj Gota Road
+  kind: area
+  parent: gj/ahmedabad
+  aliases:
+  - ognaj gota road
+- id: gj/bhuj/old-dhatia-falia
+  name: Old Dhatia Falia
+  kind: area
+  parent: gj/bhuj
+  aliases:
+  - old dhatia falia
+- id: gj/morbi/old-morbi
+  name: Old Morbi
+  kind: area
+  parent: gj/morbi
+  aliases:
+  - old morbi
+- id: gj/vadodara/old-padra-road
+  name: Old Padra Road
+  kind: area
+  parent: gj/vadodara
+  aliases:
+  - old padra road
+- id: gj/vadodara/old-padra-road-akota
+  name: Old Padra Road Akota
+  kind: area
+  parent: gj/vadodara
+  aliases:
+  - old padra road akota
+- id: gj/ahmedabad/old-wadaj
+  name: Old Wadaj
+  kind: area
+  parent: gj/ahmedabad
+  aliases:
+  - old wadaj
+- id: gj/rajkot/old-walled-city
+  name: Old Walled City
+  kind: area
+  parent: gj/rajkot
+  aliases:
+  - old walled city
+- id: gj/surat/olpad
+  name: Olpad
+  kind: area
+  parent: gj/surat
+  aliases:
+  - olpad
+- id: gj/surat/olpad-sayan-road
+  name: Olpad Sayan Road
+  kind: area
+  parent: gj/surat
+  aliases:
+  - olpad sayan road
+- id: gj/rajkot/om-nagar-park-b
+  name: Om Nagar Park-B
+  kind: area
+  parent: gj/rajkot
+  aliases:
+  - om nagar park b
+- id: gj/vadodara/padra
+  name: Padra
+  kind: area
+  parent: gj/vadodara
+  aliases:
+  - padra
+- id: gj/vadodara/padra-road
+  name: Padra Road
+  kind: area
+  parent: gj/vadodara
+  aliases:
+  - padra road
+- id: gj/surat/pal
+  name: Pal
+  kind: area
+  parent: gj/surat
+  aliases:
+  - pal
+- id: gj/surat/pal-gam
+  name: Pal Gam
+  kind: area
+  parent: gj/surat
+  aliases:
+  - pal gam
+- id: gj/surat/pal-road
+  name: Pal Road
+  kind: area
+  parent: gj/surat
+  aliases:
+  - pal road
+- id: gj/gandhinagar/palaj
+  name: Palaj
+  kind: area
+  parent: gj/gandhinagar
+  aliases:
+  - palaj
+- id: gj/surat/palan-pur-patiya
+  name: Palan Pur Patiya
+  kind: area
+  parent: gj/surat
+  aliases:
+  - palan pur patiya
+- id: gj/surat/palanpur-gam
+  name: Palanpur Gam
+  kind: area
+  parent: gj/surat
+  aliases:
+  - palanpur gam
+- id: gj/surat/palanpur-jakatnaka
+  name: Palanpur Jakatnaka
+  kind: area
+  parent: gj/surat
+  aliases:
+  - palanpur jakatnaka
+- id: gj/ahmedabad/paldi-road
+  name: Paldi Road
+  kind: area
+  parent: gj/ahmedabad
+  aliases:
+  - paldi road
+- id: gj/bharuch/palej
+  name: Palej
+  kind: area
+  parent: gj/bharuch
+  aliases:
+  - palej
+- id: gj/surat/pali
+  name: Pali
+  kind: area
+  parent: gj/surat
+  aliases:
+  - pali
+- id: gj/valsad/pali-hill
+  name: Pali Hill
+  kind: area
+  parent: gj/valsad
+  aliases:
+  - pali hill
+- id: gj/gandhinagar/palodia
+  name: Palodia
+  kind: area
+  parent: gj/gandhinagar
+  aliases:
+  - palodia
+  listed_under:
+  - gj/ahmedabad
+- id: gj/kalol/palsana
+  name: Palsana
+  kind: area
+  parent: gj/kalol
+  aliases:
+  - alias: palsana
+    scope: gj/kalol
+- id: gj/surat/palsana
+  name: Palsana
+  kind: area
+  parent: gj/surat
+  aliases:
+  - alias: palsana
+    scope: gj/surat
+- id: gj/porbandar/panch-hatdi
+  name: Panch Hatdi
+  kind: area
+  parent: gj/porbandar
+  aliases:
+  - panch hatdi
+- id: gj/morbi/panchasar-road
+  name: Panchasar Road
+  kind: area
+  parent: gj/morbi
+  aliases:
+  - panchasar road
+- id: gj/jamnagar/panchavati
+  name: Panchavati
+  kind: area
+  parent: gj/jamnagar
+  aliases:
+  - panchavati
+- id: gj/ahmedabad/panchavati-society
+  name: Panchavati Society
+  kind: area
+  parent: gj/ahmedabad
+  aliases:
+  - panchavati society
+- id: gj/godhra/panchmahal
+  name: Panchmahal
+  kind: area
+  parent: gj/godhra
+  aliases:
+  - panchmahal
+- id: gj/rajkot/panchnath-plot
+  name: Panchnath Plot
+  kind: area
+  parent: gj/rajkot
+  aliases:
+  - panchnath plot
+- id: gj/kalol/panchvati
+  name: Panchvati
+  kind: area
+  parent: gj/kalol
+  aliases:
+  - alias: panchvati
+    scope: gj/kalol
+- id: gj/vadodara/panchvati
+  name: Panchvati
+  kind: area
+  parent: gj/vadodara
+  aliases:
+  - alias: panchvati
+    scope: gj/vadodara
+- id: gj/surat/pandesara
+  name: Pandesara
+  kind: area
+  parent: gj/surat
+  aliases:
+  - pandesara
+- id: gj/vadodara/pani-gate
+  name: Pani Gate
+  kind: area
+  parent: gj/vadodara
+  aliases:
+  - pani gate
+- id: gj/ahmedabad/panjara-pole
+  name: Panjara Pole
+  kind: area
+  parent: gj/ahmedabad
+  aliases:
+  - panjara pole
+- id: gj/ahmedabad/panjrapole
+  name: Panjrapole
+  kind: area
+  parent: gj/ahmedabad
+  aliases:
+  - panjrapole
+- id: gj/surat/pankaj-nagar
+  name: Pankaj nagar
+  kind: area
+  parent: gj/surat
+  aliases:
+  - pankaj nagar
+- id: gj/kalol/pansar-road
+  name: Pansar Road
+  kind: area
+  parent: gj/kalol
+  aliases:
+  - pansar road
+- id: gj/bhavnagar/panwadi
+  name: Panwadi
+  kind: area
+  parent: gj/bhavnagar
+  aliases:
+  - panwadi
+- id: gj/ahmedabad/paras-3
+  name: Paras 3
+  kind: area
+  parent: gj/ahmedabad
+  aliases:
+  - paras 3
+- id: gj/ahmedabad/paras-nagar-isanpur
+  name: Paras Nagar Isanpur
+  kind: area
+  parent: gj/ahmedabad
+  aliases:
+  - paras nagar isanpur
+- id: gj/rajkot/paras-society
+  name: Paras Society
+  kind: area
+  parent: gj/rajkot
+  aliases:
+  - paras society
+- id: gj/rajkot/pardi
+  name: Pardi
+  kind: area
+  parent: gj/rajkot
+  aliases:
+  - alias: pardi
+    scope: gj/rajkot
+- id: gj/valsad/pardi
+  name: Pardi
+  kind: area
+  parent: gj/valsad
+  aliases:
+  - alias: pardi
+    scope: gj/valsad
+- id: gj/surat/pardi-kande
+  name: Pardi Kande
+  kind: area
+  parent: gj/surat
+  aliases:
+  - pardi kande
+- id: gj/valsad/pardi-parnera
+  name: Pardi Parnera
+  kind: area
+  parent: gj/valsad
+  aliases:
+  - pardi parnera
+- id: gj/valsad/pardi-sandhpor
+  name: Pardi Sandhpor
+  kind: area
+  parent: gj/valsad
+  aliases:
+  - pardi sandhpor
+- id: gj/vadodara/paris-nagar
+  name: Paris Nagar
+  kind: area
+  parent: gj/vadodara
+  aliases:
+  - paris nagar
+- id: gj/jamnagar/park-colony
+  name: Park Colony
+  kind: area
+  parent: gj/jamnagar
+  aliases:
+  - park colony
+- id: gj/surat/parley-point
+  name: Parley Point
+  kind: area
+  parent: gj/surat
+  aliases:
+  - parley point
+- id: gj/valsad/parnera-pardi
+  name: Parnera Pardi
+  kind: area
+  parent: gj/valsad
+  aliases:
+  - parnera pardi
+- id: gj/rajkot/parsana-nagar
+  name: Parsana Nagar
+  kind: area
+  parent: gj/rajkot
+  aliases:
+  - parsana nagar
+- id: gj/rajkot/parsanna-nagar
+  name: Parsanna Nagar
+  kind: area
+  parent: gj/rajkot
+  aliases:
+  - parsanna nagar
+- id: gj/ahmedabad/part-1-vejalpur
+  name: Part 1 Vejalpur
+  kind: area
+  parent: gj/ahmedabad
+  aliases:
+  - part 1 vejalpur
+- id: gj/navsari/parujan
+  name: Parujan
+  kind: area
+  parent: gj/navsari
+  aliases:
+  - parujan
+- id: gj/surat/parvat-gam
+  name: Parvat Gam
+  kind: area
+  parent: gj/surat
+  aliases:
+  - parvat gam
+- id: gj/surat/parvat-patia
+  name: Parvat Patia
+  kind: area
+  parent: gj/surat
+  aliases:
+  - parvat patia
+- id: gj/surat/parvat-patia-gaon
+  name: Parvat Patia Gaon
+  kind: area
+  parent: gj/surat
+  aliases:
+  - parvat patia gaon
+- id: gj/surat/parvat-patiya
+  name: Parvat Patiya
+  kind: area
+  parent: gj/surat
+  aliases:
+  - parvat patiya
+- id: gj/ahmedabad/parvati-nagar
+  name: Parvati Nagar
+  kind: area
+  parent: gj/ahmedabad
+  aliases:
+  - alias: parvati nagar
+    scope: gj/ahmedabad
+- id: gj/vadodara/parvati-nagar
+  name: Parvati Nagar
+  kind: area
+  parent: gj/vadodara
+  aliases:
+  - alias: parvati nagar
+    scope: gj/vadodara
+- id: gj/vadodara/pashabhai-park
+  name: Pashabhai Park
+  kind: area
+  parent: gj/vadodara
+  aliases:
+  - pashabhai park
+- id: gj/surat/pasodara
+  name: Pasodara
+  kind: area
+  parent: gj/surat
+  aliases:
+  - pasodara
+- id: gj/jamnagar/patel-colony
+  name: Patel Colony
+  kind: area
+  parent: gj/jamnagar
+  aliases:
+  - patel colony
+- id: gj/rajkot/patel-nagar
+  name: Patel Nagar
+  kind: area
+  parent: gj/rajkot
+  aliases:
+  - alias: patel nagar
+    scope: gj/rajkot
+- id: gj/surat/patel-nagar
+  name: Patel Nagar
+  kind: area
+  parent: gj/surat
+  aliases:
+  - alias: patel nagar
+    scope: gj/surat
+- id: gj/jamnagar/patel-park
+  name: Patel Park
+  kind: area
+  parent: gj/jamnagar
+  aliases:
+  - alias: patel park
+    scope: gj/jamnagar
+- id: gj/rajkot/patel-park
+  name: Patel Park
+  kind: area
+  parent: gj/rajkot
+  aliases:
+  - alias: patel park
+    scope: gj/rajkot
+- id: gj/ahmedabad/patel-society-jai-ambe-nagar
+  name: Patel Society Jai Ambe Nagar
+  kind: area
+  parent: gj/ahmedabad
+  aliases:
+  - patel society jai ambe nagar
+- id: gj/jamnagar/patrakar-colony
+  name: Patrakar Colony
+  kind: area
+  parent: gj/jamnagar
+  aliases:
+  - patrakar colony
+- id: gj/jamnagar/pavan-chakki
+  name: Pavan Chakki
+  kind: area
+  parent: gj/jamnagar
+  aliases:
+  - pavan chakki
+- id: gj/vadodara/pavlepur
+  name: Pavlepur
+  kind: area
+  parent: gj/vadodara
+  aliases:
+  - pavlepur
+- id: gj/gandhinagar/pdpu-road
+  name: PDPU Road
+  kind: area
+  parent: gj/gandhinagar
+  aliases:
+  - pdpu road
+- id: gj/gandhinagar/pethapur
+  name: Pethapur
+  kind: area
+  parent: gj/gandhinagar
+  aliases:
+  - pethapur
+  listed_under:
+  - gj/ahmedabad
+- id: gj/anand/petlad
+  name: Petlad
+  kind: area
+  parent: gj/anand
+  aliases:
+  - petlad
+- id: gj/anand/petlad-karamsad-road
+  name: Petlad Karamsad Road
+  kind: area
+  parent: gj/anand
+  aliases:
+  - petlad karamsad road
+- id: gj/vadodara/phulwadi
+  name: Phulwadi
+  kind: area
+  parent: gj/vadodara
+  aliases:
+  - phulwadi
+- id: gj/nadiad/pij-road
+  name: Pij Road
+  kind: area
+  parent: gj/nadiad
+  aliases:
+  - pij road
+- id: gj/vadodara/pipaliya
+  name: Pipaliya
+  kind: area
+  parent: gj/vadodara
+  aliases:
+  - pipaliya
+- id: gj/ahmedabad/pipan
+  name: Pipan
+  kind: area
+  parent: gj/ahmedabad
+  aliases:
+  - pipan
+- id: gj/ahmedabad/piplaj
+  name: Piplaj
+  kind: area
+  parent: gj/ahmedabad
+  aliases:
+  - piplaj
+- id: gj/morbi/pipli
+  name: Pipli
+  kind: area
+  parent: gj/morbi
+  aliases:
+  - pipli
+- id: gj/surat/piplod
+  name: Piplod
+  kind: area
+  parent: gj/surat
+  aliases:
+  - piplod
+- id: gj/vadodara/por
+  name: Por
+  kind: area
+  parent: gj/vadodara
+  aliases:
+  - por
+- id: gj/rajkot/prahlad-plot
+  name: Prahlad Plot
+  kind: area
+  parent: gj/rajkot
+  aliases:
+  - prahlad plot
+- id: gj/bhuj/pramukh-swami-nagar
+  name: Pramukh Swami Nagar
+  kind: area
+  parent: gj/bhuj
+  aliases:
+  - alias: pramukh swami nagar
+    scope: gj/bhuj
+- id: gj/vadodara/pramukh-swami-nagar
+  name: Pramukh Swami Nagar
+  kind: area
+  parent: gj/vadodara
+  aliases:
+  - alias: pramukh swami nagar
+    scope: gj/vadodara
+- id: gj/vadodara/pratap-nagar
+  name: Pratap Nagar
+  kind: area
+  parent: gj/vadodara
+  aliases:
+  - pratap nagar
+- id: gj/vadodara/pratapgunj
+  name: Pratapgunj
+  kind: area
+  parent: gj/vadodara
+  aliases:
+  - pratapgunj
+- id: gj/vadodara/pratapnagar
+  name: Pratapnagar
+  kind: area
+  parent: gj/vadodara
+  aliases:
+  - pratapnagar
+- id: gj/vadodara/pratham-upvan
+  name: Pratham Upvan
+  kind: area
+  parent: gj/vadodara
+  aliases:
+  - pratham upvan
+- id: gj/ahmedabad/prernatirth-derasar-road
+  name: Prernatirth Derasar Road
+  kind: area
+  parent: gj/ahmedabad
+  aliases:
+  - prernatirth derasar road
+- id: gj/ahmedabad/prernatirth-part-1
+  name: Prernatirth Part 1
+  kind: area
+  parent: gj/ahmedabad
+  aliases:
+  - prernatirth part 1
+- id: gj/ahmedabad/pritam-nagar-paldi
+  name: Pritam Nagar Paldi
+  kind: area
+  parent: gj/ahmedabad
+  aliases:
+  - pritam nagar paldi
+- id: gj/surat/puna
+  name: Puna
+  kind: area
+  parent: gj/surat
+  aliases:
+  - puna
+- id: gj/surat/punagam
+  name: Punagam
+  kind: area
+  parent: gj/surat
+  aliases:
+  - punagam
+- id: gj/rajkot/puneet-nagar
+  name: Puneet Nagar
+  kind: area
+  parent: gj/rajkot
+  aliases:
+  - puneet nagar
+- id: gj/anand/purushottam-nagar
+  name: Purushottam Nagar
+  kind: area
+  parent: gj/anand
+  aliases:
+  - alias: purushottam nagar
+    scope: gj/anand
+- id: gj/vadodara/purushottam-nagar
+  name: Purushottam Nagar
+  kind: area
+  parent: gj/vadodara
+  aliases:
+  - alias: purushottam nagar
+    scope: gj/vadodara
+- id: gj/rajkot/puskar-dham-society
+  name: Puskar Dham Society
+  kind: area
+  parent: gj/rajkot
+  aliases:
+  - puskar dham society
+- id: gj/valsad/r-m-park
+  name: R.M.Park
+  kind: area
+  parent: gj/valsad
+  aliases:
+  - r m park
+- id: gj/gandhidham/rabindranath-tagore-road
+  name: Rabindranath Tagore Road
+  kind: area
+  parent: gj/gandhidham
+  aliases:
+  - rabindranath tagore road
+- id: gj/rajkot/race-course
+  name: Race Course
+  kind: area
+  parent: gj/rajkot
+  aliases:
+  - alias: race course
+    scope: gj/rajkot
+- id: gj/vadodara/race-course
+  name: Race Course
+  kind: area
+  parent: gj/vadodara
+  aliases:
+  - alias: race course
+    scope: gj/vadodara
+- id: gj/vadodara/race-course-circle
+  name: Race Course circle
+  kind: area
+  parent: gj/vadodara
+  aliases:
+  - race course circle
+- id: gj/vadodara/race-course-road
+  name: Race Course Road
+  kind: area
+  parent: gj/vadodara
+  aliases:
+  - race course road
+- id: gj/ahmedabad/racharda
+  name: Racharda
+  kind: area
+  parent: gj/ahmedabad
+  aliases:
+  - racharda
+- id: gj/rajkot/radha-nagar
+  name: Radha Nagar
+  kind: area
+  parent: gj/rajkot
+  aliases:
+  - radha nagar
+- id: gj/mehsana/radhanpur
+  name: Radhanpur
+  kind: area
+  parent: gj/mehsana
+  aliases:
+  - radhanpur
+- id: gj/mehsana/radhanpur-chokdi
+  name: Radhanpur Chokdi
+  kind: area
+  parent: gj/mehsana
+  aliases:
+  - radhanpur chokdi
+- id: gj/mehsana/radhanpur-road
+  name: Radhanpur Road
+  kind: area
+  parent: gj/mehsana
+  aliases:
+  - radhanpur road
+- id: gj/rajkot/radhika-park
+  name: Radhika Park
+  kind: area
+  parent: gj/rajkot
+  aliases:
+  - radhika park
+- id: gj/bharuch/rahadpor
+  name: Rahadpor
+  kind: area
+  parent: gj/bharuch
+  aliases:
+  - rahadpor
+- id: gj/dholera/rahtalav
+  name: Rahtalav
+  kind: area
+  parent: gj/dholera
+  aliases:
+  - rahtalav
+- id: gj/rajkot/rail-nagar
+  name: Rail Nagar
+  kind: area
+  parent: gj/rajkot
+  aliases:
+  - rail nagar
+- id: gj/rajkot/railnagar
+  name: Railnagar
+  kind: area
+  parent: gj/rajkot
+  aliases:
+  - railnagar
+- id: gj/anand/railway-station-road
+  name: Railway Station Road
+  kind: area
+  parent: gj/anand
+  aliases:
+  - alias: railway station road
+    scope: gj/anand
+- id: gj/bharuch/railway-station-road
+  name: Railway Station Road
+  kind: area
+  parent: gj/bharuch
+  aliases:
+  - alias: railway station road
+    scope: gj/bharuch
+- id: gj/rajkot/railway-station-road
+  name: Railway Station Road
+  kind: area
+  parent: gj/rajkot
+  aliases:
+  - alias: railway station road
+    scope: gj/rajkot
+- id: gj/rajkot/raiya
+  name: Raiya
+  kind: area
+  parent: gj/rajkot
+  aliases:
+  - raiya
+- id: gj/rajkot/raiya-road
+  name: Raiya Road
+  kind: area
+  parent: gj/rajkot
+  aliases:
+  - raiya road
+- id: gj/jamnagar/raj-park
+  name: Raj Park
+  kind: area
+  parent: gj/jamnagar
+  aliases:
+  - raj park
+- id: gj/ahmedabad/rajkot-ahmedabad-highway
+  name: Rajkot Ahmedabad Highway
+  kind: area
+  parent: gj/ahmedabad
+  aliases:
+  - rajkot ahmedabad highway
+- id: gj/rajkot/rajkot-morbi-hwy
+  name: Rajkot Morbi Hwy
+  kind: area
+  parent: gj/rajkot
+  aliases:
+  - rajkot morbi hwy
+- id: gj/jamnagar/rajnagar
+  name: Rajnagar
+  kind: area
+  parent: gj/jamnagar
+  aliases:
+  - alias: rajnagar
+    scope: gj/jamnagar
+- id: gj/rajkot/rajnagar
+  name: Rajnagar
+  kind: area
+  parent: gj/rajkot
+  aliases:
+  - alias: rajnagar
+    scope: gj/rajkot
+- id: gj/ahmedabad/rajnagar-society-paldi
+  name: Rajnagar Society Paldi
+  kind: area
+  parent: gj/ahmedabad
+  aliases:
+  - rajnagar society paldi
+- id: gj/anand/rajodpura
+  name: Rajodpura
+  kind: area
+  parent: gj/anand
+  aliases:
+  - rajodpura
+- id: gj/ahmedabad/rajpath-rangoli-road
+  name: Rajpath Rangoli Road
+  kind: area
+  parent: gj/ahmedabad
+  aliases:
+  - rajpath rangoli road
+- id: gj/amreli/rajula
+  name: Rajula
+  kind: area
+  parent: gj/amreli
+  aliases:
+  - rajula
+- id: gj/rajkot/ralya-road
+  name: Ralya Road
+  kind: area
+  parent: gj/rajkot
+  aliases:
+  - ralya road
+- id: gj/rajkot/ram-dham-society
+  name: Ram Dham Society
+  kind: area
+  parent: gj/rajkot
+  aliases:
+  - ram dham society
+- id: gj/rajkot/ram-krishna-nagar
+  name: Ram Krishna Nagar
+  kind: area
+  parent: gj/rajkot
+  aliases:
+  - ram krishna nagar
+- id: gj/rajkot/ram-nagar
+  name: Ram Nagar
+  kind: area
+  parent: gj/rajkot
+  aliases:
+  - alias: ram nagar
+    scope: gj/rajkot
+- id: gj/surat/ram-nagar
+  name: Ram Nagar
+  kind: area
+  parent: gj/surat
+  aliases:
+  - alias: ram nagar
+    scope: gj/surat
+- id: gj/ahmedabad/ram-nagar-sabarmati
+  name: Ram Nagar Sabarmati
+  kind: area
+  parent: gj/ahmedabad
+  aliases:
+  - ram nagar sabarmati
+- id: gj/surat/ram-pura
+  name: Ram Pura
+  kind: area
+  parent: gj/surat
+  aliases:
+  - ram pura
+- id: gj/rajkot/rama-krishan-nagar
+  name: Rama Krishan Nagar
+  kind: area
+  parent: gj/rajkot
+  aliases:
+  - rama krishan nagar
+- id: gj/ahmedabad/rambagh
+  name: Rambagh
+  kind: area
+  parent: gj/ahmedabad
+  aliases:
+  - rambagh
+- id: gj/ahmedabad/rambaug-kankariya-road
+  name: Rambaug Kankariya Road
+  kind: area
+  parent: gj/ahmedabad
+  aliases:
+  - rambaug kankariya road
+- id: gj/ahmedabad/ramdev-nagar
+  name: Ramdev Nagar
+  kind: area
+  parent: gj/ahmedabad
+  aliases:
+  - ramdev nagar
+- id: gj/ahmedabad/ramdev-nagar-ram-nagar
+  name: Ramdev Nagar Ram Nagar
+  kind: area
+  parent: gj/ahmedabad
+  aliases:
+  - ramdev nagar ram nagar
+- id: gj/ahmedabad/ramdevnagar
+  name: Ramdevnagar
+  kind: area
+  parent: gj/ahmedabad
+  aliases:
+  - ramdevnagar
+- id: gj/jamnagar/rameshwar-nagar
+  name: Rameshwar Nagar
+  kind: area
+  parent: gj/jamnagar
+  aliases:
+  - rameshwar nagar
+- id: gj/valsad/ramji-tekra
+  name: Ramji Tekra
+  kind: area
+  parent: gj/valsad
+  aliases:
+  - ramji tekra
+- id: gj/ahmedabad/ramnagar
+  name: Ramnagar
+  kind: area
+  parent: gj/ahmedabad
+  aliases:
+  - alias: ramnagar
+    scope: gj/ahmedabad
+- id: gj/surat/ramnagar
+  name: Ramnagar
+  kind: area
+  parent: gj/surat
+  aliases:
+  - alias: ramnagar
+    scope: gj/surat
+- id: gj/rajkot/ramnath-pura
+  name: Ramnath Pura
+  kind: area
+  parent: gj/rajkot
+  aliases:
+  - ramnath pura
+- id: gj/ahmedabad/ramol
+  name: Ramol
+  kind: area
+  parent: gj/ahmedabad
+  aliases:
+  - ramol
+- id: gj/vadodara/ramwadi
+  name: Ramwadi
+  kind: area
+  parent: gj/vadodara
+  aliases:
+  - ramwadi
+- id: gj/ahmedabad/ranasan
+  name: Ranasan
+  kind: area
+  parent: gj/ahmedabad
+  aliases:
+  - ranasan
+- id: gj/porbandar/ranavav
+  name: Ranavav
+  kind: area
+  parent: gj/porbandar
+  aliases:
+  - ranavav
+- id: gj/junagadh/ranave-chowk
+  name: Ranave Chowk
+  kind: area
+  parent: gj/junagadh
+  aliases:
+  - ranave chowk
+- id: gj/gandhinagar/rancharda
+  name: Rancharda
+  kind: area
+  parent: gj/gandhinagar
+  aliases:
+  - rancharda
+  listed_under:
+  - gj/ahmedabad
+- id: gj/rajkot/ranchhod-nagar
+  name: Ranchhod Nagar
+  kind: area
+  parent: gj/rajkot
+  aliases:
+  - ranchhod nagar
+- id: gj/ahmedabad/ranchhodpura
+  name: Ranchhodpura
+  kind: area
+  parent: gj/ahmedabad
+  aliases:
+  - ranchhodpura
+- id: gj/surat/rander
+  name: Rander
+  kind: area
+  parent: gj/surat
+  aliases:
+  - rander
+- id: gj/surat/rander-road
+  name: Rander Road
+  kind: area
+  parent: gj/surat
+  aliases:
+  - rander road
+- id: gj/gandhinagar/randesan
+  name: Randesan
+  kind: area
+  parent: gj/gandhinagar
+  aliases:
+  - randesan
+  listed_under:
+  - gj/ahmedabad
+- id: gj/gandhinagar/randheja
+  name: Randheja
+  kind: area
+  parent: gj/gandhinagar
+  aliases:
+  - randheja
+  listed_under:
+  - gj/ahmedabad
+- id: gj/jamnagar/ranjit-nagar
+  name: Ranjit Nagar
+  kind: area
+  parent: gj/jamnagar
+  aliases:
+  - ranjit nagar
+- id: gj/ahmedabad/ranna-park-shastrinagar
+  name: Ranna Park Shastrinagar
+  kind: area
+  parent: gj/ahmedabad
+  aliases:
+  - ranna park shastrinagar
+- id: gj/vadodara/ranoli
+  name: Ranoli
+  kind: area
+  parent: gj/vadodara
+  aliases:
+  - ranoli
+- id: gj/vadodara/raopura
+  name: Raopura
+  kind: area
+  parent: gj/vadodara
+  aliases:
+  - raopura
+- id: gj/vadodara/raopura-road
+  name: Raopura Road
+  kind: area
+  parent: gj/vadodara
+  aliases:
+  - raopura road
+- id: gj/ahmedabad/rashmi-the-connect-dev-kutir-1
+  name: Rashmi The Connect  Dev Kutir 1
+  kind: area
+  parent: gj/ahmedabad
+  aliases:
+  - rashmi the connect dev kutir 1
+- id: gj/ahmedabad/raska
+  name: Raska
+  kind: area
+  parent: gj/ahmedabad
+  aliases:
+  - raska
+- id: gj/rajkot/ratanpar
+  name: Ratanpar
+  kind: area
+  parent: gj/rajkot
+  aliases:
+  - alias: ratanpar
+    scope: gj/rajkot
+- id: gj/surendranagar/ratanpar
+  name: Ratanpar
+  kind: area
+  parent: gj/surendranagar
+  aliases:
+  - alias: ratanpar
+    scope: gj/surendranagar
+- id: gj/vadodara/ratanpur
+  name: Ratanpur
+  kind: area
+  parent: gj/vadodara
+  aliases:
+  - ratanpur
+- id: gj/vadodara/ravaliya-mahudevegon
+  name: Ravaliya Mahudevegon
+  kind: area
+  parent: gj/vadodara
+  aliases:
+  - ravaliya mahudevegon
+- id: gj/morbi/ravapar-road
+  name: Ravapar Road
+  kind: area
+  parent: gj/morbi
+  aliases:
+  - ravapar road
+- id: gj/rajkot/ravi-ratna-park
+  name: Ravi Ratna Park
+  kind: area
+  parent: gj/rajkot
+  aliases:
+  - ravi ratna park
+- id: gj/gandhinagar/raysan
+  name: Raysan
+  kind: area
+  parent: gj/gandhinagar
+  aliases:
+  - raysan
+  listed_under:
+  - gj/ahmedabad
+- id: gj/vadodara/rc-dutt-road
+  name: RC Dutt Road
+  kind: area
+  parent: gj/vadodara
+  aliases:
+  - rc dutt road
+- id: gj/ahmedabad/relief-road
+  name: Relief Road
+  kind: area
+  parent: gj/ahmedabad
+  aliases:
+  - relief road
+- id: gj/ahmedabad/rethal
+  name: Rethal
+  kind: area
+  parent: gj/ahmedabad
+  aliases:
+  - rethal
+- id: gj/rajkot/riddhi-siddhi-society
+  name: Riddhi Siddhi Society
+  kind: area
+  parent: gj/rajkot
+  aliases:
+  - riddhi siddhi society
+- id: gj/surat/ring-road
+  name: Ring Road
+  kind: area
+  parent: gj/surat
+  aliases:
+  - alias: ring road
+    scope: gj/surat
+- id: gj/vadodara/ring-road
+  name: Ring Road
+  kind: area
+  parent: gj/vadodara
+  aliases:
+  - alias: ring road
+    scope: gj/vadodara
+- id: gj/rajkot/rohidaspra
+  name: Rohidaspra
+  kind: area
+  parent: gj/rajkot
+  aliases:
+  - rohidaspra
+- id: gj/rajkot/ronki
+  name: Ronki
+  kind: area
+  parent: gj/rajkot
+  aliases:
+  - ronki
+- id: gj/rajkot/royal-park
+  name: Royal Park
+  kind: area
+  parent: gj/rajkot
+  aliases:
+  - royal park
+- id: gj/surat/royal-star-town-ship
+  name: Royal Star Town Ship
+  kind: area
+  parent: gj/surat
+  aliases:
+  - royal star town ship
+- id: gj/rajkot/ruda-nagar
+  name: Ruda Nagar
+  kind: area
+  parent: gj/rajkot
+  aliases:
+  - ruda nagar
+- id: gj/vadodara/rukshmani-nagar
+  name: Rukshmani Nagar
+  kind: area
+  parent: gj/vadodara
+  aliases:
+  - rukshmani nagar
+- id: gj/surat/rundh
+  name: Rundh
+  kind: area
+  parent: gj/surat
+  aliases:
+  - rundh
+- id: gj/surat/rundh-magdalla
+  name: Rundh Magdalla
+  kind: area
+  parent: gj/surat
+  aliases:
+  - rundh magdalla
+- id: gj/vadodara/rv-desai-road
+  name: RV Desai Road
+  kind: area
+  parent: gj/vadodara
+  aliases:
+  - rv desai road
+- id: gj/ahmedabad/sabarmati-society
+  name: Sabarmati Society
+  kind: area
+  parent: gj/ahmedabad
+  aliases:
+  - sabarmati society
+- id: gj/ahmedabad/sachana
+  name: Sachana
+  kind: area
+  parent: gj/ahmedabad
+  aliases:
+  - sachana
+- id: gj/surat/sachin
+  name: Sachin
+  kind: area
+  parent: gj/surat
+  aliases:
+  - sachin
+- id: gj/surat/sachin-gidc
+  name: Sachin GIDC
+  kind: area
+  parent: gj/surat
+  aliases:
+  - sachin gidc
+- id: gj/rajkot/sadar
+  name: Sadar
+  kind: area
+  parent: gj/rajkot
+  aliases:
+  - sadar
+- id: gj/rajkot/sadguru-nagar
+  name: Sadguru Nagar
+  kind: area
+  parent: gj/rajkot
+  aliases:
+  - sadguru nagar
+- id: gj/rajkot/sadhu-vasvani-road
+  name: Sadhu Vasvani Road
+  kind: area
+  parent: gj/rajkot
+  aliases:
+  - sadhu vasvani road
+- id: gj/rajkot/sadhu-vaswani-road
+  name: Sadhu Vaswani Road
+  kind: area
+  parent: gj/rajkot
+  aliases:
+  - sadhu vaswani road
+- id: gj/surat/sagrampura
+  name: Sagrampura
+  kind: area
+  parent: gj/surat
+  aliases:
+  - sagrampura
+- id: gj/vadodara/sahyog-soceity
+  name: Sahyog Soceity
+  kind: area
+  parent: gj/vadodara
+  aliases:
+  - sahyog soceity
+- id: gj/vadodara/saiyed-vasna
+  name: Saiyed Vasna
+  kind: area
+  parent: gj/vadodara
+  aliases:
+  - saiyed vasna
+- id: gj/vadodara/sakariya
+  name: Sakariya
+  kind: area
+  parent: gj/vadodara
+  aliases:
+  - sakariya
+- id: gj/rajkot/sakhiya-nagar
+  name: Sakhiya Nagar
+  kind: area
+  parent: gj/rajkot
+  aliases:
+  - sakhiya nagar
+- id: gj/vadodara/sama
+  name: Sama
+  kind: area
+  parent: gj/vadodara
+  aliases:
+  - sama
+- id: gj/vadodara/sama-road
+  name: Sama Road
+  kind: area
+  parent: gj/vadodara
+  aliases:
+  - sama road
+- id: gj/vadodara/sama-savli-road
+  name: Sama Savli Road
+  kind: area
+  parent: gj/vadodara
+  aliases:
+  - sama savli road
+- id: gj/vadodara/samiyala
+  name: Samiyala
+  kind: area
+  parent: gj/vadodara
+  aliases:
+  - samiyala
+- id: gj/vadodara/sampatrao-colony
+  name: Sampatrao Colony
+  kind: area
+  parent: gj/vadodara
+  aliases:
+  - sampatrao colony
+- id: gj/rajkot/samrat-industrial-area
+  name: Samrat Industrial Area
+  kind: area
+  parent: gj/rajkot
+  aliases:
+  - samrat industrial area
+- id: gj/vadodara/samta
+  name: Samta
+  kind: area
+  parent: gj/vadodara
+  aliases:
+  - samta
+- id: gj/ahmedabad/sanand-bypass-road
+  name: Sanand Bypass Road
+  kind: area
+  parent: gj/ahmedabad
+  aliases:
+  - sanand bypass road
+- id: gj/ahmedabad/sanand-nalsarovar-road
+  name: Sanand Nalsarovar Road
+  kind: area
+  parent: gj/ahmedabad
+  aliases:
+  - sanand nalsarovar road
+- id: gj/ahmedabad/sanand-sarkhej-road
+  name: Sanand Sarkhej Road
+  kind: area
+  parent: gj/ahmedabad
+  aliases:
+  - sanand sarkhej road
+- id: gj/ahmedabad/sanand-viramgam-highway
+  name: Sanand Viramgam Highway
+  kind: area
+  parent: gj/ahmedabad
+  aliases:
+  - sanand viramgam highway
+- id: gj/vadodara/sangam-char-rasta
+  name: Sangam Char Rasta
+  kind: area
+  parent: gj/vadodara
+  aliases:
+  - sangam char rasta
+- id: gj/vadodara/sangma
+  name: Sangma
+  kind: area
+  parent: gj/vadodara
+  aliases:
+  - sangma
+- id: gj/ahmedabad/sanidhya
+  name: Sanidhya
+  kind: area
+  parent: gj/ahmedabad
+  aliases:
+  - sanidhya
+- id: gj/surat/saniya-hemad
+  name: Saniya Hemad
+  kind: area
+  parent: gj/surat
+  aliases:
+  - saniya hemad
+- id: gj/surat/saniya-kande
+  name: Saniya Kande
+  kind: area
+  parent: gj/surat
+  aliases:
+  - saniya kande
+- id: gj/amreli/sankul
+  name: Sankul
+  kind: area
+  parent: gj/amreli
+  aliases:
+  - sankul
+- id: gj/bhavnagar/sanskar-mandal-road
+  name: Sanskar Mandal Road
+  kind: area
+  parent: gj/bhavnagar
+  aliases:
+  - sanskar mandal road
+- id: gj/bhuj/sanskar-nagar
+  name: Sanskar Nagar
+  kind: area
+  parent: gj/bhuj
+  aliases:
+  - sanskar nagar
+- id: gj/ahmedabad/santej
+  name: Santej
+  kind: area
+  parent: gj/ahmedabad
+  aliases:
+  - santej
+- id: gj/nadiad/santram-road
+  name: SANTRAM ROAD
+  kind: area
+  parent: gj/nadiad
+  aliases:
+  - santram road
+- id: gj/gandhidham/sapna-nagar
+  name: Sapna Nagar
+  kind: area
+  parent: gj/gandhidham
+  aliases:
+  - sapna nagar
+- id: gj/vadodara/sarabhai-road
+  name: Sarabhai Road
+  kind: area
+  parent: gj/vadodara
+  aliases:
+  - sarabhai road
+- id: gj/ahmedabad/sarangpur
+  name: Sarangpur
+  kind: area
+  parent: gj/ahmedabad
+  aliases:
+  - sarangpur
+- id: gj/ahmedabad/saraspur
+  name: Saraspur
+  kind: area
+  parent: gj/ahmedabad
+  aliases:
+  - saraspur
+- id: gj/ahmedabad/sardar-colony
+  name: Sardar Colony
+  kind: area
+  parent: gj/ahmedabad
+  aliases:
+  - sardar colony
+- id: gj/vadodara/sardar-estate
+  name: Sardar Estate
+  kind: area
+  parent: gj/vadodara
+  aliases:
+  - sardar estate
+- id: gj/anand/sardar-ganj
+  name: Sardar Ganj
+  kind: area
+  parent: gj/anand
+  aliases:
+  - sardar ganj
+- id: gj/bhavnagar/sardar-nagar
+  name: Sardar Nagar
+  kind: area
+  parent: gj/bhavnagar
+  aliases:
+  - alias: sardar nagar
+    scope: gj/bhavnagar
+- id: gj/morbi/sardar-nagar
+  name: Sardar Nagar
+  kind: area
+  parent: gj/morbi
+  aliases:
+  - alias: sardar nagar
+    scope: gj/morbi
+- id: gj/rajkot/sardar-nagar
+  name: Sardar Nagar
+  kind: area
+  parent: gj/rajkot
+  aliases:
+  - alias: sardar nagar
+    scope: gj/rajkot
+- id: gj/vadodara/sardar-nagar
+  name: Sardar Nagar
+  kind: area
+  parent: gj/vadodara
+  aliases:
+  - alias: sardar nagar
+    scope: gj/vadodara
+- id: gj/palanpur/sardar-patel-nagar
+  name: Sardar Patel Nagar
+  kind: area
+  parent: gj/palanpur
+  aliases:
+  - sardar patel nagar
+- id: gj/ahmedabad/sardar-patel-nagar-ellisbridge
+  name: Sardar Patel Nagar Ellisbridge
+  kind: area
+  parent: gj/ahmedabad
+  aliases:
+  - sardar patel nagar ellisbridge
+- id: gj/ahmedabad/sardar-patel-ring-road
+  name: Sardar Patel Ring Road
+  kind: area
+  parent: gj/ahmedabad
+  aliases:
+  - sardar patel ring road
+  listed_under:
+  - gj/gandhinagar
+- id: gj/ahmedabad/sardar-patel-stadium-road
+  name: Sardar Patel Stadium Road
+  kind: area
+  parent: gj/ahmedabad
+  aliases:
+  - sardar patel stadium road
+- id: gj/ahmedabad/sardarnagar
+  name: Sardarnagar
+  kind: area
+  parent: gj/ahmedabad
+  aliases:
+  - sardarnagar
+- id: gj/ahmedabad/sargaasan
+  name: Sargaasan
+  kind: area
+  parent: gj/ahmedabad
+  aliases:
+  - sargaasan
+  listed_under:
+  - gj/gandhinagar
+- id: gj/rajkot/sarita-viahar
+  name: Sarita Viahar
+  kind: area
+  parent: gj/rajkot
+  aliases:
+  - sarita viahar
+- id: gj/ahmedabad/sarkhej-bavla-road
+  name: Sarkhej Bavla Road
+  kind: area
+  parent: gj/ahmedabad
+  aliases:
+  - sarkhej bavla road
+- id: gj/ahmedabad/sarkhej-okaf
+  name: Sarkhej-Okaf
+  kind: area
+  parent: gj/ahmedabad
+  aliases:
+  - sarkhej okaf
+- id: gj/valsad/sarodhi
+  name: Sarodhi
+  kind: area
+  parent: gj/valsad
+  aliases:
+  - sarodhi
+- id: gj/surat/saroli
+  name: Saroli
+  kind: area
+  parent: gj/surat
+  aliases:
+  - saroli
+- id: gj/surat/sarsana
+  name: Sarsana
+  kind: area
+  parent: gj/surat
+  aliases:
+  - sarsana
+- id: gj/surat/sarthana-jakat-naka
+  name: Sarthana Jakat Naka
+  kind: area
+  parent: gj/surat
+  aliases:
+  - sarthana jakat naka
+- id: gj/surat/sarthana-jakatnaka
+  name: Sarthana Jakatnaka
+  kind: area
+  parent: gj/surat
+  aliases:
+  - sarthana jakatnaka
+- id: gj/vadodara/sarthi-nagar-2
+  name: Sarthi Nagar 2
+  kind: area
+  parent: gj/vadodara
+  aliases:
+  - sarthi nagar 2
+- id: gj/jamnagar/saru-section-road
+  name: Saru Section Road
+  kind: area
+  parent: gj/jamnagar
+  aliases:
+  - saru section road
+- id: gj/ahmedabad/sarvoday-nagar
+  name: Sarvoday Nagar
+  kind: area
+  parent: gj/ahmedabad
+  aliases:
+  - sarvoday nagar
+- id: gj/ahmedabad/sarvodaya-nagar
+  name: Sarvodaya Nagar
+  kind: area
+  parent: gj/ahmedabad
+  aliases:
+  - sarvodaya nagar
+- id: gj/surendranagar/sarvodaya-society
+  name: Sarvodaya Society
+  kind: area
+  parent: gj/surendranagar
+  aliases:
+  - sarvodaya society
+- id: gj/ahmedabad/sarvottam-nagar-society
+  name: Sarvottam Nagar Society
+  kind: area
+  parent: gj/ahmedabad
+  aliases:
+  - sarvottam nagar society
+- id: gj/junagadh/sasan-gir
+  name: Sasan Gir
+  kind: area
+  parent: gj/junagadh
+  aliases:
+  - sasan gir
+- id: gj/rajkot/satellite-chowk
+  name: Satellite Chowk
+  kind: area
+  parent: gj/rajkot
+  aliases:
+  - satellite chowk
+- id: gj/jamnagar/satyam-colony
+  name: Satyam Colony
+  kind: area
+  parent: gj/jamnagar
+  aliases:
+  - satyam colony
+- id: gj/rajkot/satyam-park
+  name: Satyam Park
+  kind: area
+  parent: gj/rajkot
+  aliases:
+  - satyam park
+- id: gj/rajkot/saurashtra-kala-kendra
+  name: Saurashtra Kala Kendra
+  kind: area
+  parent: gj/rajkot
+  aliases:
+  - saurashtra kala kendra
+- id: gj/vadodara/savali
+  name: Savali
+  kind: area
+  parent: gj/vadodara
+  aliases:
+  - savali
+- id: gj/vadodara/savli
+  name: Savli
+  kind: area
+  parent: gj/vadodara
+  aliases:
+  - savli
+- id: gj/vadodara/sayaji-park-society
+  name: Sayaji Park Society
+  kind: area
+  parent: gj/vadodara
+  aliases:
+  - sayaji park society
+- id: gj/vadodara/sayajiganj
+  name: Sayajiganj
+  kind: area
+  parent: gj/vadodara
+  aliases:
+  - sayajiganj
+- id: gj/vadodara/sayajigunj
+  name: Sayajigunj
+  kind: area
+  parent: gj/vadodara
+  aliases:
+  - sayajigunj
+- id: gj/vadodara/sayajipura
+  name: Sayajipura
+  kind: area
+  parent: gj/vadodara
+  aliases:
+  - sayajipura
+- id: gj/surat/sayan
+  name: Sayan
+  kind: area
+  parent: gj/surat
+  aliases:
+  - sayan
+- id: gj/ahmedabad/science-city-road
+  name: Science City Road
+  kind: area
+  parent: gj/ahmedabad
+  aliases:
+  - science city road
+- id: gj/ahmedabad/science-park
+  name: Science Park
+  kind: area
+  parent: gj/ahmedabad
+  aliases:
+  - science park
+- id: gj/gandhidham/sector-1
+  name: Sector 1
+  kind: area
+  parent: gj/gandhidham
+  aliases:
+  - alias: sector 1
+    scope: gj/gandhidham
+- id: gj/gandhinagar/sector-1
+  name: Sector 1
+  kind: area
+  parent: gj/gandhinagar
+  aliases:
+  - alias: sector 1
+    scope: gj/gandhinagar
+- id: gj/gandhinagar/sector-11
+  name: Sector 11
+  kind: area
+  parent: gj/gandhinagar
+  aliases:
+  - sector 11
+- id: gj/gandhinagar/sector-14
+  name: Sector 14
+  kind: area
+  parent: gj/gandhinagar
+  aliases:
+  - sector 14
+- id: gj/gandhinagar/sector-15
+  name: Sector 15
+  kind: area
+  parent: gj/gandhinagar
+  aliases:
+  - sector 15
+- id: gj/gandhinagar/sector-19
+  name: Sector 19
+  kind: area
+  parent: gj/gandhinagar
+  aliases:
+  - sector 19
+- id: gj/gandhinagar/sector-2
+  name: Sector 2
+  kind: area
+  parent: gj/gandhinagar
+  aliases:
+  - sector 2
+- id: gj/gandhinagar/sector-22
+  name: Sector 22
+  kind: area
+  parent: gj/gandhinagar
+  aliases:
+  - sector 22
+- id: gj/gandhinagar/sector-23
+  name: Sector 23
+  kind: area
+  parent: gj/gandhinagar
+  aliases:
+  - sector 23
+- id: gj/gandhinagar/sector-24
+  name: Sector 24
+  kind: area
+  parent: gj/gandhinagar
+  aliases:
+  - sector 24
+- id: gj/gandhinagar/sector-25
+  name: Sector 25
+  kind: area
+  parent: gj/gandhinagar
+  aliases:
+  - sector 25
+- id: gj/ahmedabad/sector-26
+  name: Sector 26
+  kind: area
+  parent: gj/ahmedabad
+  aliases:
+  - sector 26
+  listed_under:
+  - gj/gandhinagar
+- id: gj/gandhinagar/sector-27
+  name: Sector 27
+  kind: area
+  parent: gj/gandhinagar
+  aliases:
+  - sector 27
+- id: gj/gandhinagar/sector-28
+  name: Sector 28
+  kind: area
+  parent: gj/gandhinagar
+  aliases:
+  - sector 28
+- id: gj/gandhinagar/sector-29
+  name: Sector 29
+  kind: area
+  parent: gj/gandhinagar
+  aliases:
+  - sector 29
+- id: gj/gandhinagar/sector-3
+  name: Sector 3
+  kind: area
+  parent: gj/gandhinagar
+  aliases:
+  - sector 3
+- id: gj/gandhinagar/sector-4
+  name: Sector 4
+  kind: area
+  parent: gj/gandhinagar
+  aliases:
+  - sector 4
+- id: gj/gandhinagar/sector-5
+  name: Sector 5
+  kind: area
+  parent: gj/gandhinagar
+  aliases:
+  - sector 5
+- id: gj/gandhinagar/sector-6
+  name: Sector 6
+  kind: area
+  parent: gj/gandhinagar
+  aliases:
+  - sector 6
+- id: gj/gandhidham/sector-7
+  name: Sector 7
+  kind: area
+  parent: gj/gandhidham
+  aliases:
+  - alias: sector 7
+    scope: gj/gandhidham
+- id: gj/gandhinagar/sector-7
+  name: Sector 7
+  kind: area
+  parent: gj/gandhinagar
+  aliases:
+  - alias: sector 7
+    scope: gj/gandhinagar
+- id: gj/ahmedabad/sector-7-south-bopal
+  name: Sector 7 South Bopal
+  kind: area
+  parent: gj/ahmedabad
+  aliases:
+  - sector 7 south bopal
+- id: gj/gandhidham/sector-8
+  name: Sector 8
+  kind: area
+  parent: gj/gandhidham
+  aliases:
+  - alias: sector 8
+    scope: gj/gandhidham
+- id: gj/gandhinagar/sector-8
+  name: Sector 8
+  kind: area
+  parent: gj/gandhinagar
+  aliases:
+  - alias: sector 8
+    scope: gj/gandhinagar
+- id: gj/valsad/segvi
+  name: Segvi
+  kind: area
+  parent: gj/valsad
+  aliases:
+  - segvi
+- id: gj/ahmedabad/sentossa-greenland
+  name: Sentossa Greenland
+  kind: area
+  parent: gj/ahmedabad
+  aliases:
+  - sentossa greenland
+- id: gj/vadodara/sevasi
+  name: Sevasi
+  kind: area
+  parent: gj/vadodara
+  aliases:
+  - sevasi
+- id: gj/ahmedabad/shahibag
+  name: Shahibag
+  kind: area
+  parent: gj/ahmedabad
+  aliases:
+  - shahibag
+- id: gj/ahmedabad/shahibagh
+  name: Shahibagh
+  kind: area
+  parent: gj/ahmedabad
+  aliases:
+  - shahibagh
+- id: gj/ahmedabad/shahpur
+  name: Shahpur
+  kind: area
+  parent: gj/ahmedabad
+  aliases:
+  - shahpur
+  listed_under:
+  - gj/gandhinagar
+- id: gj/rajkot/shakti-nagar
+  name: Shakti Nagar
+  kind: area
+  parent: gj/rajkot
+  aliases:
+  - alias: shakti nagar
+    scope: gj/rajkot
+- id: gj/surat/shakti-nagar
+  name: Shakti Nagar
+  kind: area
+  parent: gj/surat
+  aliases:
+  - alias: shakti nagar
+    scope: gj/surat
+- id: gj/bharuch/shaktinath-circle
+  name: Shaktinath Circle
+  kind: area
+  parent: gj/bharuch
+  aliases:
+  - shaktinath circle
+- id: gj/vadodara/shankarpura
+  name: Shankarpura
+  kind: area
+  parent: gj/vadodara
+  aliases:
+  - shankarpura
+- id: gj/patan/shankheshwar
+  name: Shankheshwar
+  kind: area
+  parent: gj/patan
+  aliases:
+  - shankheshwar
+- id: gj/navsari/shantadevi-road
+  name: Shantadevi Road
+  kind: area
+  parent: gj/navsari
+  aliases:
+  - shantadevi road
+- id: gj/nadiad/shanti-nagar
+  name: Shanti Nagar
+  kind: area
+  parent: gj/nadiad
+  aliases:
+  - alias: shanti nagar
+    scope: gj/nadiad
+- id: gj/vadodara/shanti-nagar
+  name: Shanti Nagar
+  kind: area
+  parent: gj/vadodara
+  aliases:
+  - alias: shanti nagar
+    scope: gj/vadodara
+- id: gj/ahmedabad/shantigram
+  name: Shantigram
+  kind: area
+  parent: gj/ahmedabad
+  aliases:
+  - shantigram
+- id: gj/ahmedabad/shantigram-road
+  name: Shantigram Road
+  kind: area
+  parent: gj/ahmedabad
+  aliases:
+  - shantigram road
+- id: gj/ahmedabad/shantipura
+  name: Shantipura
+  kind: area
+  parent: gj/ahmedabad
+  aliases:
+  - shantipura
+- id: gj/ahmedabad/shantipura-circle
+  name: Shantipura Circle
+  kind: area
+  parent: gj/ahmedabad
+  aliases:
+  - shantipura circle
+- id: gj/ahmedabad/shantivan
+  name: Shantivan
+  kind: area
+  parent: gj/ahmedabad
+  aliases:
+  - shantivan
+- id: gj/rajkot/shapar-veraval
+  name: Shapar-Veraval
+  kind: area
+  parent: gj/rajkot
+  aliases:
+  - shapar veraval
+- id: gj/ahmedabad/sharanam-7
+  name: Sharanam 7
+  kind: area
+  parent: gj/ahmedabad
+  aliases:
+  - sharanam 7
+- id: gj/ahmedabad/sharda-nagar
+  name: Sharda Nagar
+  kind: area
+  parent: gj/ahmedabad
+  aliases:
+  - sharda nagar
+- id: gj/junagadh/shashikunj
+  name: Shashikunj
+  kind: area
+  parent: gj/junagadh
+  aliases:
+  - shashikunj
+- id: gj/rajkot/shastri-nagar
+  name: Shastri Nagar
+  kind: area
+  parent: gj/rajkot
+  aliases:
+  - shastri nagar
+- id: gj/rajkot/sheetal-park
+  name: Sheetal Park
+  kind: area
+  parent: gj/rajkot
+  aliases:
+  - sheetal park
+- id: gj/vadodara/sherkhi
+  name: Sherkhi
+  kind: area
+  parent: gj/vadodara
+  aliases:
+  - sherkhi
+- id: gj/bharuch/sherpura
+  name: Sherpura
+  kind: area
+  parent: gj/bharuch
+  aliases:
+  - sherpura
+- id: gj/ahmedabad/shilaj-ambli
+  name: Shilaj Ambli
+  kind: area
+  parent: gj/ahmedabad
+  aliases:
+  - shilaj ambli
+- id: gj/jamnagar/shiv-nagar
+  name: Shiv Nagar
+  kind: area
+  parent: gj/jamnagar
+  aliases:
+  - shiv nagar
+- id: gj/rajkot/shiv-park-society
+  name: Shiv Park Society
+  kind: area
+  parent: gj/rajkot
+  aliases:
+  - shiv park society
+- id: gj/rajkot/shivaji-park
+  name: Shivaji Park
+  kind: area
+  parent: gj/rajkot
+  aliases:
+  - shivaji park
+- id: gj/vadodara/shivashraya-society
+  name: Shivashraya Society
+  kind: area
+  parent: gj/vadodara
+  aliases:
+  - shivashraya society
+- id: gj/rajkot/shivnagar
+  name: Shivnagar
+  kind: area
+  parent: gj/rajkot
+  aliases:
+  - shivnagar
+- id: gj/ahmedabad/shivranjani
+  name: Shivranjani
+  kind: area
+  parent: gj/ahmedabad
+  aliases:
+  - shivranjani
+- id: gj/ahmedabad/shivranjani-cross-road
+  name: Shivranjani Cross Road
+  kind: area
+  parent: gj/ahmedabad
+  aliases:
+  - shivranjani cross road
+- id: gj/vadodara/shiyabaug
+  name: Shiyabaug
+  kind: area
+  parent: gj/vadodara
+  aliases:
+  - shiyabaug
+- id: gj/bharuch/shravan-chokdi
+  name: Shravan Chokdi
+  kind: area
+  parent: gj/bharuch
+  aliases:
+  - shravan chokdi
+- id: gj/rajkot/shree-shakti-park
+  name: Shree Shakti Park
+  kind: area
+  parent: gj/rajkot
+  aliases:
+  - shree shakti park
+- id: gj/vadodara/shreem-satatya
+  name: Shreem Satatya
+  kind: area
+  parent: gj/vadodara
+  aliases:
+  - shreem satatya
+- id: gj/ahmedabad/shreyas-tekr
+  name: Shreyas Tekr
+  kind: area
+  parent: gj/ahmedabad
+  aliases:
+  - shreyas tekr
+- id: gj/vadodara/shripore-timbi
+  name: Shripore Timbi
+  kind: area
+  parent: gj/vadodara
+  aliases:
+  - shripore timbi
+- id: gj/rajkot/shroff-road
+  name: Shroff Road
+  kind: area
+  parent: gj/rajkot
+  aliases:
+  - shroff road
+- id: gj/ahmedabad/shyamal
+  name: Shyamal
+  kind: area
+  parent: gj/ahmedabad
+  aliases:
+  - shyamal
+- id: gj/ahmedabad/shyamal-cross-road
+  name: Shyamal Cross Road
+  kind: area
+  parent: gj/ahmedabad
+  aliases:
+  - shyamal cross road
+- id: gj/vadodara/sikandarpura
+  name: Sikandarpura
+  kind: area
+  parent: gj/vadodara
+  aliases:
+  - sikandarpura
+- id: gj/jamnagar/sikka
+  name: Sikka
+  kind: area
+  parent: gj/jamnagar
+  aliases:
+  - sikka
+- id: gj/vapi/silvassa-vapi-road
+  name: Silvassa Vapi Road
+  kind: area
+  parent: gj/vapi
+  aliases:
+  - silvassa vapi road
+- id: gj/surat/simada-gam
+  name: Simada Gam
+  kind: area
+  parent: gj/surat
+  aliases:
+  - simada gam
+- id: gj/vadodara/sindhrot
+  name: Sindhrot
+  kind: area
+  parent: gj/vadodara
+  aliases:
+  - sindhrot
+- id: gj/ahmedabad/sindhu-bhavan-marg
+  name: Sindhu Bhavan Marg
+  kind: area
+  parent: gj/ahmedabad
+  aliases:
+  - sindhu bhavan marg
+- id: gj/ahmedabad/sindhubhavan
+  name: Sindhubhavan
+  kind: area
+  parent: gj/ahmedabad
+  aliases:
+  - sindhubhavan
+- id: gj/surat/singanpor
+  name: Singanpor
+  kind: area
+  parent: gj/surat
+  aliases:
+  - singanpor
+- id: gj/ahmedabad/singarva
+  name: Singarva
+  kind: area
+  parent: gj/ahmedabad
+  aliases:
+  - singarva
+- id: gj/ahmedabad/singarwa
+  name: Singarwa
+  kind: area
+  parent: gj/ahmedabad
+  aliases:
+  - singarwa
+- id: gj/navsari/sisodra
+  name: Sisodra
+  kind: area
+  parent: gj/navsari
+  aliases:
+  - sisodra
+- id: gj/vadodara/sokhda
+  name: Sokhda
+  kind: area
+  parent: gj/vadodara
+  aliases:
+  - sokhda
+- id: gj/vadodara/soma-talav
+  name: Soma Talav
+  kind: area
+  parent: gj/vadodara
+  aliases:
+  - soma talav
+- id: gj/ahmedabad/someshwar-park-3
+  name: Someshwar Park 3
+  kind: area
+  parent: gj/ahmedabad
+  aliases:
+  - someshwar park 3
+- id: gj/vadodara/somnath-nagar
+  name: Somnath Nagar
+  kind: area
+  parent: gj/vadodara
+  aliases:
+  - somnath nagar
+- id: gj/mehsana/somnath-road
+  name: Somnath Road
+  kind: area
+  parent: gj/mehsana
+  aliases:
+  - somnath road
+- id: gj/mehsana/sonal-society
+  name: Sonal Society
+  kind: area
+  parent: gj/mehsana
+  aliases:
+  - sonal society
+- id: gj/surat/sonari
+  name: Sonari
+  kind: area
+  parent: gj/surat
+  aliases:
+  - sonari
+- id: gj/surat/soni-falia
+  name: Soni Falia
+  kind: area
+  parent: gj/surat
+  aliases:
+  - soni falia
+- id: gj/ahmedabad/soni-ni-chali
+  name: Soni Ni Chali
+  kind: area
+  parent: gj/ahmedabad
+  aliases:
+  - soni ni chali
+- id: gj/ahmedabad/sp-ring-road
+  name: SP Ring Road
+  kind: area
+  parent: gj/ahmedabad
+  aliases:
+  - sp ring road
+- id: gj/ahmedabad/sp-ring-road-west-bhadaj
+  name: SP Ring Road West Bhadaj
+  kind: area
+  parent: gj/ahmedabad
+  aliases:
+  - sp ring road west bhadaj
+- id: gj/jamnagar/station-road
+  name: Station Road
+  kind: area
+  parent: gj/jamnagar
+  aliases:
+  - alias: station road
+    scope: gj/jamnagar
+- id: gj/surat/station-road
+  name: Station Road
+  kind: area
+  parent: gj/surat
+  aliases:
+  - alias: station road
+    scope: gj/surat
+- id: gj/vadodara/subhanpura
+  name: Subhanpura
+  kind: area
+  parent: gj/vadodara
+  aliases:
+  - subhanpura
+- id: gj/bhavnagar/subhashnagar
+  name: Subhashnagar
+  kind: area
+  parent: gj/bhavnagar
+  aliases:
+  - subhashnagar
+- id: gj/porbandar/sudama-chowk
+  name: Sudama Chowk
+  kind: area
+  parent: gj/porbandar
+  aliases:
+  - sudama chowk
+- id: gj/gandhinagar/sughad
+  name: Sughad
+  kind: area
+  parent: gj/gandhinagar
+  aliases:
+  - sughad
+  listed_under:
+  - gj/ahmedabad
+- id: gj/surat/sultanabad
+  name: Sultanabad
+  kind: area
+  parent: gj/surat
+  aliases:
+  - sultanabad
+- id: gj/ahmedabad/sumeru
+  name: Sumeru
+  kind: area
+  parent: gj/ahmedabad
+  aliases:
+  - sumeru
+- id: gj/surat/sumul-dairy-road
+  name: Sumul Dairy Road
+  kind: area
+  parent: gj/surat
+  aliases:
+  - sumul dairy road
+- id: gj/vadodara/sun-pharma-road
+  name: Sun Pharma Road
+  kind: area
+  parent: gj/vadodara
+  aliases:
+  - sun pharma road
+- id: gj/ahmedabad/sundar-nagar
+  name: Sundar Nagar
+  kind: area
+  parent: gj/ahmedabad
+  aliases:
+  - sundar nagar
+- id: gj/vadodara/sundarpura
+  name: Sundarpura
+  kind: area
+  parent: gj/vadodara
+  aliases:
+  - sundarpura
+- id: gj/vadodara/sunpharma-road
+  name: Sunpharma Road
+  kind: area
+  parent: gj/vadodara
+  aliases:
+  - sunpharma road
+- id: gj/surat/surat-city
+  name: Surat City
+  kind: area
+  parent: gj/surat
+  aliases:
+  - surat city
+- id: gj/surat/surat-navsari-road
+  name: Surat Navsari Road
+  kind: area
+  parent: gj/surat
+  aliases:
+  - surat navsari road
+- id: gj/junagadh/surya-nagar
+  name: Surya Nagar
+  kind: area
+  parent: gj/junagadh
+  aliases:
+  - surya nagar
+- id: gj/vadodara/suryanagar
+  name: Suryanagar
+  kind: area
+  parent: gj/vadodara
+  aliases:
+  - suryanagar
+- id: gj/vadodara/suvarnapuri
+  name: Suvarnapuri
+  kind: area
+  parent: gj/vadodara
+  aliases:
+  - suvarnapuri
+- id: gj/rajkot/swaminarayan-chowk
+  name: Swaminarayan Chowk
+  kind: area
+  parent: gj/rajkot
+  aliases:
+  - swaminarayan chowk
+- id: gj/rajkot/swati-park
+  name: Swati Park
+  kind: area
+  parent: gj/rajkot
+  aliases:
+  - swati park
+- id: gj/surat/tadwadi
+  name: Tadwadi
+  kind: area
+  parent: gj/surat
+  aliases:
+  - tadwadi
+- id: gj/rajkot/tagore-road
+  name: Tagore Road
+  kind: area
+  parent: gj/rajkot
+  aliases:
+  - tagore road
+- id: gj/bhavnagar/talaja-road
+  name: Talaja Road
+  kind: area
+  parent: gj/bhavnagar
+  aliases:
+  - talaja road
+- id: gj/junagadh/talala
+  name: Talala
+  kind: area
+  parent: gj/junagadh
+  aliases:
+  - talala
+- id: gj/junagadh/talav-gate
+  name: Talav Gate
+  kind: area
+  parent: gj/junagadh
+  aliases:
+  - talav gate
+- id: gj/vadodara/talsat
+  name: Talsat
+  kind: area
+  parent: gj/vadodara
+  aliases:
+  - talsat
+- id: gj/vadodara/tandalja
+  name: Tandalja
+  kind: area
+  parent: gj/vadodara
+  aliases:
+  - tandalja
+- id: gj/ahmedabad/tapovan-circle
+  name: Tapovan Circle
+  kind: area
+  parent: gj/ahmedabad
+  aliases:
+  - tapovan circle
+- id: gj/vadodara/tarsali
+  name: Tarsali
+  kind: area
+  parent: gj/vadodara
+  aliases:
+  - tarsali
+- id: gj/vadodara/tarsali-road
+  name: Tarsali Road
+  kind: area
+  parent: gj/vadodara
+  aliases:
+  - tarsali road
+- id: gj/bharuch/tavra
+  name: Tavra
+  kind: area
+  parent: gj/bharuch
+  aliases:
+  - tavra
+- id: gj/bharuch/tavra-road
+  name: Tavra Road
+  kind: area
+  parent: gj/bharuch
+  aliases:
+  - tavra road
+- id: gj/surat/telada
+  name: Telada
+  kind: area
+  parent: gj/surat
+  aliases:
+  - telada
+- id: gj/ahmedabad/telav
+  name: Telav
+  kind: area
+  parent: gj/ahmedabad
+  aliases:
+  - telav
+- id: gj/ahmedabad/thakkarbapa-nagar-road
+  name: Thakkarbapa Nagar Road
+  kind: area
+  parent: gj/ahmedabad
+  aliases:
+  - thakkarbapa nagar road
+- id: gj/ahmedabad/thakkarbapanagar
+  name: Thakkarbapanagar
+  kind: area
+  parent: gj/ahmedabad
+  aliases:
+  - thakkarbapanagar
+- id: gj/ahmedabad/thaltej-road
+  name: Thaltej Road
+  kind: area
+  parent: gj/ahmedabad
+  aliases:
+  - thaltej road
+- id: gj/ahmedabad/thaltej-shilaj-road
+  name: Thaltej Shilaj Road
+  kind: area
+  parent: gj/ahmedabad
+  aliases:
+  - thaltej shilaj road
+- id: gj/mehsana/thol
+  name: Thol
+  kind: area
+  parent: gj/mehsana
+  aliases:
+  - thol
+- id: gj/gandhinagar/thol-road
+  name: Thol Road
+  kind: area
+  parent: gj/gandhinagar
+  aliases:
+  - thol road
+- id: gj/bhavnagar/tilak-nagar
+  name: Tilak Nagar
+  kind: area
+  parent: gj/bhavnagar
+  aliases:
+  - alias: tilak nagar
+    scope: gj/bhavnagar
+- id: gj/vadodara/tilak-nagar
+  name: Tilak Nagar
+  kind: area
+  parent: gj/vadodara
+  aliases:
+  - alias: tilak nagar
+    scope: gj/vadodara
+- id: gj/surat/timaliya-wad
+  name: Timaliya Wad
+  kind: area
+  parent: gj/surat
+  aliases:
+  - timaliya wad
+- id: gj/ahmedabad/timba
+  name: Timba
+  kind: area
+  parent: gj/ahmedabad
+  aliases:
+  - alias: timba
+    scope: gj/ahmedabad
+- id: gj/godhra/timba
+  name: Timba
+  kind: area
+  parent: gj/godhra
+  aliases:
+  - alias: timba
+    scope: gj/godhra
+- id: gj/junagadh/timbavadi
+  name: Timbavadi
+  kind: area
+  parent: gj/junagadh
+  aliases:
+  - timbavadi
+- id: gj/vadodara/timbi
+  name: Timbi
+  kind: area
+  parent: gj/vadodara
+  aliases:
+  - timbi
+- id: gj/rajkot/tirupati-nagar
+  name: Tirupati Nagar
+  kind: area
+  parent: gj/rajkot
+  aliases:
+  - alias: tirupati nagar
+    scope: gj/rajkot
+- id: gj/surat/tirupati-nagar
+  name: Tirupati Nagar
+  kind: area
+  parent: gj/surat
+  aliases:
+  - alias: tirupati nagar
+    scope: gj/surat
+- id: gj/valsad/tithal
+  name: Tithal
+  kind: area
+  parent: gj/valsad
+  aliases:
+  - tithal
+- id: gj/valsad/tithal-road
+  name: Tithal Road
+  kind: area
+  parent: gj/valsad
+  aliases:
+  - tithal road
+- id: gj/valsad/tithal-village
+  name: Tithal Village
+  kind: area
+  parent: gj/valsad
+  aliases:
+  - tithal village
+- id: gj/ahmedabad/tragad-road
+  name: Tragad Road
+  kind: area
+  parent: gj/ahmedabad
+  aliases:
+  - tragad road
+- id: gj/rajkot/tramba
+  name: Tramba
+  kind: area
+  parent: gj/rajkot
+  aliases:
+  - tramba
+- id: gj/rajkot/tricon-bagh
+  name: Tricon Bagh
+  kind: area
+  parent: gj/rajkot
+  aliases:
+  - tricon bagh
+- id: gj/surat/trikamnagar-1
+  name: Trikamnagar 1
+  kind: area
+  parent: gj/surat
+  aliases:
+  - trikamnagar 1
+- id: gj/vapi/tukwada
+  name: Tukwada
+  kind: area
+  parent: gj/vapi
+  aliases:
+  - tukwada
+- id: gj/rajkot/tulsi-park
+  name: Tulsi Park
+  kind: area
+  parent: gj/rajkot
+  aliases:
+  - tulsi park
+- id: gj/bharuch/tulsidham-road
+  name: Tulsidham Road
+  kind: area
+  parent: gj/bharuch
+  aliases:
+  - tulsidham road
+- id: gj/surat/tunki
+  name: Tunki
+  kind: area
+  parent: gj/surat
+  aliases:
+  - tunki
+- id: gj/rajkot/uday-nagar
+  name: Uday Nagar
+  kind: area
+  parent: gj/rajkot
+  aliases:
+  - uday nagar
+- id: gj/surat/udhana
+  name: Udhana
+  kind: area
+  parent: gj/surat
+  aliases:
+  - udhana
+- id: gj/surat/udhana-darwaja
+  name: Udhana Darwaja
+  kind: area
+  parent: gj/surat
+  aliases:
+  - udhana darwaja
+- id: gj/surat/udhana-gate
+  name: Udhana Gate
+  kind: area
+  parent: gj/surat
+  aliases:
+  - udhana gate
+- id: gj/surat/udhana-magdalla-road
+  name: Udhana Magdalla Road
+  kind: area
+  parent: gj/surat
+  aliases:
+  - udhana magdalla road
+- id: gj/surat/udhana-main-road
+  name: Udhana Main Road
+  kind: area
+  parent: gj/surat
+  aliases:
+  - udhana main road
+- id: gj/surat/udhna
+  name: Udhna
+  kind: area
+  parent: gj/surat
+  aliases:
+  - udhna
+- id: gj/valsad/udvada
+  name: Udvada
+  kind: area
+  parent: gj/valsad
+  aliases:
+  - udvada
+- id: gj/bharuch/umarwada
+  name: Umarwada
+  kind: area
+  parent: gj/bharuch
+  aliases:
+  - alias: umarwada
+    scope: gj/bharuch
+- id: gj/surat/umarwada
+  name: Umarwada
+  kind: area
+  parent: gj/surat
+  aliases:
+  - alias: umarwada
+    scope: gj/surat
+- id: gj/valsad/umbergaon
+  name: Umbergaon
+  kind: area
+  parent: gj/valsad
+  aliases:
+  - umbergaon
+- id: gj/anand/umeta
+  name: Umeta
+  kind: area
+  parent: gj/anand
+  aliases:
+  - alias: umeta
+    scope: gj/anand
+- id: gj/vadodara/umeta
+  name: Umeta
+  kind: area
+  parent: gj/vadodara
+  aliases:
+  - alias: umeta
+    scope: gj/vadodara
+- id: gj/surat/umra
+  name: Umra
+  kind: area
+  parent: gj/surat
+  aliases:
+  - umra
+- id: gj/anand/umreth
+  name: Umreth
+  kind: area
+  parent: gj/anand
+  aliases:
+  - umreth
+- id: gj/vadodara/undera
+  name: Undera
+  kind: area
+  parent: gj/vadodara
+  aliases:
+  - undera
+- id: gj/ahmedabad/university-area
+  name: University Area
+  kind: area
+  parent: gj/ahmedabad
+  aliases:
+  - university area
+- id: gj/ahmedabad/university-road
+  name: University Road
+  kind: area
+  parent: gj/ahmedabad
+  aliases:
+  - alias: university road
+    scope: gj/ahmedabad
+- id: gj/rajkot/university-road
+  name: University Road
+  kind: area
+  parent: gj/rajkot
+  aliases:
+  - alias: university road
+    scope: gj/rajkot
+- id: gj/surat/unn
+  name: Unn
+  kind: area
+  parent: gj/surat
+  aliases:
+  - unn
+- id: gj/rajkot/upleta
+  name: Upleta
+  kind: area
+  parent: gj/rajkot
+  aliases:
+  - upleta
+- id: gj/ahmedabad/usman-pura
+  name: Usman Pura
+  kind: area
+  parent: gj/ahmedabad
+  aliases:
+  - usman pura
+- id: gj/surat/utran
+  name: Utran
+  kind: area
+  parent: gj/surat
+  aliases:
+  - utran
+- id: gj/nadiad/uttarsanda
+  name: Uttarsanda
+  kind: area
+  parent: gj/nadiad
+  aliases:
+  - uttarsanda
+- id: gj/surat/uttran
+  name: Uttran
+  kind: area
+  parent: gj/surat
+  aliases:
+  - uttran
+- id: gj/gandhinagar/uvarsad
+  name: Uvarsad
+  kind: area
+  parent: gj/gandhinagar
+  aliases:
+  - uvarsad
+  listed_under:
+  - gj/ahmedabad
+- id: gj/anand/v-v-nagar
+  name: V V Nagar
+  kind: area
+  parent: gj/anand
+  aliases:
+  - v v nagar
+- id: gj/bharuch/vadadla
+  name: Vadadla
+  kind: area
+  parent: gj/bharuch
+  aliases:
+  - alias: vadadla
+    scope: gj/bharuch
+- id: gj/vadodara/vadadla
+  name: Vadadla
+  kind: area
+  parent: gj/vadodara
+  aliases:
+  - alias: vadadla
+    scope: gj/vadodara
+- id: gj/vadodara/vadiwadi
+  name: Vadiwadi
+  kind: area
+  parent: gj/vadodara
+  aliases:
+  - vadiwadi
+- id: gj/anand/vadod
+  name: Vadod
+  kind: area
+  parent: gj/anand
+  aliases:
+  - alias: vadod
+    scope: gj/anand
+- id: gj/surat/vadod
+  name: Vadod
+  kind: area
+  parent: gj/surat
+  aliases:
+  - alias: vadod
+    scope: gj/surat
+- id: gj/surat/vadod-bhestan
+  name: Vadod Bhestan
+  kind: area
+  parent: gj/surat
+  aliases:
+  - vadod bhestan
+- id: gj/surat/vadod-gam
+  name: Vadod Gam
+  kind: area
+  parent: gj/surat
+  aliases:
+  - vadod gam
+- id: gj/vadodara/vadodar
+  name: Vadodar
+  kind: area
+  parent: gj/vadodara
+  aliases:
+  - vadodar
+- id: gj/vadodara/vadodara-halol-highway
+  name: VadodarA-Halol Highway
+  kind: area
+  parent: gj/vadodara
+  aliases:
+  - vadodara halol highway
+- id: gj/vadodara/vadodara-savli-road
+  name: Vadodara - Savli Road
+  kind: area
+  parent: gj/vadodara
+  aliases:
+  - vadodara savli road
+- id: gj/ahmedabad/vadsar
+  name: Vadsar
+  kind: area
+  parent: gj/ahmedabad
+  aliases:
+  - alias: vadsar
+    scope: gj/ahmedabad
+  listed_under:
+  - gj/gandhinagar
+- id: gj/vadodara/vadsar
+  name: Vadsar
+  kind: area
+  parent: gj/vadodara
+  aliases:
+  - alias: vadsar
+    scope: gj/vadodara
+- id: gj/surat/vaghech-kuvadiya
+  name: Vaghech Kuvadiya
+  kind: area
+  parent: gj/surat
+  aliases:
+  - vaghech kuvadiya
+- id: gj/vadodara/vaikunth-society-1
+  name: Vaikunth Society 1
+  kind: area
+  parent: gj/vadodara
+  aliases:
+  - vaikunth society 1
+- id: gj/nadiad/vaishali-cinema-road
+  name: Vaishali Cinema Road
+  kind: area
+  parent: gj/nadiad
+  aliases:
+  - vaishali cinema road
+- id: gj/rajkot/vaishali-nagar
+  name: Vaishali Nagar
+  kind: area
+  parent: gj/rajkot
+  aliases:
+  - vaishali nagar
+- id: gj/rajkot/vajdi
+  name: Vajdi
+  kind: area
+  parent: gj/rajkot
+  aliases:
+  - vajdi
+- id: gj/gandhinagar/valad
+  name: Valad
+  kind: area
+  parent: gj/gandhinagar
+  aliases:
+  - valad
+- id: gj/surat/valak
+  name: Valak
+  kind: area
+  parent: gj/surat
+  aliases:
+  - valak
+- id: gj/jamnagar/valkeshwari
+  name: Valkeshwari
+  kind: area
+  parent: gj/jamnagar
+  aliases:
+  - valkeshwari
+- id: gj/anand/vallabh-vidyanagar
+  name: Vallabh Vidyanagar
+  kind: area
+  parent: gj/anand
+  aliases:
+  - vallabh vidyanagar
+- id: gj/valsad/valsad-atul-road
+  name: Valsad Atul Road
+  kind: area
+  parent: gj/valsad
+  aliases:
+  - valsad atul road
+- id: gj/valsad/valsad-dharampur-road
+  name: Valsad Dharampur Road
+  kind: area
+  parent: gj/valsad
+  aliases:
+  - valsad dharampur road
+- id: gj/surat/vanakala
+  name: Vanakala
+  kind: area
+  parent: gj/surat
+  aliases:
+  - vanakala
+- id: gj/ahmedabad/vanch
+  name: Vanch
+  kind: area
+  parent: gj/ahmedabad
+  aliases:
+  - vanch
+- id: gj/ahmedabad/vandematram-arcade
+  name: Vandematram Arcade
+  kind: area
+  parent: gj/ahmedabad
+  aliases:
+  - vandematram arcade
+- id: gj/nadiad/vaniya-vad
+  name: Vaniya Vad
+  kind: area
+  parent: gj/nadiad
+  aliases:
+  - vaniya vad
+- id: gj/rajkot/vaniyavadi
+  name: Vaniyavadi
+  kind: area
+  parent: gj/rajkot
+  aliases:
+  - vaniyavadi
+- id: gj/surat/vankala
+  name: Vankala
+  kind: area
+  parent: gj/surat
+  aliases:
+  - vankala
+- id: gj/ahmedabad/vanthal
+  name: Vanthal
+  kind: area
+  parent: gj/ahmedabad
+  aliases:
+  - vanthal
+- id: gj/junagadh/vanthali-road
+  name: Vanthali Road
+  kind: area
+  parent: gj/junagadh
+  aliases:
+  - vanthali road
+- id: gj/surat/vanz
+  name: Vanz
+  kind: area
+  parent: gj/surat
+  aliases:
+  - vanz
+- id: gj/surat/varachha
+  name: Varachha
+  kind: area
+  parent: gj/surat
+  aliases:
+  - varachha
+- id: gj/surat/varachha-main-road
+  name: Varachha Main Road
+  kind: area
+  parent: gj/surat
+  aliases:
+  - varachha main road
+- id: gj/rajkot/vardhman-nagar
+  name: Vardhman Nagar
+  kind: area
+  parent: gj/rajkot
+  aliases:
+  - vardhman nagar
+- id: gj/surat/variav
+  name: Variav
+  kind: area
+  parent: gj/surat
+  aliases:
+  - variav
+- id: gj/nadiad/varsola
+  name: Varsola
+  kind: area
+  parent: gj/nadiad
+  aliases:
+  - varsola
+- id: gj/ahmedabad/vasana
+  name: Vasana
+  kind: area
+  parent: gj/ahmedabad
+  aliases:
+  - vasana
+- id: gj/gandhinagar/vasana-hadmatia
+  name: Vasana Hadmatia
+  kind: area
+  parent: gj/gandhinagar
+  aliases:
+  - vasana hadmatia
+- id: gj/ahmedabad/vasant-vihar
+  name: Vasant Vihar
+  kind: area
+  parent: gj/ahmedabad
+  aliases:
+  - alias: vasant vihar
+    scope: gj/ahmedabad
+- id: gj/vadodara/vasant-vihar
+  name: Vasant Vihar
+  kind: area
+  parent: gj/vadodara
+  aliases:
+  - alias: vasant vihar
+    scope: gj/vadodara
+- id: gj/valsad/vashiyar
+  name: Vashiyar
+  kind: area
+  parent: gj/valsad
+  aliases:
+  - vashiyar
+- id: gj/vadodara/vasna-bhayli-main-road
+  name: Vasna Bhayli Main Road
+  kind: area
+  parent: gj/vadodara
+  aliases:
+  - vasna bhayli main road
+- id: gj/vadodara/vasna-bhayli-road
+  name: Vasna Bhayli Road
+  kind: area
+  parent: gj/vadodara
+  aliases:
+  - vasna bhayli road
+- id: gj/vadodara/vasna-road
+  name: Vasna Road
+  kind: area
+  parent: gj/vadodara
+  aliases:
+  - vasna road
+- id: gj/ahmedabad/vastral-road
+  name: Vastral Road
+  kind: area
+  parent: gj/ahmedabad
+  aliases:
+  - vastral road
+- id: gj/ahmedabad/vastral-singarva-road
+  name: Vastral Singarva Road
+  kind: area
+  parent: gj/ahmedabad
+  aliases:
+  - vastral singarva road
+- id: gj/ahmedabad/vastrapur-gam
+  name: Vastrapur Gam
+  kind: area
+  parent: gj/ahmedabad
+  aliases:
+  - vastrapur gam
+- id: gj/vapi/vatar
+  name: Vatar
+  kind: area
+  parent: gj/vapi
+  aliases:
+  - vatar
+- id: gj/ahmedabad/vatva
+  name: Vatva
+  kind: area
+  parent: gj/ahmedabad
+  aliases:
+  - vatva
+- id: gj/surat/vav
+  name: Vav
+  kind: area
+  parent: gj/surat
+  aliases:
+  - vav
+- id: gj/godhra/vavadi-bujarg-part
+  name: Vavadi Bujarg Part
+  kind: area
+  parent: gj/godhra
+  aliases:
+  - vavadi bujarg part
+- id: gj/rajkot/vavdi
+  name: Vavdi
+  kind: area
+  parent: gj/rajkot
+  aliases:
+  - vavdi
+- id: gj/morbi/vavdi-road
+  name: Vavdi Road
+  kind: area
+  parent: gj/morbi
+  aliases:
+  - vavdi road
+- id: gj/gandhinagar/vavol
+  name: Vavol
+  kind: area
+  parent: gj/gandhinagar
+  aliases:
+  - vavol
+  listed_under:
+  - gj/ahmedabad
+- id: gj/gandhinagar/vayana
+  name: Vayana
+  kind: area
+  parent: gj/gandhinagar
+  aliases:
+  - vayana
+- id: gj/surat/ved
+  name: Ved
+  kind: area
+  parent: gj/surat
+  aliases:
+  - ved
+- id: gj/jamnagar/vedi-bandar-road
+  name: Vedi Bandar Road
+  kind: area
+  parent: gj/jamnagar
+  aliases:
+  - vedi bandar road
+- id: gj/navsari/vejalpore
+  name: Vejalpore
+  kind: area
+  parent: gj/navsari
+  aliases:
+  - vejalpore
+- id: gj/ahmedabad/vejalpur-road
+  name: Vejalpur Road
+  kind: area
+  parent: gj/ahmedabad
+  aliases:
+  - vejalpur road
+- id: gj/surat/velachha
+  name: Velachha
+  kind: area
+  parent: gj/surat
+  aliases:
+  - velachha
+- id: gj/surat/velanja
+  name: Velanja
+  kind: area
+  parent: gj/surat
+  aliases:
+  - velanja
+- id: gj/vadodara/vemali
+  name: Vemali
+  kind: area
+  parent: gj/vadodara
+  aliases:
+  - vemali
+- id: gj/ahmedabad/venus-amadeus-jodhpur-village
+  name: Venus Amadeus  Jodhpur Village
+  kind: area
+  parent: gj/ahmedabad
+  aliases:
+  - venus amadeus jodhpur village
+- id: gj/junagadh/veraval
+  name: Veraval
+  kind: area
+  parent: gj/junagadh
+  aliases:
+  - veraval
+- id: gj/surat/vesu
+  name: Vesu
+  kind: area
+  parent: gj/surat
+  aliases:
+  - vesu
+- id: gj/surat/vesu-canal-road
+  name: Vesu Canal Road
+  kind: area
+  parent: gj/surat
+  aliases:
+  - vesu canal road
+- id: gj/rajkot/vidhut-nagar
+  name: Vidhut Nagar
+  kind: area
+  parent: gj/rajkot
+  aliases:
+  - vidhut nagar
+- id: gj/anand/vidhya-dairy-road
+  name: Vidhya Dairy Road
+  kind: area
+  parent: gj/anand
+  aliases:
+  - vidhya dairy road
+- id: gj/vadodara/vidyutnagar-colony
+  name: Vidyutnagar Colony
+  kind: area
+  parent: gj/vadodara
+  aliases:
+  - vidyutnagar colony
+- id: gj/ahmedabad/vijay-cross-road
+  name: Vijay Cross Road
+  kind: area
+  parent: gj/ahmedabad
+  aliases:
+  - vijay cross road
+- id: gj/ahmedabad/vijay-nagar
+  name: Vijay Nagar
+  kind: area
+  parent: gj/ahmedabad
+  aliases:
+  - alias: vijay nagar
+    scope: gj/ahmedabad
+- id: gj/surat/vijay-nagar
+  name: Vijay Nagar
+  kind: area
+  parent: gj/surat
+  aliases:
+  - alias: vijay nagar
+    scope: gj/surat
+- id: gj/vadodara/vijay-nagar
+  name: Vijay Nagar
+  kind: area
+  parent: gj/vadodara
+  aliases:
+  - alias: vijay nagar
+    scope: gj/vadodara
+- id: gj/ahmedabad/vijaynagar-naranpura
+  name: Vijaynagar Naranpura
+  kind: area
+  parent: gj/ahmedabad
+  aliases:
+  - vijaynagar naranpura
+- id: gj/rajkot/vimal-nagar
+  name: Vimal Nagar
+  kind: area
+  parent: gj/rajkot
+  aliases:
+  - vimal nagar
+- id: gj/rajkot/vinayak-nagar
+  name: Vinayak Nagar
+  kind: area
+  parent: gj/rajkot
+  aliases:
+  - vinayak nagar
+- id: gj/ahmedabad/vinchhiya
+  name: Vinchhiya
+  kind: area
+  parent: gj/ahmedabad
+  aliases:
+  - vinchhiya
+- id: gj/anand/vinukaka-marg
+  name: Vinukaka Marg
+  kind: area
+  parent: gj/anand
+  aliases:
+  - vinukaka marg
+- id: gj/ahmedabad/vinzol
+  name: Vinzol
+  kind: area
+  parent: gj/ahmedabad
+  aliases:
+  - vinzol
+- id: gj/surat/vip-road
+  name: VIP Road
+  kind: area
+  parent: gj/surat
+  aliases:
+  - alias: vip road
+    scope: gj/surat
+- id: gj/vadodara/vip-road
+  name: VIP Road
+  kind: area
+  parent: gj/vadodara
+  aliases:
+  - alias: vip road
+    scope: gj/vadodara
+- id: gj/surat/vip-road-vesu
+  name: Vip Road Vesu
+  kind: area
+  parent: gj/surat
+  aliases:
+  - vip road vesu
+- id: gj/ahmedabad/viramgam
+  name: Viramgam
+  kind: area
+  parent: gj/ahmedabad
+  aliases:
+  - viramgam
+- id: gj/ahmedabad/virat-nagar-nikol
+  name: Virat Nagar Nikol
+  kind: area
+  parent: gj/ahmedabad
+  aliases:
+  - virat nagar nikol
+- id: gj/ahmedabad/virat-nagar-road
+  name: Virat Nagar Road
+  kind: area
+  parent: gj/ahmedabad
+  aliases:
+  - virat nagar road
+- id: gj/rajkot/virpa-nagar
+  name: Virpa Nagar
+  kind: area
+  parent: gj/rajkot
+  aliases:
+  - virpa nagar
+- id: gj/ahmedabad/visalpur
+  name: Visalpur
+  kind: area
+  parent: gj/ahmedabad
+  aliases:
+  - visalpur
+- id: gj/junagadh/visavadar
+  name: Visavadar
+  kind: area
+  parent: gj/junagadh
+  aliases:
+  - visavadar
+- id: gj/surat/vishal-nagar
+  name: Vishal Nagar
+  kind: area
+  parent: gj/surat
+  aliases:
+  - vishal nagar
+- id: gj/ahmedabad/vishala
+  name: Vishala
+  kind: area
+  parent: gj/ahmedabad
+  aliases:
+  - vishala
+- id: gj/vadodara/vishwamitri
+  name: Vishwamitri
+  kind: area
+  parent: gj/vadodara
+  aliases:
+  - vishwamitri
+- id: gj/ahmedabad/vishwas-city-2
+  name: Vishwas City 2
+  kind: area
+  parent: gj/ahmedabad
+  aliases:
+  - vishwas city 2
+- id: gj/vadodara/vishwas-colony
+  name: Vishwas Colony
+  kind: area
+  parent: gj/vadodara
+  aliases:
+  - vishwas colony
+- id: gj/mehsana/visnagar
+  name: Visnagar
+  kind: area
+  parent: gj/mehsana
+  aliases:
+  - visnagar
+- id: gj/vadodara/vrundavan
+  name: Vrundavan
+  kind: area
+  parent: gj/vadodara
+  aliases:
+  - vrundavan
+- id: gj/ahmedabad/vrundavan-naroda-business-point-vasant-vihar-2
+  name: Vrundavan Naroda Business Point  Vasant Vihar 2
+  kind: area
+  parent: gj/ahmedabad
+  aliases:
+  - vrundavan naroda business point vasant vihar 2
+- id: gj/rajkot/vrundavan-society
+  name: Vrundavan Society
+  kind: area
+  parent: gj/rajkot
+  aliases:
+  - vrundavan society
+- id: gj/ahmedabad/vrundavan-society-anand-nagar
+  name: Vrundavan Society Anand Nagar
+  kind: area
+  parent: gj/ahmedabad
+  aliases:
+  - vrundavan society anand nagar
+- id: gj/surat/vyara
+  name: Vyara
+  kind: area
+  parent: gj/surat
+  aliases:
+  - alias: vyara
+    scope: gj/surat
+- id: gj/vadodara/vyara
+  name: Vyara
+  kind: area
+  parent: gj/vadodara
+  aliases:
+  - alias: vyara
+    scope: gj/vadodara
+- id: gj/surendranagar/wadhwan
+  name: Wadhwan
+  kind: area
+  parent: gj/surendranagar
+  aliases:
+  - wadhwan
+- id: gj/vadodara/wadi
+  name: Wadi
+  kind: area
+  parent: gj/vadodara
+  aliases:
+  - wadi
+- id: gj/bhavnagar/waghawadi-road
+  name: Waghawadi Road
+  kind: area
+  parent: gj/bhavnagar
+  aliases:
+  - waghawadi road
+- id: gj/vadodara/waghodia
+  name: Waghodia
+  kind: area
+  parent: gj/vadodara
+  aliases:
+  - waghodia
+- id: gj/vadodara/waghodia-ina
+  name: Waghodia INA
+  kind: area
+  parent: gj/vadodara
+  aliases:
+  - waghodia ina
+- id: gj/vadodara/waghodia-road
+  name: Waghodia Road
+  kind: area
+  parent: gj/vadodara
+  aliases:
+  - waghodia road
+- id: gj/morbi/wankaner
+  name: Wankaner
+  kind: area
+  parent: gj/morbi
+  aliases:
+  - wankaner
+- id: gj/ahmedabad/wapa
+  name: Wapa
+  kind: area
+  parent: gj/ahmedabad
+  aliases:
+  - wapa
+- id: gj/vadodara/warashiya
+  name: Warashiya
+  kind: area
+  parent: gj/vadodara
+  aliases:
+  - warashiya
+- id: gj/vadodara/warasiya
+  name: Warasiya
+  kind: area
+  parent: gj/vadodara
+  aliases:
+  - warasiya
+- id: gj/gandhidham/ward-7
+  name: Ward 7
+  kind: area
+  parent: gj/gandhidham
+  aliases:
+  - ward 7
+- id: gj/mehsana/wide-angle
+  name: Wide Angle
+  kind: area
+  parent: gj/mehsana
+  aliases:
+  - wide angle
+- id: gj/rajkot/yagnik-road
+  name: Yagnik Road
+  kind: area
+  parent: gj/rajkot
+  aliases:
+  - yagnik road
+- id: gj/vadodara/yakutpura
+  name: Yakutpura
+  kind: area
+  parent: gj/vadodara
+  aliases:
+  - yakutpura
+- id: gj/ahmedabad/yashasvi-hrg-crossroads-swastik-society
+  name: Yashasvi HRG Crossroads  Swastik Society
+  kind: area
+  parent: gj/ahmedabad
+  aliases:
+  - yashasvi hrg crossroads swastik society
+- id: gj/ahmedabad/yogeshwar-park
+  name: Yogeshwar Park
+  kind: area
+  parent: gj/ahmedabad
+  aliases:
+  - alias: yogeshwar park
+    scope: gj/ahmedabad
+- id: gj/rajkot/yogeshwar-park
+  name: Yogeshwar Park
+  kind: area
+  parent: gj/rajkot
+  aliases:
+  - alias: yogeshwar park
+    scope: gj/rajkot
+- id: gj/jamnagar/yogeswar-dham-colony
+  name: Yogeswar Dham Colony
+  kind: area
+  parent: gj/jamnagar
+  aliases:
+  - yogeswar dham colony
+- id: gj/nadiad/yogi-nagar
+  name: Yogi Nagar
+  kind: area
+  parent: gj/nadiad
+  aliases:
+  - alias: yogi nagar
+    scope: gj/nadiad
+- id: gj/rajkot/yogi-nagar
+  name: Yogi Nagar
+  kind: area
+  parent: gj/rajkot
+  aliases:
+  - alias: yogi nagar
+    scope: gj/rajkot
+- id: gj/surat/yoginagar-society
+  name: Yoginagar Society
+  kind: area
+  parent: gj/surat
+  aliases:
+  - yoginagar society
+- id: gj/bharuch/zadeshwar
+  name: Zadeshwar
+  kind: area
+  parent: gj/bharuch
+  aliases:
+  - zadeshwar
+- id: gj/bharuch/zadeshwar-road
+  name: Zadeshwar Road
+  kind: area
+  parent: gj/bharuch
+  aliases:
+  - zadeshwar road
+- id: gj/bharuch/zanor
+  name: Zanor
+  kind: area
+  parent: gj/bharuch
+  aliases:
+  - zanor
+- id: gj/junagadh/zanzarda
+  name: Zanzarda
+  kind: area
+  parent: gj/junagadh
+  aliases:
+  - zanzarda
+- id: gj/junagadh/zanzarda-road
+  name: Zanzarda Road
+  kind: area
+  parent: gj/junagadh
+  aliases:
+  - zanzarda road
+- id: gj/surat/zapa-bazar
+  name: Zapa Bazar
+  kind: area
+  parent: gj/surat
+  aliases:
+  - zapa bazar

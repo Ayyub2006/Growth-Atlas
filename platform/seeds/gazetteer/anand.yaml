@@ -1,0 +1,137 @@
+version: 1
+district: Anand
+exclude_phrases:  # never place a project: taluka labels and roads named after two places (they run between them); the named area wins
+- karamsad vidyanagar road
+- karamsad vidhyanagar road
+- vidyanagar karamsad road
+- anand sojitra road
+- anand vidyanagar road
+- anand karamsad road
+- bakrol vadtal road
+- vadtal bakrol road
+- karamsad gana road
+- gana karamsad road
+- anand borsad road
+- anand umreth road
+- ta anand
+- ta umreth
+- ta borsad
+- ta anklav
+- ta petlad
+- ta khambhat
+- ta sojitra
+- ta tarapur
+- tal anand
+- tal umreth
+- tal borsad
+- tal anklav
+- tal petlad
+- tal khambhat
+- tal sojitra
+- tal tarapur
+- taluka anand
+- taluka umreth
+- taluka borsad
+- taluka anklav
+- taluka petlad
+- taluka khambhat
+- taluka sojitra
+- taluka tarapur
+- t anand
+- t umreth
+- t borsad
+- t anklav
+- t petlad
+- t khambhat
+- t sojitra
+- t tarapur
+note: >-
+  Hand-curated from GujRERA Anand-district register addresses (word frequencies, 2026-11-27). Areas are the Anand DISTRICT market
+  (Umreth, Borsad and Sojitra are district towns). Taluka labels are administrative context, never areas.
+localities:
+- key: vallabh_vidyanagar
+  name: Vallabh Vidyanagar
+  aliases:
+  - vallabh vidyanagar
+  - vallabhvidyanagar
+  - vallabh vidhyanagar
+  - vidyanagar
+  - vidhyanagar
+- key: karamsad
+  name: Karamsad
+  aliases:
+  - karamsad
+  - karamsad road
+- key: bakrol
+  name: Bakrol
+  aliases:
+  - bakrol
+- key: sojitra
+  name: Sojitra
+  aliases:
+  - sojitra
+- key: vadtal
+  name: Vadtal
+  aliases:
+  - vadtal
+- key: lambhvel
+  name: Lambhvel
+  aliases:
+  - lambhvel
+- key: gana
+  name: Gana
+  aliases:
+  - gana
+- key: umreth
+  name: Umreth
+  aliases:
+  - umreth
+- key: borsad
+  name: Borsad
+  aliases:
+  - borsad
+- key: devrajpura
+  name: Devrajpura
+  aliases:
+  - devrajpura
+- key: baliyadev
+  name: Baliyadev
+  aliases:
+  - baliyadev
+- key: mogri
+  name: Mogri
+  aliases:
+  - mogri
+- key: jitodia
+  name: Jitodia
+  aliases:
+  - jitodia
+  - jitodiya
+- key: ode
+  name: Ode
+  aliases:
+  - ode
+- key: nana_kapaya
+  name: Nana Kapaya
+  aliases:
+  - nana kapaya
+- key: sarsa
+  name: Sarsa
+  aliases:
+  - sarsa
+- key: chikhodra
+  name: Chikhodra
+  aliases:
+  - chikhodra
+- key: napad
+  name: Napad
+  aliases:
+  - napad
+- key: boriavi
+  name: Boriavi
+  aliases:
+  - boriavi
+- key: vaso
+  name: Vaso
+  aliases:
+  - vaso

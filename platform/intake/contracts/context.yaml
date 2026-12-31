@@ -1,0 +1,7 @@
+id: context
+title: Context pages (developer sites, AUDA notices, news feeds)
+match: {table: '^context_'}
+key: []
+mode: replace
+link: {by: none}
+publish: {view: context_item, grain: document, geo: [], caveats: "Context, never evidence of price. Developer-quoted prices are not used as market data."}

@@ -1,0 +1,21 @@
+{% extends "base.html" %}
+{% set nav = 'creatives' %}
+{% block title %}Creatives{% endblock %}
+{% block body %}
+<h1>Creatives</h1>
+<p class="lede">Build a creative, check it against our policy as you type, then submit it for review.</p>
+<p><a class="btn" href="/advertiser/creatives/new">New creative</a></p>
+{% if ads %}
+<div class="tablewrap" tabindex="0" role="region" aria-label="Scrollable table"><table>
+  <thead><tr><th scope="col">Headline</th><th scope="col">Slot</th><th scope="col">Format</th><th scope="col">Status</th><th scope="col">Updated</th></tr></thead>
+  <tbody>
+  {% for a in ads %}
+  <tr><td><a href="/advertiser/creatives/{{ a.ad_id }}">{{ a.headline }}</a>{% if a.reject_reason %}<br><span class="err">Rejected: {{ a.reject_reason }}</span>{% endif %}</td>
+    <td>{{ a.slot }}</td><td>{{ 'Image and text' if a.creative_format == 'image_text' else 'Text only' }}</td>
+    <td><span class="state">{{ a.status }}</span></td><td>{{ a.updated_at|ist }}</td></tr>
+  {% endfor %}
+  </tbody></table></div>
+{% else %}
+<div class="empty"><p><strong>No creatives yet</strong></p><p>Start with a headline and a link. The preview shows it in every slot size.</p></div>
+{% endif %}
+{% endblock %}

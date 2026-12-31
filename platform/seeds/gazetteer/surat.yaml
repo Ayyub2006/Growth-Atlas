@@ -1,0 +1,478 @@
+version: 1
+district: Surat
+exclude_phrases:  # never place a project: multi-village T.P. scheme names (a scheme spans villages) and taluka labels
+- adajan rander
+- althan bhatar
+- althan south
+- antroli vankaneda
+- antroli vankaneda chalthan karala
+- ashwanikumar navagam
+- ashwinikumar navagam
+- athwa umra
+- bharthana vesu
+- bhatha bet
+- chaprabhata kosad utran
+- d mart
+- dakhanwad sedhav
+- dindoi bhestan bhedwad
+- dindoli bhedvad bhestan
+- dindoli bhedwad bhestan
+- dindoli bhestan bhedvad
+- dindoli bhestan bhedwad
+- dindoli bhesthan
+- dindoli godadara
+- dindoli godadra
+- dindoli godara
+- dindoli limbayat
+- dubhal magob
+- dumas bhimpor gaviyar
+- dumas bhimpore gavier
+- dumas vanta gavier
+- dumbhal magob
+- gavier wanta dumas
+- ghodadara dindoli
+- godadara dindoli
+- godadra dindol
+- godadra dindoli
+- gothan bharthana kosad kosad variav
+- gothan bharthana kosad kosad variyav
+- gothan bharthana kosad variyav
+- jahangirpura pisad
+- jiav sonali gabheni
+- jiav sonari gabheni
+- jiav soneri gabheni
+- jiyav sonari gabheni
+- kharvasa eklera
+- kharvasa khambasala saniya kande
+- kholvad bhada
+- kholwad bhada
+- kosad bharthana kosad mota varachaa abrama
+- kosad bharthana kosad mota varachha abrama
+- kosad bharthana kosad motavarachha abrama
+- kosad motavarachha abrama
+- kosad variav
+- kosad variyav
+- kosmada khadsad pilodara simada
+- kosmada khadsad pilodra simada
+- kumbharia saroli sania hemad devadh
+- kumbharia saroli saniyahemad devadh
+- kumbhariya saniya hemad devadh saroli
+- kumbhariya saroli devadh saniya hemad
+- kumbhariya saroli sania hemad devadh
+- kumbhariya saroli saniya hemad devadh
+- limbayat dindoli
+- magob dumbhal
+- majura khatodara
+- majura khatodra
+- mota varachha
+- mota varachha utran
+- nana varachha
+- navagaam vav
+- navagam vav
+- non agricultural
+- palanpor bhesan
+- palanpore bhesan
+- palanpore bheshan
+- pali sachin kansad
+- pardi kande sachin kansad
+- part a
+- parvat godadara
+- parvat godadra
+- parvat magob
+- phase ii
+- puna simada
+- rander adajan
+- re survey
+- rundh magdalla
+- rundh vesu
+- rundh vesu magdalla
+- rungh vesu magadalla
+- saniahemad kosmada chhedchha
+- saniya hemad kosmada chedcha
+- saniya hemad kosmada chhedchha
+- saroli kumbhariya saniyahemad devadh
+- sarolikumbhariya saniyahemad devadh
+- sarthana pasodara laskana
+- sarthana pasodr laskana
+- sarthana pasodra laskana
+- sarthana simada
+- sarthana valak
+- sarthina simada
+- simada kosad
+- simada kosmada
+- simada sarthana
+- singanpore tunki
+- sub plot a
+- sub plot b
+- subplot b
+- talangpore umber
+- umra south
+- utran kosad
+- vanakala okha vihel
+- vanakala vihel okha
+- vanakla okha vihal
+- vanakla okha vihel
+- vanakla vihel okha
+- variav kosad
+- ved katargam
+- vesu abhva vesu
+- vesu bharthana
+- vesu bharthana althan
+- vesu bharthana vesu
+- vesu bhimrad
+- vesu magadalla
+- vesu magdalla
+- vesu magdalla abhava
+- vesu magdalla abhva
+- vesu magdalla gavier abhava
+- vesu magdalla gavier abhva
+- vesu magdalla gaviyar abhava
+- vesu rundh magdalla
+- vesu rundh mandalla
+- ta kamrej
+- ta choryasi
+- ta chorasi
+- ta olpad
+- ta palsana
+- ta surat city
+- ta puna
+- ta udhna
+- ta katargam
+- ta majura
+- ta adajan
+- tal kamrej
+- tal choryasi
+- tal chorasi
+- tal olpad
+- tal palsana
+- tal surat city
+- tal puna
+- tal udhna
+- tal katargam
+- tal majura
+- tal adajan
+- taluka kamrej
+- taluka choryasi
+- taluka chorasi
+- taluka olpad
+- taluka palsana
+- taluka surat city
+- taluka puna
+- taluka udhna
+- taluka katargam
+- taluka majura
+- taluka adajan
+- tālukā kamrej
+- tālukā choryasi
+- tālukā chorasi
+- tālukā olpad
+- tālukā palsana
+- tālukā surat city
+- tālukā puna
+- tālukā udhna
+- tālukā katargam
+- tālukā majura
+- tālukā adajan
+- t kamrej
+- t choryasi
+- t chorasi
+- t olpad
+- t palsana
+- t surat city
+- t puna
+- t udhna
+- t katargam
+- t majura
+- t adajan
+note: Hand-curated from GujRERA Surat-district register addresses (frequency of MOJE/T.P. scheme names, 2026-11-27). English
+  aliases only; spelling variants are those seen in the register. Add aliases here, never in code. Short or generic words
+  (Pal, Puna, Okha, Ved) are matched as whole words only and are reviewed in docs/platform/SURAT_GAZETTEER_AUDIT_20261127.md.
+localities:
+- key: vesu
+  name: Vesu
+  aliases:
+  - vesu
+- key: adajan
+  name: Adajan
+  aliases:
+  - adajan
+- key: pal
+  name: Pal
+  aliases:
+  - pal
+- key: palanpor
+  name: Palanpor
+  aliases:
+  - palanpor
+  - palanpore
+  - palanpur
+- key: althan
+  name: Althan
+  aliases:
+  - althan
+- key: bhatar
+  name: Bhatar
+  aliases:
+  - bhatar
+- key: piplod
+  name: Piplod
+  aliases:
+  - piplod
+- key: katargam
+  name: Katargam
+  aliases:
+  - katargam
+- key: varachha
+  name: Varachha
+  aliases:
+  - varachha
+  - varachha road
+- key: mota_varachha
+  name: Mota Varachha
+  aliases:
+  - mota varachha
+  - motavarachha
+  - mota varachha road
+- key: udhna
+  name: Udhna
+  aliases:
+  - udhna
+  - udhana
+- key: dindoli
+  name: Dindoli
+  aliases:
+  - dindoli
+- key: godadara
+  name: Godadara
+  aliases:
+  - godadara
+  - godadra
+- key: pandesara
+  name: Pandesara
+  aliases:
+  - pandesara
+- key: bhestan
+  name: Bhestan
+  aliases:
+  - bhestan
+- key: jahangirpura
+  name: Jahangirpura
+  aliases:
+  - jahangirpura
+- key: jahangirabad
+  name: Jahangirabad
+  aliases:
+  - jahangirabad
+- key: rander
+  name: Rander
+  aliases:
+  - rander
+- key: kosad
+  name: Kosad
+  aliases:
+  - kosad
+- key: utran
+  name: Utran
+  aliases:
+  - utran
+- key: amroli
+  name: Amroli
+  aliases:
+  - amroli
+- key: sachin
+  name: Sachin
+  aliases:
+  - sachin
+- key: pasodara
+  name: Pasodara
+  aliases:
+  - pasodara
+  - pasodra
+- key: kamrej
+  name: Kamrej
+  aliases:
+  - kamrej
+- key: sarthana
+  name: Sarthana
+  aliases:
+  - sarthana
+- key: puna
+  name: Puna
+  aliases:
+  - puna
+- key: parvat_patiya
+  name: Parvat Patiya
+  aliases:
+  - parvat patiya
+  - parvat
+- key: dumas
+  name: Dumas
+  aliases:
+  - dumas
+- key: magdalla
+  name: Magdalla
+  aliases:
+  - magdalla
+- key: athwa
+  name: Athwa
+  aliases:
+  - athwa
+  - athwalines
+  - athwa lines
+- key: variav
+  name: Variav
+  aliases:
+  - variav
+  - variyav
+- key: vankala
+  name: Vankala
+  aliases:
+  - vankala
+  - vanakala
+  - vanakla
+- key: bhimrad
+  name: Bhimrad
+  aliases:
+  - bhimrad
+- key: abrama
+  name: Abrama
+  aliases:
+  - abrama
+- key: kholvad
+  name: Kholvad
+  aliases:
+  - kholvad
+  - kholwad
+- key: simada
+  name: Simada
+  aliases:
+  - simada
+- key: saroli
+  name: Saroli
+  aliases:
+  - saroli
+- key: laskana
+  name: Laskana
+  aliases:
+  - laskana
+- key: valak
+  name: Valak
+  aliases:
+  - valak
+- key: navagam
+  name: Navagam
+  aliases:
+  - navagam
+- key: bharthana
+  name: Bharthana
+  aliases:
+  - bharthana
+- key: bhesan
+  name: Bhesan
+  aliases:
+  - bhesan
+- key: deladva
+  name: Deladva
+  aliases:
+  - deladva
+- key: saniya
+  name: Saniya
+  aliases:
+  - saniya
+  - saniya hemad
+- key: vadod
+  name: Vadod
+  aliases:
+  - vadod
+- key: dabholi
+  name: Dabholi
+  aliases:
+  - dabholi
+- key: karadva
+  name: Karadva
+  aliases:
+  - karadva
+- key: khadsad
+  name: Khadsad
+  aliases:
+  - khadsad
+- key: magob
+  name: Magob
+  aliases:
+  - magob
+- key: rundh
+  name: Rundh
+  aliases:
+  - rundh
+- key: bhedwad
+  name: Bhedwad
+  aliases:
+  - bhedwad
+- key: kumbhariya
+  name: Kumbhariya
+  aliases:
+  - kumbhariya
+- key: singanpor
+  name: Singanpor
+  aliases:
+  - singanpor
+  - singanpore
+- key: kosmada
+  name: Kosmada
+  aliases:
+  - kosmada
+- key: okha
+  name: Okha
+  aliases:
+  - okha
+- key: vihel
+  name: Vihel
+  aliases:
+  - vihel
+- key: kathor
+  name: Kathor
+  aliases:
+  - kathor
+- key: chalthan
+  name: Chalthan
+  aliases:
+  - chalthan
+- key: palsana
+  name: Palsana
+  aliases:
+  - palsana
+- key: olpad
+  name: Olpad
+  aliases:
+  - olpad
+- key: hazira
+  name: Hazira
+  aliases:
+  - hazira
+- key: ichchhapor
+  name: Ichchhapor
+  aliases:
+  - ichchhapor
+  - ichhapor
+- key: citylight
+  name: Citylight
+  aliases:
+  - citylight
+  - city light
+- key: ghod_dod_road
+  name: Ghod Dod Road
+  aliases:
+  - ghod dod road
+  - ghoddod road
+- key: nanpura
+  name: Nanpura
+  aliases:
+  - nanpura
+- key: majura_gate
+  name: Majura Gate
+  aliases:
+  - majura gate
+- key: ved
+  name: Ved
+  aliases:
+  - ved road

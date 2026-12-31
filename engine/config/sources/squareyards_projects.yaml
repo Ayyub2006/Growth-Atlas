@@ -1,0 +1,90 @@
+id: squareyards_projects
+tier: A
+consent: approved
+network: vpn
+vpn_exit: not_india  # Nash 2026-12-01 amendment (applied 2026-12-03, was missed for this source - ERR: 100% vpn_down against the EU rotation pool)
+decision_file: docs/access_decisions/squareyards-projects-2026-11-26.md
+hosts: [www.squareyards.com]
+rate_seconds: 5
+daily_budget: 1000  # raised 2026-12-04 (Nash: cover 23 new cities without starving Gujarat; was 500)
+max_depth: 120  # Ahmedabad alone lists about 2,100 projects, 36 to a page
+contacts: drop
+adapter: squareyards_ld
+seeds:
+  - "https://www.squareyards.com/new-projects-in-ahmedabad"
+  - "https://www.squareyards.com/new-projects-in-surat"
+  - "https://www.squareyards.com/new-projects-in-vadodara"
+  - "https://www.squareyards.com/new-projects-in-rajkot"
+  - "https://www.squareyards.com/new-projects-in-gandhinagar"
+  - "https://www.squareyards.com/new-projects-in-bhavnagar"
+  - "https://www.squareyards.com/new-projects-in-jamnagar"
+  - "https://www.squareyards.com/new-projects-in-junagadh"
+  - "https://www.squareyards.com/new-projects-in-anand"
+  - "https://www.squareyards.com/new-projects-in-bharuch"
+  - "https://www.squareyards.com/new-projects-in-navsari"
+  - "https://www.squareyards.com/new-projects-in-mehsana"
+  - "https://www.squareyards.com/new-projects-in-morbi"
+  - "https://www.squareyards.com/new-projects-in-nadiad"
+  - "https://www.squareyards.com/new-projects-in-surendranagar"
+  - "https://www.squareyards.com/new-projects-in-porbandar"
+  - "https://www.squareyards.com/new-projects-in-valsad"
+  - "https://www.squareyards.com/new-projects-in-vapi"
+  - "https://www.squareyards.com/new-projects-in-bhuj"
+  - "https://www.squareyards.com/new-projects-in-gandhidham"
+  - "https://www.squareyards.com/new-projects-in-palanpur"
+  - "https://www.squareyards.com/new-projects-in-amreli"
+  - "https://www.squareyards.com/new-projects-in-godhra"
+  - "https://www.squareyards.com/new-projects-in-patan"
+  - "https://www.squareyards.com/new-projects-in-dahod"
+  - "https://www.squareyards.com/new-projects-in-kalol"
+  - "https://www.squareyards.com/new-projects-in-sanand"
+  - "https://www.squareyards.com/new-projects-in-dholera"
+  - "https://www.squareyards.com/new-projects-in-gift-city"
+  # the 23 already-imported non-Gujarat cities, Nash 2026-12-04 (same decision file,
+  # scope extended by his direct instruction; see the amendment)
+  - "https://www.squareyards.com/new-projects-in-bengaluru"
+  - "https://www.squareyards.com/new-projects-in-bhubaneswar"
+  - "https://www.squareyards.com/new-projects-in-chandigarh"
+  - "https://www.squareyards.com/new-projects-in-chennai"
+  - "https://www.squareyards.com/new-projects-in-delhi"
+  - "https://www.squareyards.com/new-projects-in-ghaziabad"
+  - "https://www.squareyards.com/new-projects-in-greater-noida"
+  - "https://www.squareyards.com/new-projects-in-gurugram"
+  - "https://www.squareyards.com/new-projects-in-howrah"
+  - "https://www.squareyards.com/new-projects-in-hyderabad"
+  - "https://www.squareyards.com/new-projects-in-jaipur"
+  - "https://www.squareyards.com/new-projects-in-kanpur"
+  - "https://www.squareyards.com/new-projects-in-kochi"
+  - "https://www.squareyards.com/new-projects-in-kolkata"
+  - "https://www.squareyards.com/new-projects-in-lucknow"
+  - "https://www.squareyards.com/new-projects-in-mumbai"
+  - "https://www.squareyards.com/new-projects-in-nagpur"
+  - "https://www.squareyards.com/new-projects-in-navi-mumbai"
+  - "https://www.squareyards.com/new-projects-in-noida"
+  - "https://www.squareyards.com/new-projects-in-patna"
+  - "https://www.squareyards.com/new-projects-in-pune"
+  - "https://www.squareyards.com/new-projects-in-thane"
+  - "https://www.squareyards.com/new-projects-in-thiruvananthapuram"
+  # bhopal + indore, Nash 2026-12-04 (priority cities, same decision file scope as the
+  # 23-city expansion amendment)
+  - "https://www.squareyards.com/new-projects-in-bhopal"
+  - "https://www.squareyards.com/new-projects-in-indore"
+  # Gujarat gap districts, Nash 2026-12-08 (Gujarat-first depth plan, Atlas gap report
+  # 2026-12-08: zero-listing districts Gir Somnath/Aravalli/Sabarkantha/Tapi/Chhota Udepur/
+  # Mahisagar/Narmada/Botad/Devbhumi Dwarka)
+  - "https://www.squareyards.com/new-projects-in-veraval"
+  - "https://www.squareyards.com/new-projects-in-modasa"
+  - "https://www.squareyards.com/new-projects-in-himmatnagar"
+  - "https://www.squareyards.com/new-projects-in-vyara"
+  - "https://www.squareyards.com/new-projects-in-chhota-udepur"
+  - "https://www.squareyards.com/new-projects-in-lunawada"
+  - "https://www.squareyards.com/new-projects-in-rajpipla"
+  - "https://www.squareyards.com/new-projects-in-botad"
+  - "https://www.squareyards.com/new-projects-in-khambhalia"
+  - "https://www.squareyards.com/new-projects-in-dwarka"
+options:
+  revisit_hours: 168
+  stop_when_no_new: true  # rel=next chains end at the first page with nothing new
+  url_allow:  # Gujarat new-project listing pages only (decision file squareyards-projects-2026-11-26)
+    - 'new-projects-in-(ahmedabad|surat|vadodara|rajkot|gandhinagar|bhavnagar|jamnagar|junagadh|anand|bharuch|navsari|mehsana|morbi|nadiad|surendranagar|porbandar|valsad|vapi|bhuj|gandhidham|palanpur|amreli|godhra|patan|dahod|kalol|sanand|dholera|gift-city|bengaluru|bhubaneswar|chandigarh|chennai|delhi|ghaziabad|greater-noida|gurugram|howrah|hyderabad|jaipur|kanpur|kochi|kolkata|lucknow|mumbai|nagpur|navi-mumbai|noida|patna|pune|thane|thiruvananthapuram|bhopal|indore|veraval|modasa|himmatnagar|vyara|chhota-udepur|lunawada|rajpipla|botad|khambhalia|dwarka)$'
+measure_type: context  # developer-quoted launch prices: never enter the asking-price blend

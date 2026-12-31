@@ -1,0 +1,15 @@
+id: 99acres
+tier: B
+consent: pending_consent
+hosts: [www.99acres.com]
+adapter: html_listing
+seeds:
+  - "https://www.99acres.com/"
+  - "https://www.99acres.com/property-in-ahmedabad-ffid"
+  - "https://www.99acres.com/flats-in-ahmedabad-ffid"
+options:
+  item: "article"
+  fields:
+    title: "h2"
+    link: "a@href"
+measure_type: asking_price

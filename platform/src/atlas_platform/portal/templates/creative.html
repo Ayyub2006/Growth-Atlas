@@ -1,0 +1,63 @@
+{% extends "base.html" %}
+{% set nav = 'creatives' %}
+{% block title %}{{ 'Edit creative' if ad else 'New creative' }}{% endblock %}
+{% block body %}
+<h1>{{ ad.headline if ad else 'New creative' }}</h1>
+{% if ad %}<p><span class="state">{{ ad.status }}</span></p>{% endif %}
+{% if ad and ad.reject_reason %}<div role="alert"><strong>Rejected:</strong> {{ ad.reject_reason }}. Edit and submit again.</div>{% endif %}
+<div class="builder">
+<section aria-label="Creative details">
+<form id="creative-form" method="post" action="/advertiser/creatives/save" enctype="multipart/form-data" data-preview="/advertiser/creatives/preview">
+  <input type="hidden" name="csrf_token" value="{{ me.csrf }}">
+  {% if ad %}<input type="hidden" name="ad_id" value="{{ ad.ad_id }}">{% endif %}
+  <fieldset style="border:0;padding:0;margin:0" {% if not editable %}disabled{% endif %}>
+  <label for="slot">Slot</label>
+  <select id="slot" name="slot">{% for s in slots %}<option value="{{ s }}"{% if fields.slot == s %} selected{% endif %}>{{ labels[s] }}</option>{% endfor %}</select>
+  <label for="headline">Headline <span class="hint">up to 60 characters</span></label>
+  <input id="headline" name="headline" value="{{ fields.headline or '' }}" maxlength="120" required>
+  <label for="body">Body text <span class="hint">optional, up to 140 characters</span></label>
+  <textarea id="body" name="body" maxlength="400">{{ fields.body or '' }}</textarea>
+  <label for="cta_url">Link <span class="hint">where Learn more goes; must start with https://</span></label>
+  <input id="cta_url" name="cta_url" type="url" value="{{ fields.cta_url or '' }}" required>
+  {% if me.kind == 'project' %}
+  <label for="rera_project_no">RERA project number</label>
+  <input id="rera_project_no" name="rera_project_no" value="{{ fields.rera_project_no or '' }}" required>
+  <label for="qr">GujRERA QR image <span class="hint">from the project's RERA certificate; PNG, JPEG or WebP, up to 2 MB</span></label>
+  <input id="qr" name="qr" type="file" accept="image/png,image/jpeg,image/webp">
+  {% else %}
+  <label for="rera_agent_no">RERA agent number</label>
+  <input id="rera_agent_no" name="rera_agent_no" value="{{ fields.rera_agent_no or '' }}" required>
+  {% endif %}
+  <label for="image">Image <span class="hint">optional; PNG, JPEG or WebP, up to 2 MB</span></label>
+  <input id="image" name="image" type="file" accept="image/png,image/jpeg,image/webp">
+  {% if ad and ad.image_url %}<label><input type="checkbox" name="remove_image" value="yes"> Remove the current image</label>{% endif %}
+  <p><button type="submit">Save draft</button></p>
+  </fieldset>
+</form>
+{% if ad and editable %}
+<form method="post" action="/advertiser/creatives/{{ ad.ad_id }}/submit">
+  <input type="hidden" name="csrf_token" value="{{ me.csrf }}">
+  <button type="submit" class="ghost"{% if not ready %} aria-describedby="checks-title"{% endif %}>Submit for review</button>
+  <span class="hint">Submitting locks the creative until we review it.</span>
+</form>
+{% endif %}
+<h2 id="checks-title">Checklist</h2>
+<p id="checks-status" class="muted" role="status" aria-live="polite">{{ 'All required checks pass.' if ready else 'Some required checks are not met yet.' }}</p>
+<ul class="checks" id="checklist">
+{% for c in checklist %}
+  <li class="{{ 'ok' if c.ok else ('bad' if c.ok == false else '') }}"><span class="mark">{{ 'Pass' if c.ok else ('Fix' if c.ok == false else 'Note') }}</span><span><strong>{{ c.label }}</strong><br><span class="muted">{{ c.detail }}</span></span></li>
+{% endfor %}
+</ul>
+</section>
+<section aria-label="Previews">
+  <h2 style="margin-top:0">Previews</h2>
+  <p class="muted">Exactly how the creative is drawn in each slot on the site. Updates as you type.</p>
+  <div class="pvgrid" id="previews">
+  {% for p in previews %}
+    <div class="pvcell{{ ' wide' if p.slot in ('strip', 'band') else '' }}"><h3>{{ p.label }}</h3><div class="pv" inert>{{ p.html|safe }}</div></div>
+  {% endfor %}
+  </div>
+</section>
+</div>
+{% if editable %}<script src="/advertiser/static/builder.js" defer></script>{% endif %}
+{% endblock %}

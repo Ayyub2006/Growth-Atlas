@@ -1,0 +1,8 @@
+{
+ "source": "Ministry of Housing and Urban Affairs, mission dashboard (https://dashboard.mohua.gov.in/), RERA tile",
+ "read": "2026-11-26",
+ "page_sha256": "6d1f0af7f98923a48308f06ff69340e757a232cdc148825e82db1e6542d6be0e",
+ "projects": 159830,
+ "agents": 112712,
+ "scope": "As labelled on the dashboard: 'Real Estate Projects Registered Under RERA' and 'Real Estate Agents Registered Under RERA'. The page does not define the tally further. Not a count of homes for sale."
+}

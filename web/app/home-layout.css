@@ -1,0 +1,52 @@
+/* India home layout pass (UI UX Pro Max scan 2026-11-26, Nash: too much white space, placements not meaningful).
+   Data-dense dashboard rhythm: sponsor placeholders compact (kept visible to show the slots), hero text top-aligned with the map, national
+   index chart beside its coverage cards, tighter section rhythm. Order: hero, national trend, city trends, Gujarat, directory, method. */
+/* sponsor placeholders stay visible (Nash: show where the slots are) but never stretch into tall empty columns */
+.tpl-main aside[aria-label="Advertisement"] { align-self: flex-start; }
+.tpl-main #states > .b-w > aside.b-ad { min-height: 0 !important; }
+.tpl-main header + section > .b-w { align-items: flex-start !important; }
+.tpl-main header + section { padding-bottom: 24px !important; }
+@media (min-width: 641px) { .tpl-main section { padding-top: 40px !important; } }  /* phones keep their tighter first screen (boards-mobile.css) */
+.mapframe-india .map { height: clamp(320px, 88vw, 500px); }
+@media (min-width: 900px) {
+  .tpl-main .b-g { grid-template-columns: minmax(0, 2fr) minmax(0, 1fr) !important; align-items: start; }
+  .tpl-main .b-g > .b-c:first-child { grid-row: span 3; }
+}
+
+/* design critique (2026-11-26, counter-check of the UI UX Pro Max pass) */
+.tpl-main .b-g > .b-c:nth-child(2) { display: none !important; }  /* coverage now sits in the hero, next to the map it explains */
+.tpl-main .b-g > .b-c:first-child { grid-row: span 2 !important; }
+.tpl-main header + section > .b-w > div:first-child { gap: 16px; }
+/* sponsor placeholders: visible (Nash) but slim rows, not empty boxes */
+.tpl-main header + section aside.b-ad, .tpl-main .b-w > aside.b-ad:only-child { padding: 12px 16px !important; min-height: 0 !important; flex-direction: row !important; flex-wrap: wrap; justify-content: center; align-items: center; gap: 4px 12px !important; }
+
+/* state directory on phones: two columns, long names wrap; the sponsor row sits between the states with data and the rest */
+@media (max-width: 640px) {
+  .tpl-main #states > .b-w > div:first-child > div:nth-child(2) { display: grid !important; grid-template-columns: repeat(2, minmax(0, 1fr)) !important; gap: 8px !important; }
+  .tpl-main #states > .b-w > div:first-child > div:nth-child(2) > a { min-height: 44px; overflow-wrap: anywhere; }
+  .tpl-main #states > .b-w > div:first-child > div:nth-child(2) > aside { grid-column: 1 / -1; }
+}
+/* phones: the coverage strip follows the KPI tiles (both order 3; DOM order keeps KPIs first, above the consent bar) */
+@media (max-width: 640px) { .tpl-main .hero-coverage { order: 3; } }
+
+/* map no-data + boundaries readable in both themes (Codex dark-map QA 2026-11-26): boundaries get their own token, the
+   "none yet" hatch gets a lifted base and stronger lines in dark so it never melts into the navy map background */
+:root { --pv-line: #ffffff; --pv-none-bg: #eef2f6; --pv-none-line: #94a3b8; }
+:root[data-theme="dark"] { --pv-line: #6b819a; --pv-none-bg: #1c2d44; --pv-none-line: #8fa1b4; }
+.mapframe .mappreview .pv { stroke: var(--pv-line) !important; }
+.pvhatch-bg { fill: var(--pv-none-bg) !important; }
+.pvhatch-line { stroke: var(--pv-none-line) !important; opacity: 0.9 !important; }
+.swatch-none { background: repeating-linear-gradient(45deg, var(--pv-none-bg) 0 3px, var(--pv-none-line) 3px 4px) !important; }
+
+/* ranked link rows (RERA top states): a visible hover/focus cue, the name underlines */
+.rank-row { display: flex; align-items: center; gap: 10px; min-height: 44px; font-size: 13px; font-weight: 600; color: var(--k-text-EAF0F6); text-decoration: none; border-radius: 8px; }
+.rank-row .rank-name { width: 104px; flex: 0 0 auto; }
+.rank-row:hover .rank-name, .rank-row:focus-visible .rank-name { text-decoration: underline; }
+.rank-row:focus-visible { outline: 2px solid var(--k-text-FFC857); outline-offset: 2px; }
+@media (max-width: 360px) { .rank-row { gap: 8px; } .rank-row .rank-name { width: 96px; } }
+
+/* the home search input has an inline outline:0 (from the board template): the form shows the keyboard focus ring instead */
+.tpl-main form:has(#q):focus-within { outline: 2px solid var(--focus); outline-offset: 2px; }
+
+/* the Load row sits inside the map frame's dark surface: give it the frame's inner spacing (Impeccable cramped-padding) */
+.mapframe .maprow { padding: 0 12px 12px; }

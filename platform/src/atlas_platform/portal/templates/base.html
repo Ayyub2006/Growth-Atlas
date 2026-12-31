@@ -1,0 +1,119 @@
+<!doctype html>
+<html lang="en-IN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex,nofollow">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns=%27http://www.w3.org/2000/svg%27 viewBox=%270 0 32 32%27%3E%3Crect width=%2732%27 height=%2732%27 rx=%277%27 fill=%27%230d5c57%27/%3E%3C/svg%3E">
+{% if csrf_token %}<meta name="csrf-token" content="{{ csrf_token }}">{% endif %}
+<title>{% block title %}Advertisers{% endblock %} - Realty Atlas</title>
+<style>
+/* Realty Atlas tokens (web/DESIGN.md). The portal CSP allows no third-party fonts, so system faces stand in for Source Serif 4 and IBM Plex Sans. */
+:root{--bg:#f2f5f4;--surface:#fff;--surface2:#e7ecea;--ink:#16201e;--ink2:#46524f;--line:#cfd6d3;--line2:#dfe5e2;--accent:#0d5c57;--accent-ink:#fff;--accent-soft:#dcebe8;--amber:#8a4b00;--amber-bg:#fdf0d4;--neg:#8a3b2f;--focus:#0b4fbf;--ad-line:#9aa7c4;--ad-ink:#1e2a4a;--sp-1:4px;--sp-2:8px;--sp-3:12px;--sp-4:16px;--sp-6:24px;--sp-8:32px;--r-sm:4px;--r-md:8px;--r-lg:12px;--shadow:0 2px 10px rgba(22,32,30,.12);--serif:"Source Serif 4",Georgia,serif;--sans:"IBM Plex Sans",system-ui,-apple-system,"Segoe UI",sans-serif;color-scheme:light}
+@media (prefers-color-scheme:dark){:root{--bg:#0e1514;--surface:#162120;--surface2:#1d2c2a;--ink:#e7eeec;--ink2:#a9b8b4;--line:#2c3b39;--line2:#233130;--accent:#5cc1b4;--accent-ink:#06201d;--accent-soft:#1d3a37;--amber:#f2c36b;--amber-bg:#3a2d0f;--neg:#f0a090;--focus:#8bb8ff;--ad-line:#5a6a94;--ad-ink:#dbe3fa;color-scheme:dark}}
+*{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.55 var(--sans);font-variant-numeric:tabular-nums}
+h1,h2,h3{font-family:var(--serif);font-weight:600;line-height:1.2;margin:0}
+h1{font-size:1.875rem;margin:var(--sp-4) 0 var(--sp-2)}h2{font-size:1.3rem;margin:var(--sp-6) 0 var(--sp-2)}
+@media (min-width:768px){h1{font-size:2.25rem}}
+a{color:var(--accent)}
+:focus-visible{outline:3px solid var(--focus);outline-offset:2px;border-radius:var(--r-sm)}
+.skip{position:absolute;left:-999px}.skip:focus{left:var(--sp-4);top:var(--sp-2);background:var(--surface);padding:var(--sp-2) var(--sp-3);z-index:9}
+.bar{background:var(--surface);border-bottom:1px solid var(--line)}
+.bar .in{max-width:68rem;margin:0 auto;padding:var(--sp-2) var(--sp-4);display:flex;flex-wrap:wrap;align-items:center;gap:var(--sp-1) var(--sp-6)}
+.brand{display:inline-flex;align-items:center;gap:var(--sp-2);font:600 1.1rem var(--serif);color:var(--ink);text-decoration:none;min-height:48px}
+.brand b{color:var(--accent);font-weight:600}
+.who{margin-left:auto;font-size:.875rem;color:var(--ink2);display:flex;align-items:center;gap:var(--sp-3);flex-wrap:wrap}
+main{max-width:68rem;margin:0 auto;padding:var(--sp-2) var(--sp-4) var(--sp-8)}
+nav.portal{display:flex;flex-wrap:wrap;gap:var(--sp-1);margin:var(--sp-2) 0 var(--sp-4)}
+nav.portal a{padding:var(--sp-2) var(--sp-3);min-height:48px;display:inline-flex;align-items:center;border-radius:var(--r-md);text-decoration:none;color:var(--ink2)}
+nav.portal a:hover{background:var(--surface2);color:var(--ink)}
+nav.portal a[aria-current=page]{background:var(--accent-soft);color:var(--ink);font-weight:600}
+.lede{font:500 1.1875rem/1.35 var(--sans);color:var(--ink2);max-width:52ch;margin:0 0 var(--sp-4)}
+table{border-collapse:collapse;width:100%;font-size:.9375rem;background:var(--surface);border:1px solid var(--line);border-radius:var(--r-md)}
+th,td{border-bottom:1px solid var(--line2);padding:var(--sp-2) var(--sp-3);text-align:left;vertical-align:top}
+th{background:var(--surface2);font-weight:600}
+td.num,th.num{text-align:right}
+.tablewrap{overflow-x:auto}
+.muted{color:var(--ink2)}.err{color:var(--neg)}
+input,button,select,textarea,.btn{font:inherit;color:inherit;padding:var(--sp-2) var(--sp-3);min-height:48px;border:1px solid var(--line);border-radius:var(--r-md);background:var(--surface)}
+textarea{min-height:96px;width:100%}input[type=text],input[type=email],input[type=password],input[type=url],input[type=date],input:not([type]),select{width:100%;max-width:34rem}
+input[type=checkbox]{min-height:0;width:1.25rem;height:1.25rem;padding:0}
+button,.btn{background:var(--accent);color:var(--accent-ink);border-color:var(--accent);font-weight:600;cursor:pointer;display:inline-flex;align-items:center;justify-content:center;text-decoration:none}
+button:hover,.btn:hover{filter:brightness(1.1)}
+button:disabled{opacity:.6;cursor:not-allowed}
+tr:hover td{background:var(--accent-soft)}
+button,.btn,select,input[type=file],input[type=checkbox]{cursor:pointer}
+button,.btn,a,input,select,textarea{transition:background-color .15s,color .15s,border-color .15s}
+button.ghost,.btn.ghost{background:transparent;color:var(--accent)}
+label{display:block;margin-top:var(--sp-3);font-weight:500}
+.hint{font-weight:400;color:var(--ink2);font-size:.875rem}
+.card{background:var(--surface);border:1px solid var(--line);border-radius:var(--r-lg);padding:var(--sp-4);margin:var(--sp-3) 0}
+.empty{border:1px dashed var(--line);background:var(--surface2);border-radius:var(--r-lg);padding:var(--sp-4);max-width:62ch}
+div[role=alert]{border:1px solid var(--neg);border-radius:var(--r-md);padding:var(--sp-3) var(--sp-4);background:var(--surface);margin:var(--sp-3) 0}
+.note{border:1px solid var(--amber);background:var(--amber-bg);color:var(--amber);border-radius:var(--r-md);padding:var(--sp-1) var(--sp-2);font-size:.875rem;display:inline-block}
+.state{display:inline-block;border:1px solid var(--line);border-radius:var(--r-sm);padding:2px 6px;font-size:.8125rem;background:var(--surface)}
+.checks{list-style:none;margin:0;padding:0}
+.checks li{display:flex;gap:var(--sp-2);padding:var(--sp-2) 0;border-bottom:1px solid var(--line2)}
+.checks .mark{flex:none;width:6.5rem;font-weight:600}
+.checks .ok .mark{color:var(--accent)}.checks .bad .mark{color:var(--neg)}
+.builder{display:grid;gap:var(--sp-6);grid-template-columns:minmax(0,1fr)}
+@media (min-width:960px){.builder{grid-template-columns:minmax(0,26rem) minmax(0,1fr)}}
+.pvgrid{display:grid;gap:var(--sp-4);grid-template-columns:minmax(0,1fr)}
+@media (min-width:640px){.pvgrid{grid-template-columns:repeat(2,minmax(0,1fr))}}
+.pv{pointer-events:none}.pvcell h3{font:600 .9375rem var(--sans);color:var(--ink2);margin:0 0 var(--sp-1)}
+.pvcell.wide{grid-column:1/-1}
+.funnel td.num{font-variant-numeric:tabular-nums}
+.tag{white-space:nowrap;display:inline-block;font-size:.75rem;line-height:1;padding:4px 7px;border-radius:var(--r-sm);border:1px solid var(--line);color:var(--ink2);background:var(--surface);vertical-align:middle;font-weight:600}
+.tag.sponsored{color:var(--ad-ink);background:transparent;border-color:var(--ad-line)}
+/* sponsored previews: the site's rules (web/app/globals.css) with fixed preview boxes */
+.sponsored{display:flex;gap:var(--sp-3);height:100%;overflow:hidden;background:var(--surface2);border:1px solid var(--line);border-left:3px solid var(--ink2);border-radius:var(--r-lg);padding:var(--sp-3) var(--sp-4);color:var(--ink);position:relative}
+.sponsored .sp-copy{min-width:0;display:flex;flex-direction:column;gap:var(--sp-1);flex:1}
+.sponsored p{margin:0}
+.sp-meta{font-size:.8125rem;color:var(--ink2);display:flex;gap:var(--sp-2);align-items:center;flex-wrap:wrap}
+.sp-adv{font-weight:600;color:var(--ink)}
+.sp-headline{font:600 1.05rem/1.25 var(--serif);margin:0;display:-webkit-box;-webkit-line-clamp:2;-webkit-box-orient:vertical;overflow:hidden}
+.sp-body{font-size:.875rem;color:var(--ink2);display:-webkit-box;-webkit-line-clamp:3;-webkit-box-orient:vertical;overflow:hidden}
+.sp-rera{font-size:.75rem;color:var(--ink2);line-height:1.3}
+.sp-media{flex:none;border-radius:var(--r-md);overflow:hidden;background:var(--surface)}
+.sp-media img{display:block;width:100%;height:auto}
+.sp-cta{flex:none;align-self:flex-start;min-height:48px;padding:0 16px}
+.sp-strip{align-items:center;flex-wrap:nowrap}.sp-strip .sp-media{width:96px}.sp-strip .sp-body,.sp-strip .sp-rera{display:none}.sp-strip .sp-cta{align-self:center}
+.sp-strip .sp-headline{-webkit-line-clamp:1}.sp-rera-inline{display:none;font-size:.75rem}.sp-strip .sp-rera-inline{display:inline}
+.sp-feature{flex-direction:column}.sp-feature .sp-media{width:100%;max-height:92px}.sp-feature .sp-media img{object-fit:cover;height:100%}
+.sp-feature .sp-headline{font-size:1.3rem;-webkit-line-clamp:3}.sp-feature .sp-body{-webkit-line-clamp:5}
+.sp-feature.sp-text .sp-copy{justify-content:center}.sp-feature.sp-text .sp-headline{font-size:1.5rem}
+.sp-feature.sp-image .sp-headline{-webkit-line-clamp:2}.sp-feature.sp-image .sp-body{-webkit-line-clamp:3}
+.sp-band{align-items:center}.sp-band .sp-media{width:220px}.sp-band .sp-body{-webkit-line-clamp:2}
+.sp-card1,.sp-card2{flex-direction:column}.sp-card1 .sp-media,.sp-card2 .sp-media{width:100%;max-height:48px}
+.sp-card1 .sp-body,.sp-card2 .sp-body,.sp-card1 .sp-rera,.sp-card2 .sp-rera{display:none}
+.sp-card1.sp-text .sp-body,.sp-card2.sp-text .sp-body{display:-webkit-box;-webkit-line-clamp:2}
+.sp-card1 .sp-headline,.sp-card2 .sp-headline{font-size:1rem}
+.sp-qr{display:none;flex:none;width:64px;height:64px;align-self:flex-start;border-radius:var(--r-sm);background:#fff}
+.sp-feature .sp-qr{display:block;position:absolute;right:var(--sp-4);bottom:var(--sp-3);width:56px;height:56px}
+.sp-feature .sp-qrlink{display:none}.sp-qrlink{font-weight:600}
+.slot-strip{height:100px}.slot-feature{height:300px;max-width:340px}.slot-band{height:132px}.slot-card{height:190px;max-width:260px}
+@media (max-width:600px){.slot-strip{height:176px}.sp-strip{flex-wrap:wrap;align-items:flex-start}.slot-band{height:256px}.sp-band{flex-direction:row}.sp-band .sp-media{width:96px}}
+@media (prefers-reduced-motion:reduce){*{transition:none!important;animation:none!important}}
+</style>
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+<header class="bar"><div class="in">
+  <a class="brand" href="/advertiser/" aria-label="Realty Atlas advertisers, home"><svg width="26" height="26" viewBox="0 0 32 32" aria-hidden="true"><rect width="32" height="32" rx="7" fill="#0d5c57"/><path d="M7 24 16 7l9 17" fill="none" stroke="#f5f3ee" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/><path d="M10.5 19.5c3.2-2.2 7.8-2.2 11 0" fill="none" stroke="#f5f3ee" stroke-width="2" stroke-linecap="round"/><circle cx="16" cy="7" r="2.2" fill="#f5f3ee"/></svg><span>Realty <b>Atlas</b></span></a>
+  {% if me %}<div class="who"><span>{{ me.advertiser }} &middot; {{ me.email }}</span>
+    <form method="post" action="/advertiser/logout"><input type="hidden" name="csrf_token" value="{{ me.csrf }}"><button class="ghost" type="submit">Sign out</button></form></div>{% endif %}
+</div></header>
+<main id="main">
+{% if me %}
+<nav class="portal" aria-label="Advertiser">
+  <a href="/advertiser/"{% if nav == 'placements' %} aria-current="page"{% endif %}>My placements</a>
+  <a href="/advertiser/creatives"{% if nav == 'creatives' %} aria-current="page"{% endif %}>Creatives</a>
+  <a href="/advertiser/funnel"{% if nav == 'funnel' %} aria-current="page"{% endif %}>Funnel</a>
+  <a href="/advertiser/leads"{% if nav == 'leads' %} aria-current="page"{% endif %}>Leads</a>
+</nav>
+{% endif %}
+{% block body %}{% endblock %}
+</main>
+</body>
+</html>

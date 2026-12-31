@@ -1,0 +1,35 @@
+{% extends "base.html" %}
+{% block title %}Creative review{% endblock %}
+{% block body %}
+<h1>Creative review</h1>
+{% include "pilot_nav.html" %}
+{% if error %}<div role="alert" class="err"><strong>Not approved{% if error_ad %} (creative {{ error_ad }}){% endif %}:</strong> {{ error }}</div>{% endif %}
+<p class="muted">A creative is approved only when its RERA number is verified (project: found in GujRERA data and the QR decodes to it; broker: agent number checked here), and it passes the banned-claims policy.</p>
+{% for q in queue %}
+<section style="border:1px solid var(--line);border-radius:var(--r-lg);padding:1rem;margin:1rem 0;background:var(--surface)">
+  <h2 style="margin-top:0">{{ q.headline }}</h2>
+  <p>{{ q.advertiser }} &middot; {{ q.kind }} &middot; slot {{ q.slot }} &middot; <a href="{{ q.cta_url }}" rel="noopener nofollow">{{ q.cta_url }}</a></p>
+  {% if q.body %}<p>{{ q.body }}</p>{% endif %}
+  <ul>
+    <li>RERA: {{ q.rera_project_no or q.rera_agent_no }}</li>
+    <li>Verification: {{ 'passes' if q.verified else 'NOT verified' }}{% if q.kind == 'project' %}; QR {{ 'decoded and matched' if q.qr_verified else 'is decoded when you approve' }}{% endif %}</li>
+    <li>Policy: {{ 'clean' if not q.violations else 'violates: ' ~ q.violations|join(', ') }}</li>
+  </ul>
+  {% if q.kind == 'broker' and not q.verified %}
+  <form method="post" action="/admin/pilot/creatives/{{ q.ad_id }}/verify-agent">
+    <input type="hidden" name="csrf_token" value="{{ csrf_token }}">
+    <label><input type="checkbox" name="confirm" value="yes" required> I checked this RERA agent number on the register</label>
+    <button type="submit">Mark agent number verified</button>
+  </form>
+  {% endif %}
+  <form method="post" action="/admin/pilot/creatives/{{ q.ad_id }}/approve" style="display:inline">
+    <input type="hidden" name="csrf_token" value="{{ csrf_token }}"><button type="submit">Approve</button>
+  </form>
+  <form method="post" action="/admin/pilot/creatives/{{ q.ad_id }}/reject">
+    <input type="hidden" name="csrf_token" value="{{ csrf_token }}">
+    <label>Reason shown to the advertiser <input name="reason" required maxlength="500" style="width:100%"></label>
+    <button type="submit">Reject</button>
+  </form>
+</section>
+{% else %}<p class="muted">Nothing waiting for review.</p>{% endfor %}
+{% endblock %}

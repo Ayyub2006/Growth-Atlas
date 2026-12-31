@@ -1,0 +1,155 @@
+# Realty Atlas stack proxy, plain http on 127.0.0.1:8088 (the host edge and the SSH tunnel both come in here). /admin on the public host is open only to a signed-in admin with a fresh authenticator code (forward_auth) and still needs its own login.
+{
+	admin off
+	# Client IP (2026-11-26): the public edge (host network) reaches :8088 via the edge network gateway. Trust ONLY that hop
+	# for X-Forwarded-For; the edge replaces any client-sent XFF with the real peer, so a visitor cannot spoof it. Admin
+	# matchers keep using remote_ip (the connection), not the derived client_ip.
+	servers {
+		trusted_proxies static 172.29.77.128/32
+		client_ip_headers X-Forwarded-For
+	}
+}
+
+(atlas_site) {
+	encode zstd gzip
+
+	header {
+		-Server
+		X-Content-Type-Options nosniff
+		Referrer-Policy strict-origin-when-cross-origin
+		X-Frame-Options DENY
+		Permissions-Policy "geolocation=(), camera=(), microphone=()"
+		# Self-hosted everything: no third-party scripts, tiles, fonts or keys.
+		Content-Security-Policy "default-src 'self'; script-src 'self' 'unsafe-inline'; style-src 'self' 'unsafe-inline'; img-src 'self' data: blob:; connect-src 'self'; worker-src 'self' blob:; frame-ancestors 'none'; form-action 'self'; base-uri 'self'"
+		# HSTS is added once a domain with TLS exists; sending it over plain http is meaningless.
+	}
+
+	@health path /healthz
+	handle @health {
+		respond "ok" 200
+	}
+
+	# Admin (2026-12-01): reachable from the public host ONLY for a signed-in growthatlas.in admin who passed the authenticator step-up in the last 30 minutes
+	# (the API answers the forward_auth question: 204 yes, 401/403 no and Caddy relays that status), and the admin portal then asks for its own login as before.
+	# No address bypasses the question: the edge container sits inside the old allow-list range, so an IP allow-list would let everyone in. Two body tiers mirror admin/limits.py.
+	handle /admin/imports {
+		forward_auth api:8000 {
+			uri /api/v1/auth/gate/admin
+		}
+		request_body {
+			max_size 21MiB
+		}
+		reverse_proxy admin:8001
+	}
+	handle /admin/* {
+		forward_auth api:8000 {
+			uri /api/v1/auth/gate/admin
+		}
+		request_body {
+			max_size 64KB
+		}
+		reverse_proxy admin:8001
+	}
+	handle /admin {
+		redir /admin/ 308
+	}
+
+	# Advertiser portal (Plan 3): its own sign-in (invite link, password, optional authenticator) and nothing else; every page except login and setup needs that session.
+	# Creative save and preview take images (5 MiB, mirrors portal/app.py); every other request is capped at 64 KB.
+	handle /advertiser/creatives/save {
+		request_body {
+			max_size 5MiB
+		}
+		reverse_proxy portal:8002
+	}
+	handle /advertiser/creatives/preview {
+		request_body {
+			max_size 5MiB
+		}
+		reverse_proxy portal:8002
+	}
+	handle /advertiser/* {
+		request_body {
+			max_size 64KB
+		}
+		reverse_proxy portal:8002
+	}
+	handle /advertiser {
+		redir /advertiser/ 308
+	}
+
+	# Self-hosted basemap: a static .pmtiles file read with HTTP range requests (206). A missing file is a plain
+	# 404 and the map falls back to boundaries only. Glyphs and sprites never change under the same name.
+	handle /tiles/* {
+		root * /srv
+		header Cache-Control "public, max-age=86400"
+		file_server
+	}
+	# Sponsored images: same-origin, content-addressed files (/ad-assets/<sha256>.webp) from the read-only ad_assets
+	# volume. Content-Type comes from the extension only (file_server), nosniff is set for the whole site.
+	handle /ad-assets/* {
+		root * /srv
+		header Cache-Control "public, max-age=31536000, immutable"
+		file_server
+	}
+	handle /map-assets/* {
+		root * /srv
+		header Cache-Control "public, max-age=31536000, immutable"
+		file_server
+	}
+
+	# Console body tiers (replace the old /admin/imports 21 MiB and /advertiser/creatives 5 MiB tiers): the API re-checks the size while it reads.
+	handle /api/v1/auth/admin/imports {
+		request_body {
+			max_size 21MiB
+		}
+		reverse_proxy api:8000 {
+			header_up X-Forwarded-For {client_ip}
+			lb_try_duration 30s
+			lb_try_interval 250ms
+		}
+	}
+	@creative_upload path /api/v1/auth/advertiser/creatives/save /api/v1/auth/advertiser/creatives/preview
+	handle @creative_upload {
+		request_body {
+			max_size 5MiB
+		}
+		reverse_proxy api:8000 {
+			header_up X-Forwarded-For {client_ip}
+			lb_try_duration 30s
+			lb_try_interval 250ms
+		}
+	}
+
+	handle /api/* {
+		# No Cache-Control here, ever: the API sets caching per endpoint (public only for non-PII GETs; no-store for
+		# every POST and for leads, OTP, accounts, admin and me). A proxy-wide header would also cache private responses.
+		request_body {
+			max_size 64KB
+		}
+		# one clean hop for Uvicorn (which trusts only this Caddy, 172.29.77.2): the derived visitor IP, never a client-sent chain
+		reverse_proxy api:8000 {
+			header_up X-Forwarded-For {client_ip}
+			# a deploy recreates the container (~17 s): retry instead of answering 502 (interim, before blue/green)
+			lb_try_duration 30s
+			lb_try_interval 250ms
+		}
+	}
+
+	handle {
+		request_body {
+			max_size 64KB
+		}
+		reverse_proxy pagecache:80 {  # nginx page cache in front of web:3000 (deploy/pagecache.conf)
+			lb_try_duration 30s
+			lb_try_interval 250ms
+		}
+	}
+}
+
+:8088 {
+	import atlas_site
+}
+
+# No public domain here: the host edge (deploy/edge/Caddyfile.data-public, container growthatlas-edge) owns growthatlas.in, www and TLS.
+# A public site block on this loopback-only Caddy asks Let's Encrypt for certificates whose challenge never reaches it (2026-12-30: rate-limited).

@@ -1,0 +1,76 @@
+# secrets and local state
+.env
+*.env.local
+engine/.env
+engine/data/
+engine/snapshots/
+engine/logs/
+engine/bundles/
+# python
+.venv/
+__pycache__/
+*.pyc
+.pytest_cache/
+.ruff_cache/
+.mypy_cache/
+# os/editor
+.DS_Store
+prototype/shots/
+prototype/shots-v2/
+data-drops/
+engine/status/
+engine/inbox/*/*
+!engine/inbox/.gitkeep
+engine/documents/
+engine/extracts/
+
+# Node.js dependencies
+node_modules/
+**/node_modules/
+
+# Next.js
+.next/
+**/.next/
+out/
+**/out/
+
+# Build output
+dist/
+**/dist/
+build/
+**/build/
+coverage/
+.turbo/
+.vercel/
+
+# Environment variables and secrets
+.env*
+**/.env*
+!.env.example
+!.env.sample
+!**/.env.example
+!**/.env.sample
+
+# Logs
+*.log
+npm-debug.log*
+yarn-debug.log*
+pnpm-debug.log*
+
+# Python environments
+venv/
+**/venv/
+ENV/
+**/ENV/
+
+# IDE and operating system
+.DS_Store
+.idea/
+.vscode/*
+!.vscode/extensions.json
+!.vscode/settings.json
+
+# Temporary files
+*.tmp
+*.swp
+*.bak

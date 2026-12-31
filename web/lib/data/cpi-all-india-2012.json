@@ -1,0 +1,344 @@
+{
+"source": "MoSPI eSankhyiki CPI API (api.mospi.gov.in/api/cpi/getCPIIndex), base 2012, All India, Combined, General index",
+"fetched": "2026-11-26",
+"query": "base_year=2012&year=Y&month_code=M&Format=JSON&limit=200, row state=All India, sector=Combined, group=General",
+"raw_sha256": "43daa59156036b2dd8454e6aaac80860cc2b67f821f70c27e2c7a79c9e503699",
+"points": [
+{
+"year": 2022,
+"month": 1,
+"index": 165.7,
+"inflation": 6.01,
+"status": "F"
+},
+{
+"year": 2022,
+"month": 2,
+"index": 166.1,
+"inflation": 6.07,
+"status": "F"
+},
+{
+"year": 2022,
+"month": 3,
+"index": 167.7,
+"inflation": 6.95,
+"status": "F"
+},
+{
+"year": 2022,
+"month": 4,
+"index": 170.1,
+"inflation": 7.79,
+"status": "F"
+},
+{
+"year": 2022,
+"month": 5,
+"index": 171.7,
+"inflation": 7.04,
+"status": "F"
+},
+{
+"year": 2022,
+"month": 6,
+"index": 172.6,
+"inflation": 7.01,
+"status": "F"
+},
+{
+"year": 2022,
+"month": 7,
+"index": 173.4,
+"inflation": 6.71,
+"status": "F"
+},
+{
+"year": 2022,
+"month": 8,
+"index": 174.3,
+"inflation": 7.0,
+"status": "F"
+},
+{
+"year": 2022,
+"month": 9,
+"index": 175.3,
+"inflation": 7.41,
+"status": "F"
+},
+{
+"year": 2022,
+"month": 10,
+"index": 176.7,
+"inflation": 6.77,
+"status": "F"
+},
+{
+"year": 2022,
+"month": 11,
+"index": 176.5,
+"inflation": 5.88,
+"status": "F"
+},
+{
+"year": 2022,
+"month": 12,
+"index": 175.7,
+"inflation": 5.72,
+"status": "F"
+},
+{
+"year": 2023,
+"month": 1,
+"index": 176.5,
+"inflation": 6.52,
+"status": "F"
+},
+{
+"year": 2023,
+"month": 2,
+"index": 176.8,
+"inflation": 6.44,
+"status": "F"
+},
+{
+"year": 2023,
+"month": 3,
+"index": 177.2,
+"inflation": 5.66,
+"status": "F"
+},
+{
+"year": 2023,
+"month": 4,
+"index": 178.1,
+"inflation": 4.7,
+"status": "F"
+},
+{
+"year": 2023,
+"month": 5,
+"index": 179.1,
+"inflation": 4.31,
+"status": "F"
+},
+{
+"year": 2023,
+"month": 6,
+"index": 181.0,
+"inflation": 4.87,
+"status": "F"
+},
+{
+"year": 2023,
+"month": 7,
+"index": 186.3,
+"inflation": 7.44,
+"status": "F"
+},
+{
+"year": 2023,
+"month": 8,
+"index": 186.2,
+"inflation": 6.83,
+"status": "F"
+},
+{
+"year": 2023,
+"month": 9,
+"index": 184.1,
+"inflation": 5.02,
+"status": "F"
+},
+{
+"year": 2023,
+"month": 10,
+"index": 185.3,
+"inflation": 4.87,
+"status": "F"
+},
+{
+"year": 2023,
+"month": 11,
+"index": 186.3,
+"inflation": 5.55,
+"status": "F"
+},
+{
+"year": 2023,
+"month": 12,
+"index": 185.7,
+"inflation": 5.69,
+"status": "F"
+},
+{
+"year": 2024,
+"month": 1,
+"index": 185.5,
+"inflation": 5.1,
+"status": "F"
+},
+{
+"year": 2024,
+"month": 2,
+"index": 185.8,
+"inflation": 5.09,
+"status": "F"
+},
+{
+"year": 2024,
+"month": 3,
+"index": 185.8,
+"inflation": 4.85,
+"status": "F"
+},
+{
+"year": 2024,
+"month": 4,
+"index": 186.7,
+"inflation": 4.83,
+"status": "F"
+},
+{
+"year": 2024,
+"month": 5,
+"index": 187.7,
+"inflation": 4.8,
+"status": "F"
+},
+{
+"year": 2024,
+"month": 6,
+"index": 190.2,
+"inflation": 5.08,
+"status": "F"
+},
+{
+"year": 2024,
+"month": 7,
+"index": 193.0,
+"inflation": 3.6,
+"status": "F"
+},
+{
+"year": 2024,
+"month": 8,
+"index": 193.0,
+"inflation": 3.65,
+"status": "F"
+},
+{
+"year": 2024,
+"month": 9,
+"index": 194.2,
+"inflation": 5.49,
+"status": "F"
+},
+{
+"year": 2024,
+"month": 10,
+"index": 196.8,
+"inflation": 6.21,
+"status": "F"
+},
+{
+"year": 2024,
+"month": 11,
+"index": 196.5,
+"inflation": 5.48,
+"status": "F"
+},
+{
+"year": 2024,
+"month": 12,
+"index": 195.4,
+"inflation": 5.22,
+"status": "F"
+},
+{
+"year": 2025,
+"month": 1,
+"index": 193.4,
+"inflation": 4.26,
+"status": "F"
+},
+{
+"year": 2025,
+"month": 2,
+"index": 192.5,
+"inflation": 3.61,
+"status": "F"
+},
+{
+"year": 2025,
+"month": 3,
+"index": 192.0,
+"inflation": 3.34,
+"status": "F"
+},
+{
+"year": 2025,
+"month": 4,
+"index": 192.6,
+"inflation": 3.16,
+"status": "F"
+},
+{
+"year": 2025,
+"month": 5,
+"index": 193.0,
+"inflation": 2.82,
+"status": "F"
+},
+{
+"year": 2025,
+"month": 6,
+"index": 194.2,
+"inflation": 2.1,
+"status": "F"
+},
+{
+"year": 2025,
+"month": 7,
+"index": 196.1,
+"inflation": 1.61,
+"status": "F"
+},
+{
+"year": 2025,
+"month": 8,
+"index": 197.0,
+"inflation": 2.07,
+"status": "F"
+},
+{
+"year": 2025,
+"month": 9,
+"index": 197.0,
+"inflation": 1.44,
+"status": "F"
+},
+{
+"year": 2025,
+"month": 10,
+"index": 197.3,
+"inflation": 0.25,
+"status": "F"
+},
+{
+"year": 2025,
+"month": 11,
+"index": 197.9,
+"inflation": 0.71,
+"status": "F"
+},
+{
+"year": 2025,
+"month": 12,
+"index": 198.0,
+"inflation": 1.33,
+"status": "F"
+}
+]
+}

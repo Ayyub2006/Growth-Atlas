@@ -1,0 +1,31 @@
+# Template for a complete listing source: ordered fallback selectors, a field map into the typed
+# columns, and a gazetteer. Excluded on purpose: copy it, change the host and selectors, then run
+# robots-check, probe, an access decision and only then `consent: approved`.
+id: example_listing
+tier: C
+consent: excluded
+hosts: [example.com]
+adapter: html_listing
+seeds:
+  - "https://example.com/ahmedabad/flats-for-sale"
+options:
+  item: "div.listing-card"
+  fields:
+    title: ["h2.title", "a.card-link"]
+    price: ["span.price", "[itemprop=price]@content", "span.amount"]
+    area: ["span.area", "li.size"]
+    bhk: "span.bhk"
+    locality: "span.locality"
+    posted: "span.posted"
+    link: ["a.card-link@href"]
+  next: "a.next@href"
+  embedded_fallback: true
+field_map:
+  title: title
+  price: price
+  area: area
+  bhk: bhk
+  locality: locality
+  listed: posted
+  link: link
+gazetteer: ahmedabad

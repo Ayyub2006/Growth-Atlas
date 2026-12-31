@@ -1,0 +1,19 @@
+# Data review: gujarat_listings_cleaned_2026-11-25.csv (subset review; the full Mac inventory is still pending, so no full-coverage claim)
+
+File: /opt/realty-atlas-intake/drop/gujarat_listings_cleaned_2026-11-25.csv on ucrscraper, sha256 starting 9ecf79d17d96e915, 12,312 data rows, 29 columns (source_family, source_platform, source_row_id, listing_fingerprint, as_of, file_sha256, city, locality, locality_raw, locality_id, project_name, project_name_norm, builder_name, property_type, sub_type, bhk, bathrooms, floor, possession_status, price_inr, price_display_raw, area_sqft, area_unit_src, area_display_raw, area_basis, ppsf_observed, url_listing, flags, usable).
+
+Measured (QA worker 2026-11-26, plus the Atlas read-only audit):
+- Usable 9,243, unusable 3,069. Types: Residential 10,844, Plot 1,032, Commercial 436 (usable: Residential 8,010, Plot 834, Commercial 399). Cities: Ahmedabad 3,140, Surat 2,060, Vadodara 1,941, Gandhinagar 1,135, and others.
+- `area_basis` is `unknown` on all 12,312 rows. `as_of` is 2026-11-25 on all rows: it is the acquisition date, not a listing post date (so date_basis must be acquired_only, never source_observed).
+- Identifiers: `source_row_id` is unique but does not prove a unique listing. `listing_fingerprint` has 12,163 unique values over 12,312 rows (149 repeats overall; 0 repeats among the usable rows). Only 2,036 rows carry a direct `url_listing`; 10,276 lack one. `flags` often mark `url:junk/generic` or `locality:city_level`.
+- Overlap with what is already in the database (imported 2026-11-25 from drop/out/drive_*.csv): the usable MagicBricks (5,778) and SquareYards (3,308) rows match the imported 5,777 and 3,307 on (price, area, city) exactly; ids use a different scheme (SY_GJ_... vs hex), so an id-keyed guard cannot see the overlap. New: 157 builder-family rows (Adani, Goyal, Sun, Savvy, Rajhans, Direct; Ahmedabad 95, Surat 51, Gandhinagar 9, Sanand 2; 143 commercial, 14 residential) and 2 extra rows. No sale/rent column: asking listings only, no rent or transaction label.
+
+Consequences for the import redesign:
+1. Dedupe and re-delivery safety must key on CONTENT (a normalised content key: source family, city, locality, project, type, bhk, price, area, plus the fingerprint), never on source_row_id alone, and must work across file formats.
+2. Keep everything, flag instead of exclude (corrected 2026-11-26: an earlier draft of this rule excluded junk-URL rows from cards, which is wrong). In the file, 5,779 of the 9,243 usable rows carry `url:junk`, 1,723 carry `url:generic`, and 7,502 usable rows have no direct URL; excluding them would discard most usable asking evidence. A missing, junk or generic URL is a PROVENANCE flag (traceability), not card ineligibility, when the source batch, content key, locality, price and area are otherwise credible.
+   - Evidence tiers per row: A = direct listing URL plus locality-specific plus price and area credible; B = no or junk/generic URL but batch, content key, locality, price and area credible; C = city-level locality only (`locality:city_level`); X = true price or area outlier, unit error, or locality-ambiguous.
+   - Locality ranges use tiers A and B (B marked "lower traceability" in the coverage note and counted in the range's evidence size); tier C feeds city-level summaries only; tier X is quarantined with its flags and excluded from ranges, never deleted.
+   - Outlier handling keeps the existing rule: only non-prices and unit errors (above 1,000,000 Rs/sqft) are dropped from a blend; wide spread is flagged, not trimmed.
+3. Every figure shown from this data carries "asking listing, acquired 2026-11-25, area basis not specified" caveats; no sale/rent/transaction wording.
+4. Commercial rows need the commercial segment (migration 0043) before import.
+5. Present the full-coverage claim only after the Mac inventory and the raw files have been profiled.

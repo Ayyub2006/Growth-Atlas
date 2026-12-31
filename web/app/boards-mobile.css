@@ -1,0 +1,141 @@
+/* Board pages (every width): the boards draw their own brand footer, but the site footer's legal row must stay reachable:
+   Privacy choices (re-open consent), privacy notice, terms, data credits and the OpenStreetMap attribution. Only the
+   duplicate brand line is hidden. Guard: tests/e2e/privacy-browser.spec.ts. */
+body:has(.tpl-board) > footer.chrome-f { display: block !important; }
+body:has(.tpl-board) > footer.chrome-f .row { display: none !important; }
+
+/* Controls whose behaviour is not built yet (Table, + Compare) render disabled in the board markup; they are hidden
+   until they work, so no visitor meets a dead button. Working tables use <details> (unit block). */
+.tpl-board button.b-tb[disabled] { display: none !important; }
+
+/* City-only variant (every width): a city with listings but no reviewed areas leads with its whole-city price card,
+   not zero-area KPIs or an empty map. Guard: the Surat case in tests/e2e/first-screen.spec.ts. */
+.tpl-city-only header + section > .b-w > div:nth-child(2) > div:last-child > div:nth-child(2),
+.tpl-city-only header + section > .b-w > div:nth-child(2) > div:last-child > div:nth-child(4),
+.tpl-city-only header + section [role="tablist"] a[href="#map"],
+.tpl-city-only header + section [role="tablist"] a[href="#areas"] { display: none !important; }
+.tpl-city-only #map > .b-w > .b-c:first-child { order: 2; }  /* the Gujarat-cities map follows the city's price card (own rule: never share a selector list) */
+.tpl-city-only #map > .b-w > .b-c:last-child > .b-h { display: none !important; }  /* repeats the page title */
+.tpl-city-only #trend .b-c:last-child { display: none !important; }  /* "0 of 0 areas": the price card's badge says it */
+@media (max-width: 640px) {
+  /* phone: the whole-city price card follows the KPIs directly (no jump tabs, no eyebrow the card repeats) */
+  .tpl-city-only header + section [role="tablist"] { display: none !important; }
+  .tpl-city-only header + section > .b-w > div:nth-child(2) { row-gap: 8px !important; }
+  .tpl-city-only header + section > .b-w > div:nth-child(2) > div:first-child > .b-e { display: none !important; }
+  .tpl-city-only #map { padding-top: 8px !important; }
+  .tpl-city-only #map > .b-w > .b-c:last-child { padding-top: 14px !important; }
+  .tpl-city-only #map > .b-w > .b-c:last-child > div:nth-child(3) { font-size: 12px !important; gap: 6px !important; }
+  .tpl-city-only #map > .b-w > .b-c:last-child > div:nth-child(3) > span { padding: 3px 8px !important; }
+}
+
+/* Phone first screen for the reference boards (Codex live QA 2026-11-26). The boards stay 1:1 with Nash's reference;
+   this file only re-flows them under 640px so a sourced figure is readable above the consent bar on a first visit.
+   Guard: tests/e2e/first-screen.spec.ts (320/360/375/390, unconsented). */
+@media (max-width: 340px) { .tpl-board header > .b-nv > span { display: none !important; } }  /* no room for a legible pill */
+@media (max-width: 640px) {
+  /* header: brand and Preview pill on one row, the section links on one scrolling row below */
+  .tpl-board header > .b-nv { gap: 0 12px !important; padding-top: 6px !important; padding-bottom: 0 !important; }
+  .tpl-board header > .b-nv > span { margin-left: auto; flex-shrink: 0; white-space: nowrap; }  /* Preview pill: full size or not at all */
+  /* ONE nav row (a second row pushed the header to 157px, ERR-005): it scrolls sideways; the right edge fades and a 32px
+     end gap is reserved, so a cut-off link reads as "more this way" and the last link is fully visible once scrolled. */
+  .tpl-board header > .b-nv > nav { order: 3; flex: 0 0 100%; min-width: 0; flex-wrap: nowrap !important; overflow-x: auto; overscroll-behavior-x: contain;
+    gap: 0 18px !important; margin-left: 0 !important; padding-right: 32px; scrollbar-width: none; scroll-padding-inline: 16px 48px;
+    -webkit-mask-image: linear-gradient(to right, #000 calc(100% - 40px), transparent); mask-image: linear-gradient(to right, #000 calc(100% - 40px), transparent); }
+  /* with JS the fade shows only while links remain to the right (data-more), with a small › cue; without JS it always fades */
+  .tpl-board header > .b-nv > nav[data-checked]:not([data-more]) { -webkit-mask-image: none; mask-image: none; }
+  .tpl-board header > .b-nv { position: relative; }
+  .tpl-board header > .b-nv:has(> nav[data-more])::after { content: "›"; content: "›" / ""; position: absolute; right: 0; bottom: 10px; font-size: 18px; font-weight: 700; line-height: 1; color: var(--k-text-A9B8C8); pointer-events: none; }
+  .tpl-board header > .b-nv > nav::-webkit-scrollbar { display: none; }
+  .tpl-board header > .b-nv > nav a { white-space: nowrap; flex-shrink: 0; scroll-margin-inline: 16px 48px; }  /* a focused link clears the fade */
+
+  /* India: DOM order on phones too (headline, intro, SEARCH, then the KPIs), so the quickest India -> area path is in the
+     first screen and visual order equals keyboard order. With the compact consent bar a sourced KPI still clears it. */
+  .tpl-main header + section { padding-top: 20px !important; }
+  .tpl-main header + section > .b-w > div:first-child { gap: 16px !important; }
+
+  /* Area: the skyline is decoration (aria-hidden; inline display:block, hence !important); the eyebrow repeats the
+     breadcrumb; the evidence pills sit tighter. Together they lift the first price card (figure, label, sample line)
+     above the consent bar. */
+  .tpl-area header + section { padding-top: 8px !important; }
+  .tpl-area header + section > .b-w > svg { display: none !important; }
+  .tpl-area header + section > .b-w > div { gap: 8px !important; }
+  .tpl-area header + section h1 { font-size: 40px !important; }
+  .tpl-area header + section > .b-w > div > .b-e { display: none !important; }
+  .tpl-area header + section > .b-w > div > div:first-of-type { gap: 4px !important; font-size: 12px !important; }
+  .tpl-area header + section > .b-w > div > div:first-of-type > span { padding: 3px 8px !important; }
+  /* the disabled "+ Add to compare" (not built yet) wrapped the action row onto a second line; the price card sits tighter */
+  .tpl-area header + section > .b-w > div > div:last-child > button[disabled] { display: none !important; }
+  .tpl-area header + section + section .b-g > .b-c:first-child { gap: 8px !important; padding-top: 12px !important; }
+}
+
+/* the smallest phones (<=360px): the search follows the headline directly and the intro sentence comes after it, so the main
+   drilldown action is visible at rest above the consent bar. The intro is plain text (not focusable): keyboard order is
+   unchanged. Children: 1 eyebrow, 2 h1, 3 intro, 4 search form, 5+ KPIs. */
+@media (max-width: 360px) {
+  .tpl-main header + section > .b-w > div:first-child > form { order: 1; }
+  .tpl-main header + section > .b-w > div:first-child > p { order: 2; }
+  .tpl-main header + section > .b-w > div:first-child > :nth-child(n+5) { order: 3; }
+}
+
+/* Home map metric switch (components/atlas/IndiaMapSwitch.tsx): native radios; :has() shows the chosen panel only. Without
+   :has() both maps stay stacked and the switch is hidden (it could not do anything). Guard: visitor-matrix "map switch". */
+.mapswitch { margin: 0; padding: 0; border: 0; display: flex; flex-wrap: wrap; gap: 8px; }
+.mapswitch legend { padding: 0; margin-bottom: 6px; font-size: 13px; font-weight: 600; color: var(--k-text-A9B8C8); }
+.mapswitch label { display: inline-flex; align-items: center; gap: 8px; min-height: 44px; padding: 0 14px; border-radius: 10px;
+  border: 1px solid var(--k-border-3A5270); font-size: 14px; cursor: pointer; }
+.mapswitch label:has(input:checked) { border-color: var(--k-border-FFC857); background: var(--k-bg-3A2C0A); color: var(--k-text-FFC857); font-weight: 600; }
+.mapswitch label:has(input:focus-visible) { outline: 2px solid var(--k-border-FFC857); outline-offset: 2px; }
+.mapswitch input { accent-color: var(--k-bg-FFC857); margin: 0; }
+[data-map-switch] > [data-panel="cov"] > .b-c { flex: 1 1 auto; min-width: 0; }
+@supports selector(:has(*)) {
+  [data-map-switch]:has(#ms-rera:checked) > [data-panel="cov"],
+  [data-map-switch]:has(#ms-cov:checked) > [data-panel="rera"] { display: none !important; }
+}
+@supports not selector(:has(*)) { .mapswitch { display: none; } }
+/* No JS: a link into the hidden panel (e.g. /#india-state-map) reveals that panel via :target, since nothing can tick its
+   radio. Specificity (1,4,1) beats the radio rules' (1,3,0) (same sheet, both !important): both carry one id (#main here,
+   #ms-* there); the win is the extra attribute/pseudo-classes. Keep that margin if either selector changes. A stale hash
+   can only leave BOTH maps visible, never hide one. With JS (html[data-js], set by the head script) OPEN_TARGET ticks the
+   radio instead. */
+html:not([data-js]) #main [data-map-switch] > [data-panel]:has(:target) { display: flex !important; }
+
+/* Map keyboard bypass (r16): the skip link before a choropleth's 36 state links is hidden until focused, then a visible 44px
+   pill in the card's flow (not a page-corner jump). Target cards take focus (tabindex=-1). Guard: visitor-matrix "skip link". */
+.skip-map:not(:focus) { position: absolute; width: 1px; height: 1px; overflow: hidden; clip-path: inset(50%); white-space: nowrap; }
+.skip-map:focus { display: inline-flex; align-self: flex-start; align-items: center; min-height: 44px; padding: 0 14px; border-radius: 10px;
+  background: var(--k-bg-FFC857); color: var(--k-text-0A1424); font-weight: 700; text-decoration: none; outline: 2px solid var(--k-border-FFC857); outline-offset: 2px; }
+#rera-top:focus-visible { outline: 2px solid var(--k-border-FFC857); outline-offset: 2px; }
+
+/* disclosure marker for summaries drawn without the native one (list-style:none); turns when open */
+#area-index > summary .disc-mark { display: inline-block; transition: transform 150ms; }
+#area-index[open] > summary .disc-mark { transform: rotate(90deg); }
+#area-index > summary::-webkit-details-marker { display: none; } /* scoped: never strip other disclosures' native marker */
+@media (prefers-reduced-motion: reduce) { #area-index > summary .disc-mark { transition: none; } }
+
+/* Zero price evidence (no asking range for the city or any area, e.g. GIFT City): the empty price tiles, trend chart, area
+   ranking and sponsor placeholders are hidden so the register evidence (zone cards, unit supply) leads. The zone card itself
+   says "asking prices are not available yet". Any range anywhere restores the full layout. Guard: visitor-matrix "no-prices". */
+.tpl-no-prices #prices, .tpl-no-prices #trend, .tpl-no-prices #areas,
+.tpl-no-prices aside[aria-label="Advertisement"], .tpl-no-prices .b-ad { display: none !important; }
+.tpl-no-prices header + section [role="tablist"] a[href="#prices"],
+.tpl-no-prices header + section [role="tablist"] a[href="#trend"],
+.tpl-no-prices header + section [role="tablist"] a[href="#areas"] { display: none !important; }
+
+
+/* GIFT City projects: compact cards on phones (zone, type and both dates visible), the semantic table from 640px */
+.gift-proj-table { display: none; }
+@media (min-width: 640px) { .gift-proj-cards { display: none !important; } .gift-proj-table { display: block; } }
+
+/* State map city dots coloured by SIGNED NHB RESIDEX year-over-year change (components/atlas/StateCityMap.tsx YOY_BINS):
+   a diverging palette scoped to this map, so a decline never reads as "fewer" on the teal registration scale. s0 = no value. */
+.yoy-heat { --yoy-1: #E0664A; --yoy-2: #E8C66A; --yoy-3: #4FB3A3; --yoy-4: #1F7A8C; --yoy-none: #94A3B8; } /* one source for dots + legend */
+.yoy-heat .mappreview .pvdot.s1 { fill: var(--yoy-1); }
+.yoy-heat .mappreview .pvdot.s2 { fill: var(--yoy-2); }
+.yoy-heat .mappreview .pvdot.s3 { fill: var(--yoy-3); }
+.yoy-heat .mappreview .pvdot.s4 { fill: var(--yoy-4); }
+
+/* Homepage: the clickable India map is the core discovery feature but sits below the hero cards on a phone; a visible CTA under the search reaches it. */
+.home-map-cta { display: none; }
+@media (max-width: 900px) { .home-map-cta { display: flex; } }
+/* an ad slot inside a card is a divider, not a second card (Impeccable: nested-cards) */
+.tpl-board .b-c > aside.b-ad { border: 0; border-top: 1px dashed var(--k-border-3A5270); border-radius: 0; background: transparent; }

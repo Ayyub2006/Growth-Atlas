@@ -1,0 +1,26 @@
+{% extends "base.html" %}
+{% block title %}Coverage{% endblock %}
+{% block body %}
+<h1>Coverage report: {{ city }}</h1>
+<form method="get"><select name="city" aria-label="City">{% for c in cities %}<option{% if c == city %} selected{% endif %}>{{ c }}</option>{% endfor %}</select><button>Show</button></form>
+<p class="muted">Each row is one property type on one area basis; types and bases are never mixed. "unknown" is the bucket for prices whose source states no area basis: it gets its own indicative range (observed minimum minus 15% to maximum plus 15%) and is never pooled with a verified basis. Atlas publishes ranges only. The launch gate needs at least 40% of known localities at a range.</p>
+<div class="tablewrap"><table>
+  <tr><th>Type</th><th>Area basis</th><th>Localities known</th><th>With data</th><th>Range</th><th>Coming soon</th><th>Share at range+</th><th>Gate</th></tr>
+  {% for r in rows %}
+  <tr>
+    <td>{{ r.ptype }}</td><td>{{ 'unknown (basis not specified)' if r.area_basis == 'unknown' else r.area_basis }}</td><td>{{ r.localities_known }}</td><td>{{ r.localities_with_data }}</td>
+    <td>{{ r.tiers.range }}</td><td>{{ r.tiers.coming_soon }}</td>
+    <td data-share="{{ r.ptype }}/{{ r.area_basis }}">{{ '%.1f' % (r.share_range_or_better * 100) }}%</td>
+    <td>{{ 'passed' if r.gate_passed else 'not passed' }}</td>
+  </tr>
+  {% endfor %}
+</table></div>
+{% if qa %}
+<h2>Address matching (GujRERA projects in this city's district)</h2>
+<div class="tablewrap"><table>
+  <tr><th>Projects</th><th>Matched to one locality</th><th>Address names no locality</th><th>Ambiguous address</th><th>No address</th></tr>
+  <tr><td>{{ qa[0] }}</td><td>{{ qa[1] }}</td><td data-qa="unmatched_address">{{ qa[2] }}</td><td data-qa="ambiguous_address">{{ qa[3] }}</td><td data-qa="no_address">{{ qa[4] }}</td></tr>
+</table></div>
+{% endif %}
+{% if export %}<p>GujRERA export: {{ export[0] }} rows of {{ export[1] }} the site reported, as of {{ export[2] }}. A district with no rows is unknown, not zero.</p>{% endif %}
+{% endblock %}

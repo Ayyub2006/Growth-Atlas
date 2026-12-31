@@ -1,0 +1,45 @@
+# Gujarat districts for the published district view (Plan 2 Task 1).
+# Names follow the boundary file used by the prototype (DataMeet-derived, prototype/data/data.js GEO_DIST):
+# 34 districts including Vav-Tharad (created 2025). The brief said 33; the boundary file has 34, so all 34 are seeded.
+# A district with no GujRERA rows is UNKNOWN (projects_total NULL), never zero.
+# `aliases` are name_norm spellings (lowercase alphanumerics) seen in, or plausible for, the GujRERA export.
+# Variant spellings are UNVERIFIED beyond the export's own values; add aliases here, never in code.
+state: Gujarat
+export_coverage:
+  source: gujrera
+  site_reported: 17802   # projects the GujRERA site reported on 2026-11-24 (export has 17,129)
+districts:
+  - {name: Ahmedabad}
+  - {name: Amreli}
+  - {name: Anand}
+  - {name: Aravalli}
+  - {name: Banaskantha}
+  - {name: Bharuch}
+  - {name: Bhavnagar}
+  - {name: Botad}
+  - {name: Chhota Udaipur, aliases: [chhotaudepur]}
+  - {name: Dahod}
+  - {name: Dang, aliases: [dangs, thedangs]}
+  - {name: Devbhumi Dwarka, aliases: [dwarka]}
+  - {name: Gandhinagar}
+  - {name: Gir Somnath}
+  - {name: Jamnagar}
+  - {name: Junagadh}
+  - {name: Kheda}
+  - {name: Kutch, aliases: [kachchh]}
+  - {name: Mahisagar}
+  - {name: Mehsana, aliases: [mahesana]}
+  - {name: Morbi}
+  - {name: Narmada}
+  - {name: Navsari}
+  - {name: Panchmahal, aliases: [panchmahals]}
+  - {name: Patan}
+  - {name: Porbandar}
+  - {name: Rajkot}
+  - {name: Sabarkantha}
+  - {name: Surat}
+  - {name: Surendranagar}
+  - {name: Tapi}
+  - {name: Vadodara}
+  - {name: Valsad}
+  - {name: Vav-Tharad, aliases: [vavtharad]}

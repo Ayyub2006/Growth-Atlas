@@ -1,0 +1,143 @@
+/* GENERATED from Nash's reference boards (artifact XEPP8vxAxkPN1gf7chV5jW) by the board converter; each board's own stylesheet, scoped to its page root. */
+/* Main.dc.html */
+.tpl-main{margin:0;font-family:var(--sans);color:var(--k-text-EAF0F6);background:var(--k-bg-0A1424)}
+.tpl-main a{color:var(--k-text-5EDCCB)}
+.tpl-main a:hover{color:var(--k-text-A5F2E7)}
+.tpl-main .b-w{max-width:1240px;margin:0 auto;padding:0 24px;box-sizing:border-box}
+.tpl-main .b-h{font-family:var(--serif);margin:0;letter-spacing:-.02em}
+.tpl-main .b-c{background:var(--k-bg-111F33);border:1px solid var(--k-border-22364F);border-radius:18px;padding:22px;box-sizing:border-box;display:flex;flex-direction:column;gap:14px;min-width:0}
+.tpl-main .b-e{font-size:12px;font-weight:700;letter-spacing:.09em;text-transform:uppercase}
+.tpl-main .b-src{font-size:12px;color:var(--k-text-A9B8C8);margin:0;line-height:1.5}
+.tpl-main .b-ph{font-family:ui-monospace,Menlo,monospace;font-size:.92em;border-bottom:1px dotted currentColor}
+.tpl-main .b-tb{font:600 13px var(--sans);min-height:44px;padding:0 14px;border-radius:10px;border:1px solid var(--k-border-2E4663);background:var(--k-bg-15263D);color:var(--k-text-EAF0F6);cursor:pointer}
+.tpl-main .b-nv a{color:var(--k-text-C9D4E0);text-decoration:none;padding:12px 0;font-size:14px;font-weight:500}
+.tpl-main .b-t{aspect-ratio:1;border-radius:9px;display:flex;align-items:center;justify-content:center;font-size:11px;font-weight:700;text-decoration:none;box-sizing:border-box}
+.tpl-main .b-t:hover{outline:2px solid var(--k-border-FFC857);outline-offset:1px}
+.tpl-main .b-g{display:grid;gap:20px;grid-template-columns:repeat(auto-fit,minmax(280px,1fr))}
+.tpl-main .b-ad{border:1px dashed var(--k-border-3A5270);border-radius:16px;background:var(--k-bg-0E1A2C);color:var(--k-text-A9B8C8);display:flex;flex-direction:column;align-items:center;justify-content:center;gap:6px;text-align:center;font-size:12px;box-sizing:border-box;padding:16px}
+.tpl-main .b-adl{font-size:12px;font-weight:700;letter-spacing:.1em;text-transform:uppercase;color:var(--k-text-A9B8C8);border:1px solid var(--k-border-3A5270);border-radius:6px;padding:2px 7px;align-self:flex-start}
+.tpl-main .b-st{font-size:30px;font-weight:700}
+/* State.dc.html */
+.tpl-state{margin:0;font-family:var(--sans);color:var(--k-text-EAF0F6);background:var(--k-bg-0A1424)}
+.tpl-state a{color:var(--k-text-5EDCCB)}
+.tpl-state a:hover{color:var(--k-text-A5F2E7)}
+.tpl-state .b-w{max-width:1240px;margin:0 auto;padding:0 24px;box-sizing:border-box}
+.tpl-state .b-h{font-family:var(--serif);margin:0;letter-spacing:-.02em}
+.tpl-state .b-c{background:var(--k-bg-111F33);border:1px solid var(--k-border-22364F);border-radius:18px;padding:22px;box-sizing:border-box;display:flex;flex-direction:column;gap:14px;min-width:0}
+.tpl-state .b-e{font-size:12px;font-weight:700;letter-spacing:.09em;text-transform:uppercase}
+.tpl-state .b-src{font-size:12px;color:var(--k-text-A9B8C8);margin:0;line-height:1.5}
+.tpl-state .b-ph{font-family:ui-monospace,Menlo,monospace;font-size:.92em;border-bottom:1px dotted currentColor}
+.tpl-state .b-tb{font:600 13px var(--sans);min-height:44px;padding:0 14px;border-radius:10px;border:1px solid var(--k-border-2E4663);background:var(--k-bg-15263D);color:var(--k-text-EAF0F6);cursor:pointer}
+.tpl-state .b-nv a{color:var(--k-text-C9D4E0);text-decoration:none;padding:12px 0;font-size:14px;font-weight:500}
+.tpl-state .b-t{aspect-ratio:1;border-radius:10px;display:flex;flex-direction:column;align-items:center;justify-content:center;font-size:12px;font-weight:700;text-decoration:none;box-sizing:border-box;position:relative;line-height:1.15}
+.tpl-state .b-t:hover{outline:2px solid var(--k-border-FFC857);outline-offset:1px}
+.tpl-state .b-g{display:grid;gap:20px;grid-template-columns:repeat(auto-fit,minmax(280px,1fr))}
+.tpl-state .b-ad{border:1px dashed var(--k-border-3A5270);border-radius:16px;background:var(--k-bg-0E1A2C);color:var(--k-text-A9B8C8);display:flex;flex-direction:column;align-items:center;justify-content:center;gap:6px;text-align:center;font-size:12px;box-sizing:border-box;padding:16px}
+.tpl-state .b-adl{font-size:12px;font-weight:700;letter-spacing:.1em;text-transform:uppercase;color:var(--k-text-A9B8C8);border:1px solid var(--k-border-3A5270);border-radius:6px;padding:2px 7px;align-self:flex-start}
+.tpl-state .b-bd{position:relative;height:20px;flex:1;min-width:110px}
+.tpl-state .b-bd i{position:absolute;top:9px;height:2px;border-radius:2px}
+.tpl-state .b-bd b{position:absolute;top:3px;height:14px;border-radius:7px}
+.tpl-state .b-r{display:flex;align-items:center;gap:10px;font-size:13px;font-weight:600}
+/* City.dc.html */
+.tpl-city{margin:0;font-family:var(--sans);color:var(--k-text-EAF0F6);background:var(--k-bg-0A1424)}
+.tpl-city a{color:var(--k-text-5EDCCB)}
+.tpl-city a:hover{color:var(--k-text-A5F2E7)}
+.tpl-city .b-w{max-width:1240px;margin:0 auto;padding:0 24px;box-sizing:border-box}
+.tpl-city .b-h{font-family:var(--serif);margin:0;letter-spacing:-.02em}
+.tpl-city .b-c{background:var(--k-bg-111F33);border:1px solid var(--k-border-22364F);border-radius:18px;padding:22px;box-sizing:border-box;display:flex;flex-direction:column;gap:14px;min-width:0}
+.tpl-city .b-e{font-size:12px;font-weight:700;letter-spacing:.09em;text-transform:uppercase}
+.tpl-city .b-src{font-size:12px;color:var(--k-text-A9B8C8);margin:0;line-height:1.5}
+.tpl-city .b-ph{font-family:ui-monospace,Menlo,monospace;font-size:.92em;border-bottom:1px dotted currentColor}
+.tpl-city .b-tb{font:600 13px var(--sans);min-height:44px;padding:0 14px;border-radius:10px;border:1px solid var(--k-border-2E4663);background:var(--k-bg-15263D);color:var(--k-text-EAF0F6);cursor:pointer}
+.tpl-city .b-nv a{color:var(--k-text-C9D4E0);text-decoration:none;padding:12px 0;font-size:14px;font-weight:500}
+.tpl-city .b-t{aspect-ratio:1;border-radius:8px;display:flex;align-items:center;justify-content:center;font-size:10px;font-weight:700;text-decoration:none;box-sizing:border-box}
+.tpl-city .b-t:hover{outline:2px solid var(--k-border-5EDCCB);outline-offset:1px}
+.tpl-city .b-g{display:grid;gap:20px;grid-template-columns:repeat(auto-fit,minmax(280px,1fr))}
+.tpl-city .b-ad{border:1px dashed var(--k-border-3A5270);border-radius:16px;background:var(--k-bg-0E1A2C);color:var(--k-text-A9B8C8);display:flex;flex-direction:column;align-items:center;justify-content:center;gap:6px;text-align:center;font-size:12px;box-sizing:border-box;padding:16px}
+.tpl-city .b-adl{font-size:12px;font-weight:700;letter-spacing:.1em;text-transform:uppercase;color:var(--k-text-A9B8C8);border:1px solid var(--k-border-3A5270);border-radius:6px;padding:2px 7px;align-self:flex-start}
+.tpl-city .b-bd{position:relative;height:20px;flex:1;min-width:110px}
+.tpl-city .b-bd i{position:absolute;top:9px;height:2px;border-radius:2px}
+.tpl-city .b-bd b{position:absolute;top:3px;height:14px;border-radius:7px}
+.tpl-city .b-r{display:flex;align-items:center;gap:10px;font-size:13px;font-weight:600}
+.tpl-city .b-s2{grid-column:span 2}
+@media(max-width:720px){.tpl-city .b-s2{grid-column:auto}}
+/* Area.dc.html */
+.tpl-area{margin:0;font-family:var(--sans);color:var(--k-text-EAF0F6);background:var(--k-bg-0A1424)}
+.tpl-area a{color:var(--k-text-5EDCCB)}
+.tpl-area a:hover{color:var(--k-text-A5F2E7)}
+.tpl-area .b-w{max-width:1240px;margin:0 auto;padding:0 24px;box-sizing:border-box}
+.tpl-area .b-h{font-family:var(--serif);margin:0;letter-spacing:-.02em}
+.tpl-area .b-c{background:var(--k-bg-111F33);border:1px solid var(--k-border-22364F);border-radius:18px;padding:22px;box-sizing:border-box;display:flex;flex-direction:column;gap:14px;min-width:0}
+.tpl-area .b-e{font-size:12px;font-weight:700;letter-spacing:.09em;text-transform:uppercase}
+.tpl-area .b-src{font-size:12px;color:var(--k-text-A9B8C8);margin:0;line-height:1.5}
+.tpl-area .b-ph{font-family:ui-monospace,Menlo,monospace;font-size:.92em;border-bottom:1px dotted currentColor}
+.tpl-area .b-tb{font:600 13px var(--sans);min-height:44px;padding:0 14px;border-radius:10px;border:1px solid var(--k-border-2E4663);background:var(--k-bg-15263D);color:var(--k-text-EAF0F6);cursor:pointer}
+.tpl-area .b-nv a{color:var(--k-text-C9D4E0);text-decoration:none;padding:12px 0;font-size:14px;font-weight:500}
+.tpl-area .b-g{display:grid;gap:20px;grid-template-columns:repeat(auto-fit,minmax(260px,1fr))}
+.tpl-area .b-ad{border:1px dashed var(--k-border-3A5270);border-radius:16px;background:var(--k-bg-0E1A2C);color:var(--k-text-A9B8C8);display:flex;flex-direction:column;align-items:center;justify-content:center;gap:6px;text-align:center;font-size:12px;box-sizing:border-box;padding:16px}
+.tpl-area .b-adl{font-size:12px;font-weight:700;letter-spacing:.1em;text-transform:uppercase;color:var(--k-text-A9B8C8);border:1px solid var(--k-border-3A5270);border-radius:6px;padding:2px 7px;align-self:flex-start}
+.tpl-area .b-bd{position:relative;height:20px;flex:1;min-width:110px}
+.tpl-area .b-bd i{position:absolute;top:9px;height:2px;border-radius:2px}
+.tpl-area .b-bd b{position:absolute;top:3px;height:14px;border-radius:7px}
+.tpl-area .b-r{display:flex;align-items:center;gap:10px;font-size:13px;font-weight:600}
+.tpl-area input[type=range]{width:100%;height:44px;accent-color:#0A1424;margin:0}
+
+/* site base styles must not leak into a board */
+.tpl-board :is(h1,h2,h3,h4){color:inherit;font-weight:bold;line-height:normal;margin:0}
+.tpl-board p{margin-block:1em}
+
+/* board pages carry their own header and footer: the site chrome steps aside */
+body:has(.tpl-board) > header.site-hdr, body:has(.tpl-board) > footer.chrome-f { display:none }
+body:has(.tpl-board) main { padding:0; min-height:0 }
+body:has(.tpl-board) .wrap:has(> .tpl-board) { max-width:none; padding:0 }
+body:has(.tpl-main), body:has(.tpl-state), body:has(.tpl-city), body:has(.tpl-area) { background:var(--k-bg-0A1424); color-scheme:light }
+:root[data-theme="dark"] body:has(.tpl-board) { color-scheme:dark }
+.tpl-board button:disabled{cursor:default;opacity:.45}
+
+/* The shared site header (components/SiteHeader.tsx) on every non-board page: the board header's look, on its own page-neutral surface.
+   Colours are the board roles (--k-*), which flip with <html data-theme>; the surface is the board page colour, so text and ground are
+   the same pair the boards already measure (light and dark). Board pages render their own header and hide this one. */
+.site-hdr { background:var(--k-bg-0A1424); color:var(--k-text-EAF0F6); font-family:var(--sans); border-bottom:1px solid var(--k-border-1A2B42); }
+.site-hdr .b-w { max-width:1240px; margin:0 auto; padding:12px 24px; box-sizing:border-box; display:flex; flex-wrap:wrap; align-items:center; gap:8px 26px; }
+.site-hdr .b-h { font-family:var(--serif); margin:0; letter-spacing:-.02em; font-size:20px; font-weight:700; }
+.site-hdr a { text-decoration:none; }
+.site-hdr .sh-brand { display:flex; align-items:center; gap:10px; color:var(--k-text-FFFFFF); min-height:44px; }
+.site-hdr nav { display:flex; flex-wrap:wrap; gap:0 24px; margin-left:auto; }
+.site-hdr .b-nv nav a { color:var(--k-text-C9D4E0); padding:12px 0; font-size:14px; font-weight:500; }
+.site-hdr .b-nv nav a:hover { color:var(--k-text-EAF0F6); }
+.site-hdr .b-nv nav a.on { color:var(--k-text-FFC857); border-bottom:2px solid var(--k-border-FFC857); }
+.site-hdr .iconbtn { color:var(--k-text-EAF0F6); }
+.site-hdr .sh-acct { order:5; color:var(--k-text-C9D4E0); font-size:14px; font-weight:500; min-height:44px; display:inline-flex; align-items:center; }
+.site-hdr .sh-acct:hover { color:var(--k-text-EAF0F6); text-decoration:underline; }
+.site-hdr .sh-pill { font-size:12px; font-weight:500; color:var(--k-text-A9B8C8); border:1px solid var(--k-border-2E4663); border-radius:99px; padding:6px 12px; }
+@media (max-width:720px) {
+  .site-hdr .sh-pill { display:none; }
+  .site-hdr .b-hs { order:1; flex:0 0 44px; min-width:44px; max-width:44px; margin-left:auto; }
+  .site-hdr .b-hs .search input { width:44px; padding:0; color:transparent; caret-color:transparent; cursor:pointer; background-position:center; }
+  .site-hdr .b-hs .search input::placeholder { color:transparent; }
+  .site-hdr .b-hs:focus-within { position:absolute; left:24px; right:24px; top:6px; z-index:20; flex:none; min-width:0; max-width:none; margin:0; }
+  .site-hdr .b-hs:focus-within .search input { width:100%; padding:0 14px 0 38px; color:var(--k-text-EAF0F6); caret-color:auto; cursor:text; background-position:12px center; }
+  .site-hdr .b-hs:focus-within .search input::placeholder { color:var(--k-text-8FA1B4); }
+}
+@media (max-width:640px) {
+  .site-hdr .b-w { gap:0 12px; padding-top:6px; padding-bottom:0; position:relative; }
+  .site-hdr .sh-acct { order:2; }
+  .site-hdr nav { order:3; flex:0 0 100%; min-width:0; flex-wrap:nowrap; overflow-x:auto; overscroll-behavior-x:contain; gap:0 18px; margin-left:0; padding-right:32px; scrollbar-width:none; scroll-padding-inline:16px 48px;
+    -webkit-mask-image:linear-gradient(to right,#000 calc(100% - 40px),transparent); mask-image:linear-gradient(to right,#000 calc(100% - 40px),transparent); }
+  .site-hdr nav[data-checked]:not([data-more]) { -webkit-mask-image:none; mask-image:none; }
+  .site-hdr .b-w:has(> nav[data-more])::after { content:"›"; content:"›" / ""; position:absolute; right:0; bottom:10px; font-size:18px; font-weight:700; line-height:1; color:var(--k-text-A9B8C8); pointer-events:none; }
+  .site-hdr nav::-webkit-scrollbar { display:none; }
+  .site-hdr nav a { white-space:nowrap; flex-shrink:0; scroll-margin-inline:16px 48px; }
+}
+
+/* Home hero: the map column (map + ranked table) is far taller than the intro column, which left a blank block under the coverage card. Keep the intro column in view while the right column scrolls past (desktop only; stacked on narrow screens). */
+@media (min-width: 1000px){
+  .tpl-main header + section > .b-w > div:first-child{align-self:flex-start;position:sticky;top:84px}
+}
+
+/* Sponsor placements: the side slot hugs its own height and stays in view beside a long list (it was stretched to the list, 678px of empty box),
+   and the wide band is a band (120px), not a 200px hole. Same slots, same copy; only the empty space goes. */
+@media (min-width:1000px){
+  .b-w > .b-ad[style*="max-width:340px"]{align-self:flex-start!important;position:sticky;top:84px}
+}
+.b-w > .b-ad[style*="min-height:200px"]{min-height:120px!important}

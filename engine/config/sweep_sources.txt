@@ -1,0 +1,5 @@
+# one source per line, crawled sequentially each day
+# magicbricks/magicbricks_rent/magicbricks_commercial/proptiger/indiaproperty moved to dedicated
+# supervisor jobs 2026-12-08 (see jobs.yaml) - continuous + stall-detected instead of once-daily.
+# squareyards stays here for now pending its own VPN-rotation-aware supervisor job.
+squareyards

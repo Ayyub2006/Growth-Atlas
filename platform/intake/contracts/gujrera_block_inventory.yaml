@@ -1,0 +1,7 @@
+id: gujrera_block_inventory
+title: GujRERA booked and unbooked units per project block
+match: {table: '^gujrera_block_inventory', require: [prj_reg_id, block_key, units_booked, units_unbooked]}
+key: []
+mode: replace
+link: {by: none}
+publish: {view: gujrera_block_inventory, grain: project_block, geo: [], caveats: "Booked and unbooked units as declared by promoters on the register: not verified sales."}

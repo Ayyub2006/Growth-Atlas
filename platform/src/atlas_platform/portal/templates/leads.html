@@ -1,0 +1,29 @@
+{% extends "base.html" %}
+{% set nav = 'leads' %}
+{% block title %}Leads{% endblock %}
+{% block body %}
+<h1>Leads</h1>
+<p class="lede">Track each lead from first contact to site visit and close.</p>
+{% if leads %}
+<p><a class="btn ghost" href="/advertiser/leads.csv">Download CSV</a></p>
+<div class="tablewrap" tabindex="0" role="region" aria-label="Scrollable table"><table>
+  <thead><tr><th scope="col">Received</th><th scope="col">Creative</th><th scope="col">Status, notes and follow-up</th></tr></thead>
+  <tbody>
+  {% for l in leads %}
+  <tr><td>{{ l.received_at|ist }}</td><td>{{ l.headline or '' }}<br><span class="muted">{{ l.page_path or '' }}</span></td>
+    <td><form method="post" action="/advertiser/leads/{{ l.lead_id }}">
+      <input type="hidden" name="csrf_token" value="{{ me.csrf }}">
+      <label for="st{{ l.lead_id }}">Status</label>
+      <select id="st{{ l.lead_id }}" name="status">{% for s in statuses %}<option value="{{ s }}"{% if l.status == s %} selected{% endif %}>{{ s.replace('_', ' ') }}</option>{% endfor %}</select>
+      <label for="nt{{ l.lead_id }}">Notes</label>
+      <textarea id="nt{{ l.lead_id }}" name="notes" maxlength="2000">{{ l.notes }}</textarea>
+      <label for="fu{{ l.lead_id }}">Follow up on</label>
+      <input id="fu{{ l.lead_id }}" name="follow_up" type="date" value="{{ l.follow_up.isoformat() if l.follow_up else '' }}">
+      <p><button type="submit">Save</button></p></form></td></tr>
+  {% endfor %}
+  </tbody></table></div>
+{% else %}
+<div class="empty"><p><strong>No leads yet</strong></p>
+<p>A lead appears here only once the visitor's phone is verified by a one-time code and they agree to share their details with you by name. Lead capture is being connected during the pilot, so this list stays empty until it goes live. Once it does you can set a status, add notes, schedule a follow-up and download everything as CSV.</p></div>
+{% endif %}
+{% endblock %}
