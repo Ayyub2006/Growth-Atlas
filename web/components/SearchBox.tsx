@@ -1,4 +1,5 @@
 "use client";
+import { Search } from "lucide-react";
 import { useRouter } from "next/navigation";
 import { useId, useRef, useState } from "react";
 import type { SearchResult } from "@/lib/api";
@@ -10,7 +11,13 @@ const track = (q: string, n: number) => window.dispatchEvent(new CustomEvent("at
 type Result = SearchResult;
 const DEBOUNCE_MS = 150;
 
-export default function SearchBox({ inputId = "areasearch" }: { inputId?: string } = {}) {
+export default function SearchBox({
+  inputId = "areasearch",
+  placeholder = "Search city, state, or area",
+}: {
+  inputId?: string;
+  placeholder?: string;
+} = {}) {
   const router = useRouter();
   const listId = useId();
   const [results, setResults] = useState<Result[]>([]);
@@ -74,9 +81,21 @@ export default function SearchBox({ inputId = "areasearch" }: { inputId?: string
   };
 
   return (
-    <form className="search" role="search" onSubmit={(e) => void onSubmit(e)}>
+    <form className="search ga-search" role="search" onSubmit={(e) => void onSubmit(e)}>
       <label htmlFor={inputId} className="hide-sr">Search an area or city</label>
-      <input id={inputId} name="q" type="search" enterKeyHint="search" list={listId} placeholder="Search an area or city" autoComplete="off" onChange={(e) => onInput(e.target.value)} />
+      <div className="ga-search-field">
+        <Search size={16} strokeWidth={1.9} className="ga-search-icon" aria-hidden="true" />
+        <input
+          id={inputId}
+          name="q"
+          type="search"
+          enterKeyHint="search"
+          list={listId}
+          placeholder={placeholder}
+          autoComplete="off"
+          onChange={(e) => onInput(e.target.value)}
+        />
+      </div>
       <datalist id={listId}>
         {searchOptions(results).map((r) => <option key={r.url} value={r.value} label={r.type} />)}
       </datalist>

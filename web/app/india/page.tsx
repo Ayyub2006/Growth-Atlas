@@ -1,147 +1,420 @@
-import { permanentRedirect } from "next/navigation";
-import { GEO_SHIPPED } from "@/lib/geo-shipped";
+import { ArrowRight, Building2, FileCheck2, Landmark, Scale } from "lucide-react";
 import type { Metadata } from "next";
 import Link from "next/link";
 import Breadcrumbs from "@/components/Breadcrumbs";
-import IndiaExplorer from "@/components/IndiaExplorer";
-import MapPreview from "@/components/MapPreview";
-import RankList from "@/components/RankList";
-import Hero from "@/components/Hero";
-import WhyStatus from "@/components/WhyStatus";
-import BandChart, { type Band } from "@/components/atlas/BandChart";
-import BlockCard from "@/components/atlas/BlockCard";
-import Kpi from "@/components/atlas/Kpi";
-import SearchBox from "@/components/SearchBox";
-import { getCities, getCoverage, getMarketCities, getSummary, type MarketCities } from "@/lib/api";
-import { ALL_STATES } from "@/lib/states";
-import { count, dmy, fmtPeriod, inr, MISSING, pct, slugify, yoyLabel } from "@/lib/format";
-import { cityCoords } from "@/lib/geo";
-import { indiaClaim } from "@/lib/hero";
-import { boundaryPreview } from "@/lib/preview";
-import { breadcrumbLd, datasetLd, ldScript, placeLd, placeRobots, robotsMeta } from "@/lib/seo";
+import IndiaChoropleth from "@/components/atlas/IndiaChoropleth";
+import IndiaIndexCards from "@/components/atlas/IndiaIndexCards";
+import IndiaMapSwitch from "@/components/atlas/IndiaMapSwitch";
+import ReraTopList, { ReraStateChoropleth } from "@/components/atlas/ReraStateMap";
+import {
+  ComparisonTable,
+  EmptyState,
+  LastUpdatedLabel,
+  PageContainer,
+  SectionHeader,
+  SourceBadge,
+  StatisticCard,
+  type ComparisonColumn,
+} from "@/components/ui";
+import { getSummary } from "@/lib/api";
+import { indiaCardsData } from "@/lib/boards/india-cards-data";
+import { mainData } from "@/lib/boards/main";
+import rbiCreditData from "@/lib/data/rbi-housing-credit.json";
+import reraNationalData from "@/lib/data/mohua-rera-national.json";
+import reraStatesData from "@/lib/data/rera-states-2025-03-17.json";
+import { dmy, fmtPeriod, inr, lakhCrore, pct, slugify } from "@/lib/format";
+import { breadcrumbLd, ldScript, placeLd, placeRobots, robotsMeta } from "@/lib/seo";
+
+type ReraStateRow = { projects: number; agents: number } | null;
+
+type StateTableRow = {
+  id: string;
+  name: string;
+  href: string;
+  coverageLabel: string;
+  coverageTone: "official" | "registered" | "neutral";
+  indexCount: number;
+  reraProjects: string;
+  reraAgents: string;
+  reraMissing: boolean;
+  sourcePeriod: string;
+};
 
 export async function generateMetadata(): Promise<Metadata> {
-  const rbi = await getCities("rbi_hpi");
+  const summary = await getSummary().catch(() => null);
+  const ok = Boolean(summary?.all_india_index?.length);
   return {
-    title: { absolute: "India housing market by city | Growth Atlas" },
-    description: "Registered-transaction price indices for 18 Indian cities and lender-valuation indices for 50, with GujRERA project counts for Gujarat. Source and date beside every number.",
+    title: { absolute: "India housing market overview | Growth Atlas" },
+    description:
+      "National housing market indicators for India: RBI House Price Index, NHB RESIDEX, MoHUA RERA registrations by state, bank housing credit, and macro trends with sources and dates.",
     alternates: { canonical: "/india" },
-    robots: robotsMeta(placeRobots((rbi?.cities.length ?? 0) > 0)),
+    robots: robotsMeta(placeRobots(ok)),
   };
 }
 
-export default async function IndiaExplorerPage() {
-  // the India board at "/" is the data-first India page; this geometry page is withheld with its polygons (lib/geo-shipped.ts)
-  if (!GEO_SHIPPED) permanentRedirect("/");
-  const [summary, rbi, nhb, sale, rent, coverage] = await Promise.all([getSummary(), getCities("rbi_hpi"), getCities("nhb_residex"), getMarketCities("sale"), getMarketCities("rent"), getCoverage()]);
-  const rbiCities = rbi?.cities ?? [], nhbCities = nhb?.cities ?? [];
-  const national = summary?.all_india_index.find((i) => i.measure === "rbi_hpi");
-  const pos = rbiCities.filter((c) => (c.yoy_pct ?? 0) > 0).length;
-  const rows = (cs: typeof rbiCities) => cs.map((c) => { const at = cityCoords(c.city); return { name: c.city, lng: at?.[0] ?? null, lat: at?.[1] ?? null, yoy: c.yoy_pct, period: fmtPeriod(c.period, c.provisional) }; });
-  const crumbs = [{ name: "India", path: "/india" }];
-  const lds = [placeLd("India", "/india", "Country"), breadcrumbLd(crumbs), datasetLd("RBI house price index, 18 cities", "/india", rbiCities)].filter((x): x is Record<string, unknown> => x !== null);
-  const ranked = rows(rbiCities).filter((c) => c.yoy !== null).sort((a, b) => (b.yoy ?? 0) - (a.yoy ?? 0));
-  const rbiLabel = rbiCities[0] ? fmtPeriod(rbiCities[0].period, rbiCities[0].provisional) : "";
-  const initialSide = (
-    <>
-      <h2>City ranking</h2>
-      <p className="sub">RBI house price index (registered transactions), {rbiLabel} against a year earlier. City changes are derived from index values. The latest quarter is provisional.</p>
-      <RankList delegated items={ranked.map((c) => ({ name: c.name, v: c.yoy ?? 0 }))} unit="% change" fmt={pct} />
-    </>
-  );
-  const ahd = rbiCities.find((c) => c.city === "Ahmedabad");
+export default async function IndiaOverviewPage() {
+  const [d, cards, summary] = await Promise.all([
+    mainData(),
+    indiaCardsData(),
+    getSummary().catch(() => null),
+  ]);
 
-  const bandRows = (m: MarketCities | null): Band[] =>
-    (m?.cities ?? []).filter((c) => c.low !== null && c.high !== null).slice(0, 6)
-      .map((c) => ({ label: c.city, low: c.low as number, high: c.high as number, n: c.n_listings, tLow: c.typical_low, tHigh: c.typical_high, wide: c.wide_spread, href: c.state === "Gujarat" ? `/gujarat/${slugify(c.city)}` : undefined }));
-  const saleBands = bandRows(sale), rentBands = bandRows(rent);
-  const allSale = (sale?.cities ?? []).filter((c) => c.low !== null && c.high !== null), allRent = (rent?.cities ?? []).filter((c) => c.low !== null && c.high !== null);
-  const latest = (xs: { price_as_of: string | null }[]) => xs.map((x) => x.price_as_of).filter((d): d is string => !!d).sort().pop() ?? null;
-  const asOfSale = latest(allSale), asOfRent = latest(allRent);
-  const coveredStates = Array.from(new Set([...allSale, ...allRent].map((c) => c.state).filter((x): x is string => !!x)));
-  const scope = coveredStates.length === 0 ? "" : coveredStates.length === 1 ? `${coveredStates[0]} listings · first covered state` : `Listings in ${coveredStates.join(", ")}`;
-  const coveredCities = new Set([...allSale, ...allRent].map((c) => c.city));
-  const nSale = (sale?.cities ?? []).reduce((a, c) => a + (c.n_listings ?? 0), 0), nRent = (rent?.cities ?? []).reduce((a, c) => a + (c.n_listings ?? 0), 0);
-  const basisLine = (n: number, d: string | null) => `Based on ${inr(n)} flat asking listings, observed ${dmy(d)}. Indicative ranges, not transaction prices.`;
-  const tableOf = (rows: Band[], unit: string) => (
-    <table className="plain-table"><thead><tr><th scope="col">City</th><th scope="col">Low ({unit})</th><th scope="col">High ({unit})</th><th scope="col">Listings</th></tr></thead>
-      <tbody>{rows.map((r) => <tr key={r.label}><th scope="row">{r.label}</th><td>{inr(r.low)}</td><td>{inr(r.high)}</td><td>{r.n ?? ""}</td></tr>)}</tbody></table>
-  );
-  const byState = new Map<string, Set<string>>();
-  for (const c of [...rbiCities, ...nhbCities]) if (c.state) (byState.get(c.state) ?? byState.set(c.state, new Set()).get(c.state)!).add(c.city);
-  const otherStates = Array.from(byState.entries()).filter(([st]) => st !== "Gujarat").sort(([a], [b]) => a.localeCompare(b)).map(([st, cs]) => [st, Array.from(cs).sort()] as [string, string[]]);
-  const gujaratCities = Array.from(new Set((sale?.cities ?? []).filter((c) => c.state === "Gujarat").map((c) => c.city)));
+  const national = summary?.all_india_index.find((i) => i.measure === "rbi_hpi") ?? null;
+  const reraNat = reraNationalData as { projects: number; agents: number; read: string };
+  const credit = rbiCreditData as { outstanding: number; yoyReported: number; asOf: string; published: string; prevDate: string };
+  const reraStates = reraStatesData.states as Record<string, ReraStateRow>;
+
+  const rbiLast = "last" in d.rbi ? d.rbi.last : null;
+  const rbiHits = "hits" in d.rbi ? d.rbi.hits : [];
+  const covByState = new Map(d.states.map((s) => [s.name, s]));
+  const idxByState = new Map(d.indexMap.rows.map((r) => [r.name, r]));
+
+  const crumbs = [
+    { name: "India", path: "/" },
+    { name: "India overview", path: "/india" },
+  ];
+  const lds = [placeLd("India", "/india", "Country"), breadcrumbLd(crumbs)];
+
+  // Build fair, single-source comparison table across all 36 states & UTs
+  const tableRows: StateTableRow[] = Object.entries(reraStates)
+    .sort(([a, x], [b, y]) => (y?.projects ?? -1) - (x?.projects ?? -1) || a.localeCompare(b))
+    .map(([name, val]) => {
+      const cov = covByState.get(name);
+      const idx = idxByState.get(name);
+      const isZero = val !== null && val.projects === 0 && val.agents === 0;
+      const isMissing = val === null;
+      return {
+        id: slugify(name),
+        name,
+        href: `/${slugify(name)}`,
+        coverageLabel: cov?.kind === "g" ? "Deep data" : cov?.kind === "i" ? "Index only" : "No data yet",
+        coverageTone: cov?.kind === "g" ? "official" : cov?.kind === "i" ? "registered" : "neutral",
+        indexCount: idx?.n ?? 0,
+        reraProjects: isMissing ? "Not reported" : isZero ? "0 reported" : inr(val.projects),
+        reraAgents: isMissing ? "Not reported" : isZero ? "0 reported" : inr(val.agents),
+        reraMissing: isMissing,
+        sourcePeriod: "17 Mar 2025 · MoHUA (LS Q3299)",
+      };
+    });
+
+  const columns: ComparisonColumn<StateTableRow>[] = [
+    {
+      key: "state",
+      header: "State / UT",
+      render: (r) => (
+        <Link href={r.href} className="ga-table-link">
+          {r.name}
+        </Link>
+      ),
+    },
+    {
+      key: "coverage",
+      header: "Atlas Coverage",
+      render: (r) => <SourceBadge label={r.coverageLabel} tone={r.coverageTone} />,
+    },
+    {
+      key: "indexCount",
+      header: "Index Markets",
+      align: "right",
+      render: (r) => (r.indexCount > 0 ? inr(r.indexCount) : <span className="ga-muted-cell">None</span>),
+    },
+    {
+      key: "projects",
+      header: "RERA Projects",
+      align: "right",
+      render: (r) => (r.reraMissing ? <span className="ga-muted-cell">{r.reraProjects}</span> : r.reraProjects),
+    },
+    {
+      key: "agents",
+      header: "RERA Agents",
+      align: "right",
+      render: (r) => (r.reraMissing ? <span className="ga-muted-cell">{r.reraAgents}</span> : r.reraAgents),
+    },
+    {
+      key: "source",
+      header: "Reporting Period & Source",
+      render: (r) => r.sourcePeriod,
+    },
+  ];
+
+  const latestPeriodLabel = d.indexMap.rbiPeriod ?? dmy(reraNat.read);
 
   return (
-    <>
-      {lds.map((ld, i) => <script key={i} type="application/ld+json" dangerouslySetInnerHTML={{ __html: ldScript(ld) }} />)}
-      <section className="hero2" aria-label="Growth Atlas">
-        <div className="hero2-copy">
-          <p className="eyebrow">Growth Atlas · India housing market</p>
-          <h1>Read the Indian housing market, city by city</h1>
-          <p className="lead">Asking-price ranges for buying and renting, registered-transaction trends and project pipelines. Every figure shows how many listings stand behind it and when it was observed.</p>
-          <div className="hero-search"><SearchBox /></div>
-          <div className="chipsrow"><span>Popular:</span>
-            <Link href="/gujarat/ahmedabad">Ahmedabad</Link><Link href="/gujarat/surat">Surat</Link><Link href="/gujarat/vadodara">Vadodara</Link><Link href="/gujarat/gandhinagar">Gandhinagar</Link><Link href="/gujarat/gift-city">GIFT City</Link><Link href="/gujarat">All of Gujarat</Link>
+    <div className="ga-page">
+      {lds.map((ld, i) => (
+        <script key={i} type="application/ld+json" dangerouslySetInnerHTML={{ __html: ldScript(ld) }} />
+      ))}
+
+      {/* 1. Page Introduction */}
+      <section className="ga-india-intro" aria-labelledby="india-title">
+        <PageContainer size="wide">
+          <Breadcrumbs crumbs={crumbs} />
+          <div className="ga-india-head">
+            <div>
+              <p className="ga-eyebrow">National overview</p>
+              <h1 id="india-title" className="ga-india-title">
+                India housing market overview
+              </h1>
+              <p className="ga-india-lead">
+                National price indices, state-level RERA registrations, bank housing credit, and inflation context across
+                all {d.nStates} states and union territories. Asking prices, registered-transaction indices, and lender
+                valuations are always reported separately.
+              </p>
+            </div>
+            <div className="ga-india-meta">
+              <SourceBadge label="Official & Registered Data" tone="official" />
+              <LastUpdatedLabel date={latestPeriodLabel} prefix="Latest index" />
+            </div>
           </div>
-          <div className="kpis">
-        <Kpi tone="teal" value={rbiCities.length > 0 ? `${pos} of ${rbiCities.length}` : MISSING} label="measured cities rose over the year" sub={rbiCities[0] ? `Registered deals, ${fmtPeriod(rbiCities[0].period, rbiCities[0].provisional)}` : undefined} />
-        <Kpi tone="indigo" value={national?.yoy_pct != null ? pct(national.yoy_pct) : MISSING} label="All India, over the year" sub={national ? `Registered deals, ${fmtPeriod(national.period, national.provisional)}` : undefined} />
-        <Kpi tone="amber" value={inr(nSale + nRent)} label="flat asking listings behind the bands" sub={asOfSale ? `Observed ${dmy(asOfSale)}` : undefined} />
-        <Kpi tone="coral" value={String(coveredCities.size)} label={coveredCities.size === 1 ? "city with price bands" : "cities with price bands"} sub={coveredStates.length === 1 ? `${coveredStates[0]} first, more states next` : `${coveredStates.length} states`} />
-          </div>
-        </div>
-        <aside className="herocard" aria-label="Price bands by city">
-          <h2>Typical flat prices by city</h2>
-          <p className="scope">{scope}{asOfSale ? ` · observed ${dmy(asOfSale)}` : ""}</p>
-          <p className="sub">Thick bar: the typical asking price (middle 80 percent). Thin line: the full range seen, widened 15 percent each side. Indicative.</p>
-          {saleBands.length > 0 ? (<><h3>Buy, total price</h3><BandChart compact rows={saleBands.slice(0, 3)} ariaLabel="Flat purchase price bands by city" /></>) : null}
-          {rentBands.length > 0 ? (<><h3>Rent, per month</h3><BandChart compact rows={rentBands.slice(0, 2)} unit="inr_month" tone="coral" ariaLabel="Flat monthly rent bands by city" /></>) : null}
-          {saleBands.length === 0 && rentBands.length === 0 ? <p className="sub">Price bands open here as listings are verified.</p> : null}
-        </aside>
+
+          <nav className="ga-page-jump" aria-label="On this page">
+            <a href="#indicators">National indicators</a>
+            <a href="#states">State exploration</a>
+            <a href="#trends">Price index trends</a>
+            <a href="#context">Macro &amp; finance context</a>
+            <a href="#regulatory">Regulatory &amp; finance links</a>
+            <a href="#state-table">State comparison table</a>
+          </nav>
+        </PageContainer>
       </section>
-      <div className="grid2">
-        <BlockCard id="buy" tone="teal" title="Buy: flat prices by city" takeaway="Where a flat costs more or less. The thick bar is the typical price, the thin line the full range seen. Click a city for its areas, types and rent." table={tableOf(saleBands, "Rs")} basis={basisLine(nSale, asOfSale)}>
-          <BandChart rows={saleBands} ariaLabel="Flat purchase price bands by city" />
-        </BlockCard>
-        <BlockCard id="rent" tone="coral" title="Rent: flat rents by city" takeaway="Monthly rent ranges for flats, beside the purchase ranges." table={tableOf(rentBands, "Rs per month")} basis={basisLine(nRent, asOfRent)}>
-          <BandChart rows={rentBands} unit="inr_month" tone="coral" ariaLabel="Flat monthly rent bands by city" />
-        </BlockCard>
-      </div>
-      <BlockCard id="browse" tone="indigo" title="Browse by state, city and area" takeaway="Gujarat is the first state with area-level detail. Pick a city to see every area, buy and rent ranges, supply and registered projects.">
-        <ul className="plain browse">
-          <li className="brow"><Link href="/gujarat" className="brow-st"><strong>Gujarat</strong></Link>{gujaratCities.map((c) => <Link key={c} className="pill" href={`/gujarat/${slugify(c)}`}>{c}</Link>)}{gujaratCities.includes("GIFT City") ? null : <Link className="pill" href="/gujarat/gift-city">GIFT City</Link>}</li>
-          {otherStates.map(([st, cs]) => (
-            <li key={st} className="brow"><Link href={`/${slugify(st)}`} className="brow-st"><strong>{st}</strong></Link>{cs.map((c) => <Link key={c} className="pill" href={`/${slugify(st)}/${slugify(c)}`}>{c}</Link>)}</li>
-          ))}
-          <li className="sub">Cities outside Gujarat show their RBI and NHB price indices; area detail opens as local data arrives.</li>
-        </ul>
-      </BlockCard>
-      <BlockCard id="strength" tone="amber" title="Where listing coverage is strongest" takeaway="More listings behind a range means a firmer range. Click a city to open it." basis={`Flat asking listings per city, observed ${dmy(asOfSale)}.`}
-        table={<table className="plain-table"><thead><tr><th scope="col">City</th><th scope="col">Listings</th></tr></thead><tbody>{saleBands.map((r) => <tr key={r.label}><th scope="row">{r.label}</th><td>{r.n ?? ""}</td></tr>)}</tbody></table>}>
-        <RankList items={saleBands.map((r) => ({ name: r.label, v: r.n ?? 0 }))} unit="listings" fmt={(v) => inr(v)} />
-      </BlockCard>
-      <BlockCard id="directory" tone="slate" title="Every state and union territory" takeaway="Area detail where we have it, city indices where RBI and NHB measure it, and a plain note where there is no data yet.">
-        <ul className="statedir">
-          {ALL_STATES.map((st) => {
-            const cov = coverage?.states.find((x) => x.state === st);
-            const kind = cov?.deep_data ? "deep" : cov?.measured ? "index" : "none";
-            const label = kind === "deep" ? "Area detail" : kind === "index" ? "City index" : "No data yet";
-            return <li key={st} className={`st st-${kind}`}><Link href={`/${slugify(st)}`}>{st}</Link><em>{label}</em></li>;
-          })}
-        </ul>
-      </BlockCard>
-      <BlockCard id="how" tone="slate" title="How to read these estimates">
-        <ul className="plain">
-          <li>A price band is the lowest to the highest asking price seen in that group, widened by 15 percent each side. It is a range, never one price.</li>
-          <li>Asking prices are what sellers and landlords ask, not what deals close at. Registered-transaction indices (RBI) and lender-valuation indices (NHB) are different measures and are never mixed with them.</li>
-          <li>A band needs at least 5 listings. A single-source band is labelled indicative; bands backed by two or more independent sources are labelled corroborated.</li>
-          <li>Every block shows how many listings stand behind it and when they were observed.</li>
-        </ul>
-        <p className="sub"><Link href="/how-we-calculate">Full method</Link></p>
-      </BlockCard>
-      <div id="explore"><IndiaExplorer initialSide={initialSide} previewNode={<MapPreview preview={await boundaryPreview({ file: "states.json", key: "name", bbox: [68, 6.5, 97.5, 37.2], highlight: "Gujarat" })} dots={ranked.flatMap((c) => (c.lng === null || c.lat === null ? [] : [{ key: c.name, lng: c.lng, lat: c.lat, bin: c.yoy! < 0 ? 0 : c.yoy! < 5 ? 1 : c.yoy! < 10 ? 2 : c.yoy! < 20 ? 3 : 4 }]))} />} rbi={rows(rbiCities)} nhb={rows(nhbCities)} rbiPeriod={rbiCities[0] ? fmtPeriod(rbiCities[0].period, rbiCities[0].provisional) : ""} /></div>
-      <p className="sub" style={{ marginTop: 16 }}>Rule: a state is coloured only when a published state-level metric exists. None does yet. Growth is shown as observed city points, never as a state rate.</p>
-    </>
+
+      {/* 2. National Housing Indicators */}
+      <section id="indicators" className="ga-band-tight ga-band-surface" aria-labelledby="india-kpi-h">
+        <PageContainer size="wide">
+          <SectionHeader
+            id="india-kpi-h"
+            eyebrow="National indicators"
+            title="Key verified measures"
+            description="Each card reports one measure, its unit, source, and reporting period. No incompatible metrics are blended."
+          />
+          <div className="ga-kpi-grid ga-kpi-grid-5">
+            <StatisticCard
+              label="All-India RBI HPI (level)"
+              value={rbiLast ? rbiLast.value.toFixed(1) : "Unavailable"}
+              sub={rbiLast ? `Registered transactions · base ${rbiLast.base}` : "Series unavailable"}
+              sourceLabel={rbiLast?.provisional ? "Provisional" : "RBI HPI"}
+              sourceTone={rbiLast?.provisional ? "indicative" : "official"}
+              tone={rbiLast?.provisional ? "amber" : "forest"}
+              asOf={rbiLast?.period ?? undefined}
+            />
+            <StatisticCard
+              label="All-India RBI HPI (YoY)"
+              value={national?.yoy_pct != null ? pct(national.yoy_pct) : "Unavailable"}
+              sub={national ? "Published by RBI (all-India headline)" : "YoY change unavailable"}
+              sourceLabel="RBI Published"
+              sourceTone="official"
+              asOf={national ? fmtPeriod(national.period, national.provisional) : undefined}
+            />
+            <StatisticCard
+              label="Bank housing loans"
+              value={`₹${lakhCrore(credit.outstanding)}L cr`}
+              sub={`+${credit.yoyReported}% YoY reported · provisional, select banks (~95% non-food credit)`}
+              sourceLabel="RBI Table 15"
+              sourceTone="official"
+              asOf={dmy(credit.asOf)}
+            />
+            <StatisticCard
+              label="RERA registered projects"
+              value={inr(reraNat.projects)}
+              sub={`${inr(reraNat.agents)} agents registered (not homes for sale)`}
+              sourceLabel="MoHUA"
+              sourceTone="registered"
+              tone="sage"
+              asOf={dmy(reraNat.read)}
+            />
+            <StatisticCard
+              label="Index-covered cities"
+              value={d.kIdx}
+              sub={`${d.venn.rbi} RBI HPI · ${d.venn.nhb} NHB RESIDEX across ${d.venn.states} states/UTs`}
+              sourceLabel="Coverage"
+              sourceTone="neutral"
+            />
+          </div>
+        </PageContainer>
+      </section>
+
+      {/* 3. State-level Exploration */}
+      <section id="states" className="ga-band" aria-labelledby="india-states-h">
+        <PageContainer size="wide">
+          <SectionHeader
+            id="india-states-h"
+            eyebrow="State-level exploration"
+            title="Explore by state and union territory"
+            description="Switch between the dated RERA registration snapshot (17 Mar 2025) and published price-index market coverage. Select any state on the map or ranking to open its page."
+          />
+          <div className="ga-map-wrap">
+            <IndiaMapSwitch
+              rera={
+                <>
+                  <ReraStateChoropleth />
+                  <ReraTopList />
+                </>
+              }
+              coverage={
+                <IndiaChoropleth
+                  rows={d.indexMap.rows}
+                  rbiPeriod={d.indexMap.rbiPeriod}
+                  nhbPeriod={d.indexMap.nhbPeriod}
+                />
+              }
+            />
+          </div>
+        </PageContainer>
+      </section>
+
+      {/* 4. National Trends & Macro Context */}
+      <section className="ga-band ga-band-sage" aria-labelledby="india-hpi-h">
+        <PageContainer size="wide">
+          <SectionHeader
+            id="india-hpi-h"
+            eyebrow="National trends"
+            title="All-India house price index over time"
+            description="Quarterly registered-transaction index published by the Reserve Bank of India. Shows price direction, not rupees per square foot."
+            meta={<SourceBadge label="RBI DBIE" tone="official" />}
+          />
+
+          <div className="ga-hpi-chart">
+            <div className="ga-hpi-head">
+              <div>
+                <h3 className="b-h" style={{ fontSize: "1.15rem" }}>
+                  RBI house price index · All India
+                </h3>
+                <p className="b-src">{d.rbi.sub}</p>
+              </div>
+              {rbiLast?.provisional ? <SourceBadge label="Latest quarter provisional" tone="indicative" /> : null}
+            </div>
+
+            {rbiLast ? (
+              <>
+                <svg
+                  viewBox="0 0 400 130"
+                  preserveAspectRatio="none"
+                  style={{ width: "100%", height: "200px", display: "block" }}
+                  role="img"
+                  aria-label={d.rbi.aria}
+                >
+                  <path d="M0 32h400M0 65h400M0 98h400" style={{ stroke: "var(--k-stroke-1E3149)" }} strokeWidth="1" />
+                  <path d={d.rbi.area} style={{ fill: "var(--k-fill-1D1F5E)" }} />
+                  <polyline
+                    points={d.rbi.line}
+                    fill="none"
+                    style={{ stroke: "var(--k-stroke-9A9DFF)" }}
+                    strokeWidth="2.5"
+                    vectorEffect="non-scaling-stroke"
+                  />
+                  <path
+                    d={d.rbi.prov}
+                    style={{ stroke: "var(--k-stroke-9A9DFF)" }}
+                    strokeWidth="2.5"
+                    strokeDasharray="5 4"
+                    vectorEffect="non-scaling-stroke"
+                  />
+                  {rbiHits.map((h, i) => (
+                    <rect
+                      key={i}
+                      x={h.x - 200 / Math.max(1, rbiHits.length - 1)}
+                      y="0"
+                      width={400 / Math.max(1, rbiHits.length - 1)}
+                      height="130"
+                      fill="transparent"
+                      tabIndex={0}
+                      data-tip={h.tip}
+                    />
+                  ))}
+                </svg>
+                <div className="ga-hpi-axis">
+                  <span>{d.rbi.x0}</span>
+                  <span>{d.rbi.x1}</span>
+                  <span className="ga-hpi-axis-end">{d.rbi.x2}</span>
+                </div>
+                <p className="b-src">{d.rbi.note}</p>
+              </>
+            ) : (
+              <EmptyState
+                title="National index series unavailable"
+                description="The quarterly RBI House Price Index could not be loaded right now."
+              />
+            )}
+          </div>
+
+          <IndiaIndexCards d={{ ...cards, gujProjects: d.gujRera?.projects, gujAsOf: d.gujRera?.asOf }} />
+        </PageContainer>
+      </section>
+
+      {/* 5. Regulatory & Finance Context */}
+      <section id="regulatory" className="ga-band" aria-labelledby="india-reg-h">
+        <PageContainer size="wide">
+          <SectionHeader
+            id="india-reg-h"
+            eyebrow="Regulatory & finance context"
+            title="Key reference frameworks"
+            description="Jump directly to regulatory registers, official housing price indices, and macroeconomic housing-finance releases."
+          />
+          <div className="ga-context-grid">
+            <Link href="/gujarat" className="ga-tool-card">
+              <span className="ga-tool-icon" aria-hidden="true"><FileCheck2 size={19} strokeWidth={1.8} /></span>
+              <h3 className="ga-tool-title">RERA Information</h3>
+              <p className="ga-tool-desc">
+                MoHUA tracks {inr(reraNat.projects)} projects nationally (read {dmy(reraNat.read)}). Deep register-level
+                project exports are currently live for Gujarat ({d.kProj} projects, as of {d.guj.asOf}).
+              </p>
+              <span className="ga-tool-link">Open Gujarat register data <ArrowRight size={14} aria-hidden="true" /></span>
+            </Link>
+            <a href="#trends" className="ga-tool-card">
+              <span className="ga-tool-icon" aria-hidden="true"><Building2 size={19} strokeWidth={1.8} /></span>
+              <h3 className="ga-tool-title">NHB RESIDEX</h3>
+              <p className="ga-tool-desc">
+                National Housing Bank lender-valuation index covering {d.venn.nhb} cities as a four-quarter moving
+                average. Reported separately from RBI registered transactions.
+              </p>
+              <span className="ga-tool-link">Compare NHB city rankings <ArrowRight size={14} aria-hidden="true" /></span>
+            </a>
+            <a href="#india-hpi-h" className="ga-tool-card">
+              <span className="ga-tool-icon" aria-hidden="true"><Scale size={19} strokeWidth={1.8} /></span>
+              <h3 className="ga-tool-title">RBI Housing Price Index</h3>
+              <p className="ga-tool-desc">
+                Registered-transaction price index across {d.venn.rbi} cities and All India (base {cards.base} = 100).
+                Latest quarter is marked provisional until revised.
+              </p>
+              <span className="ga-tool-link">View RBI index trend <ArrowRight size={14} aria-hidden="true" /></span>
+            </a>
+            <Link href="/housing-finance" className="ga-tool-card">
+              <span className="ga-tool-icon" aria-hidden="true"><Landmark size={19} strokeWidth={1.8} /></span>
+              <h3 className="ga-tool-title">Housing Finance &amp; Macro</h3>
+              <p className="ga-tool-desc">
+                Explore repo and lending rates, bank credit vs HFCs, state-wise loan disbursements, inflation, GDP, and
+                stamp-duty revenue.
+              </p>
+              <span className="ga-tool-link">Open Housing Finance <ArrowRight size={14} aria-hidden="true" /></span>
+            </Link>
+          </div>
+        </PageContainer>
+      </section>
+
+      {/* 6. State Comparison Table */}
+      <section id="state-table" className="ga-band ga-band-surface" aria-labelledby="india-table-h">
+        <PageContainer size="wide">
+          <SectionHeader
+            id="india-table-h"
+            eyebrow="State comparison"
+            title="All 36 states and union territories compared"
+            description="Single-source RERA registrations snapshot (17 Mar 2025) alongside GrowthAtlas coverage status and published index market counts. Missing values are marked Not reported rather than zero."
+          />
+          <ComparisonTable
+            ariaLabel="Comparison of Indian states and union territories by Atlas coverage, index markets, and RERA registrations"
+            columns={columns}
+            rows={tableRows}
+            sourceNote={
+              <>
+                RERA registrations: MoHUA &ldquo;RERA Implementation Progress Report&rdquo; as on 17 Mar 2025, annexed to
+                Lok Sabha Unstarred Question 3299 (India total then: {inr(reraStatesData.totals.projects)} projects,{" "}
+                {inr(reraStatesData.totals.agents)} agents). Index markets count geographies in RBI HPI or NHB RESIDEX
+                (separate dates and methodologies; not prices). See <Link href="/data-credits">Data credits</Link>.
+              </>
+            }
+          />
+        </PageContainer>
+      </section>
+    </div>
   );
 }

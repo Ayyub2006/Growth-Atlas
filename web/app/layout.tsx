@@ -1,7 +1,6 @@
 import NavOverflowCue from "@/components/NavOverflowCue";
 import ThemeKeeper from "@/components/ThemeKeeper";
 import type { Metadata, Viewport } from "next";
-import Link from "next/link";
 import localFont from "next/font/local";
 import "@astryxdesign/theme-neutral/theme.css";
 import "./globals.css";
@@ -16,10 +15,12 @@ import "./boards-mobile.css";
 import "./dash.css";
 import "./developer.css";
 import "./astryx-theme.css";
-import "./density.css"; // last: the one place that owns page rhythm (spacing) for every board template
+import "./density.css";
+import "./design-system.css"; // last: unified GrowthAtlas editorial tokens, typography, and shared chrome
 import Analytics from "@/components/Analytics";
 import ChartTips from "@/components/ChartTips";
 import ConsentBar from "@/components/ConsentBar";
+import SiteFooter from "@/components/SiteFooter";
 import SiteHeader from "@/components/SiteHeader";
 import { chrome } from "@/lib/boards/common";
 import { dataPublic } from "@/lib/mode";
@@ -27,28 +28,29 @@ import { CONSENT_INIT_JS } from "@/lib/consent";
 import { siteUrl } from "@/lib/seo";
 
 // Fonts ship inside the build from pinned npm packages (@fontsource): no request to a font host, at build or at run time.
-// font-display optional + preload: fonts that arrive in time are used, a slow one is skipped for this load (no swap, no
-// CLS). Weight 500 resolves to 400.
+// IBM Plex Sans for body, UI, and tabular numeric data; Source Serif 4 for editorial headings.
 const sans = localFont({
   src: [
-    { path: "../node_modules/@fontsource/inter/files/inter-latin-400-normal.woff2", weight: "400", style: "normal" },
-    { path: "../node_modules/@fontsource/inter/files/inter-latin-600-normal.woff2", weight: "600", style: "normal" },
-    { path: "../node_modules/@fontsource/inter/files/inter-latin-700-normal.woff2", weight: "700", style: "normal" },
+    { path: "../node_modules/@fontsource/ibm-plex-sans/files/ibm-plex-sans-latin-400-normal.woff2", weight: "400", style: "normal" },
+    { path: "../node_modules/@fontsource/ibm-plex-sans/files/ibm-plex-sans-latin-500-normal.woff2", weight: "500", style: "normal" },
+    { path: "../node_modules/@fontsource/ibm-plex-sans/files/ibm-plex-sans-latin-600-normal.woff2", weight: "600", style: "normal" },
+    { path: "../node_modules/@fontsource/ibm-plex-sans/files/ibm-plex-sans-latin-700-normal.woff2", weight: "700", style: "normal" },
   ],
   variable: "--font-sans",
-  preload: false, // no font bytes on the critical path of the first view; used from the next page on
-  display: "optional", // never swaps: a late font is skipped for this load, so no layout shift and LCP is the first paint
-  adjustFontFallback: "Arial", // metric-matched fallback keeps the first paint close to the final look
+  preload: false,
+  display: "optional",
+  adjustFontFallback: "Arial",
 });
 const serif = localFont({
   src: [
-    { path: "../node_modules/@fontsource/space-grotesk/files/space-grotesk-latin-600-normal.woff2", weight: "600", style: "normal" },
-    { path: "../node_modules/@fontsource/space-grotesk/files/space-grotesk-latin-700-normal.woff2", weight: "700", style: "normal" },
+    { path: "../node_modules/@fontsource/source-serif-4/files/source-serif-4-latin-500-normal.woff2", weight: "500", style: "normal" },
+    { path: "../node_modules/@fontsource/source-serif-4/files/source-serif-4-latin-600-normal.woff2", weight: "600", style: "normal" },
+    { path: "../node_modules/@fontsource/source-serif-4/files/source-serif-4-latin-700-normal.woff2", weight: "700", style: "normal" },
   ],
-  variable: "--font-serif",  // headings: Space Grotesk (the variable keeps its old name so every heading rule follows)
-  preload: false, // superseded by the Astryx face below (Space Grotesk is no longer used for display); was preload: true, headings only (CLS 0.16 on a late heading font, 2026-11-26)
+  variable: "--font-serif",
+  preload: true,
   display: "optional",
-  adjustFontFallback: "Arial",
+  adjustFontFallback: "Times New Roman",
 });
 
 // Astryx's face (Figtree), self-hosted from the pinned theme package, loaded the same way as the faces above so the Astryx theme costs no
@@ -56,7 +58,7 @@ const serif = localFont({
 // usually a heading, the two body weights are not. astryx-theme.css points --font-family-body / --font-family-heading at these.
 const figtreeHead = localFont({
   src: [{ path: "../node_modules/@astryxdesign/theme-neutral/fonts/figtree-latin-600-normal.woff2", weight: "600", style: "normal" }, { path: "../node_modules/@astryxdesign/theme-neutral/fonts/figtree-latin-700-normal.woff2", weight: "700", style: "normal" }],
-  variable: "--font-figtree-head", preload: true, display: "optional", adjustFontFallback: "Arial",
+  variable: "--font-figtree-head", preload: false, display: "optional", adjustFontFallback: "Arial",
 });
 const figtreeBody = localFont({
   src: [{ path: "../node_modules/@astryxdesign/theme-neutral/fonts/figtree-latin-400-normal.woff2", weight: "400", style: "normal" }, { path: "../node_modules/@astryxdesign/theme-neutral/fonts/figtree-latin-500-normal.woff2", weight: "500", style: "normal" }],
@@ -92,8 +94,6 @@ export default function RootLayout({ children }: { children: React.ReactNode }) 
   return (
     <html lang="en" data-astryx-theme="neutral" className={`${sans.variable} ${serif.variable} ${figtreeBody.variable} ${figtreeHead.variable}`} suppressHydrationWarning>
       <head>
-        {/* only the Latin subset (35 KB) is preloaded; Latin-ext loads on demand; a metric-matched fallback covers late arrival */}
-        <link rel="preload" href="/fonts/hanken-grotesk-latin.woff2" as="font" type="font/woff2" crossOrigin="" />
         <script dangerouslySetInnerHTML={{ __html: MUTATION_LOG + THEME_INIT + NAV_FOCUS + OPEN_TARGET + CONSENT_INIT_JS }} />
       </head>
       <body>
@@ -106,14 +106,7 @@ export default function RootLayout({ children }: { children: React.ReactNode }) 
         <main id="main" tabIndex={-1}>
           <div className="wrap">{children}</div>
         </main>
-        <footer className="chrome chrome-f">
-          <div className="w">
-            <div className="row"><span><b style={{ color: "#fff" }}>Growth Atlas</b> · growthatlas.in{preview ? " · preview" : ""}</span><span>Asking prices, registered indices and lender valuations are never mixed.</span></div>
-            <nav className="legal" aria-label="About the data"><Link href="/data-credits">Data credits</Link><Link href="/housing-finance">Housing finance</Link><Link href="/how-we-calculate">How we build a range</Link><Link href="/privacy">Privacy notice</Link><Link href="/terms">Terms</Link><Link href="/account">Account</Link><Link href="/cookies">Cookie list</Link><button type="button" className="btnlink" data-consent-open>Privacy choices</button>
-              <p>Sources: RBI DBIE house price index, NHB RESIDEX, GujRERA register export. Project counts are not units. Asking prices are not sale prices. Map data © <a href="https://www.openstreetmap.org/copyright">OpenStreetMap contributors</a> (ODbL).</p>
-            </nav>
-          </div>
-        </footer>
+        <SiteFooter preview={preview} />
         <ChartTips />
         <Analytics />
       </body>

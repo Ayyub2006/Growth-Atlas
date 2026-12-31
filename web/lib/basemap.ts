@@ -40,12 +40,13 @@ export function basemapStyle(origin: string, theme: Theme, withTiles: boolean): 
   const bg = theme === "dark" ? "#162120" : "#e7ecea";
   const style: StyleSpecification = {
     version: 8,
-    glyphs: `${origin}/map-assets/fonts/{fontstack}/{range}.pbf`,
-    sprite: `${origin}/map-assets/sprites/v4/${theme}`,
     sources: {},
     layers: [{ id: "bg", type: "background", paint: { "background-color": bg } }],
   };
   if (withTiles) {
+    // Only attach glyphs/sprites when Protomaps tiles are present (the boundary-only fallback has no symbol layers).
+    style.glyphs = `${origin}/map-assets/fonts/{fontstack}/{range}.pbf`;
+    style.sprite = `${origin}/map-assets/sprites/v4/${theme}`;
     style.sources.protomaps = { type: "vector", url: `pmtiles://${origin}${BASEMAP_PATH}`, attribution: ATTRIBUTION };
     style.layers.push(...(layers("protomaps", flavorFor(theme), { lang: "en" }) as StyleSpecification["layers"]));
   }
